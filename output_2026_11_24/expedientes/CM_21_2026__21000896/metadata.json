@@ -1,0 +1,47 @@
+{
+  "expediente": "CM 21/2026",
+  "organo_contratacion": "Dirección Gerencia de Unión de Mutuas, Mutua Colaboradora con la Seguridad Social Nº 267",
+  "titulo": "Servicio de desarrollo de Gobierno y Calidad del Dato aplicado al cuadro de mando Qlik existe en Unión de Mutuas, MCSS nº267",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 14550.0,
+  "importe_con_iva": 17605.5,
+  "valor_estimado": 14550.0,
+  "importe_filtrado": 14550.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "11:51:32",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yRG8lZc5UtDkY6rls5tG9A%3D%3D",
+  "terminos_coincidentes": [
+    "cuadro de mando",
+    "CPV:72322000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72322000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000896",
+  "carpeta": "expedientes\\CM_21_2026__21000896",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "cuadro de mando": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:72322000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: CM 21/2026; Órgano de Contratación: Dirección Gerencia de Unión de Mutuas, Mutua Colaboradora con la Seguridad Social Nº 267; Importe: 14550 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T11:51:32.804000+01:00",
+  "documentos": []
+}

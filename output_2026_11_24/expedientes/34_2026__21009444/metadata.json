@@ -1,0 +1,100 @@
+{
+  "expediente": "34/2026",
+  "organo_contratacion": "Gerència de la Fundació Institut Socioeducatiu s'Estel",
+  "titulo": "Suministro de material informático, equipamiento electrónico y electrodomésticos destinados a los centros gestionados por la Fundació Institut\r\nSocioeducatiu s´Estel.",
+  "estado": "PUB",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 31405.69,
+  "importe_con_iva": 38000.89,
+  "valor_estimado": 31405.69,
+  "importe_filtrado": 31405.69,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:22:14",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0XE4t91T%2BrpWhbmkna2nXQ%3D%3D",
+  "terminos_coincidentes": [
+    "informatico"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "30000000",
+    "32300000",
+    "39700000",
+    "39710000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009444",
+  "carpeta": "expedientes\\34_2026__21009444",
+  "num_documentos": 7,
+  "documentos_descargados": 7,
+  "coincidencias_detalle": {
+    "informatico": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 34/2026; Órgano de Contratación: Gerència de la Fundació Institut Socioeducatiu s'Estel; Importe: 31405.69 EUR; Estado: PUB",
+  "ultima_actualizacion_feed": "2026-11-24T14:22:14.568000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "PCAP Exp 34 2026.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=QOzq4IQ8Cbzm6lfOFthGyWEi%2BjQC2qdmrlTiD9O5wCflhgt9/IDE6qZnbqFKkTIGfRLpVTtlmMbWGOm4la0XiQP7gnRs8ZoOaHft9RSsx9CCx2e6p7hqtlp2aFupgHMr",
+      "origen": "feed",
+      "ruta_local": "expedientes\\34_2026__21009444\\documentos\\01_PCAP_PCAP_Exp_34_2026.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "PPT Exp 34 2026.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=79wiNDW6aMxon6FenrGzxmKM1NVoL/sUcQNe0friEBXNNxebqmIMVPrnqY/zTv0GXDisr7GQ0Pwz/RYwe4rukFX8d9vEQHjOCAgjB1AacTKB0nvVKRzfe4rpHcnlPhSZ",
+      "origen": "feed",
+      "ruta_local": "expedientes\\34_2026__21009444\\documentos\\02_PPT_PPT_Exp_34_2026.pdf",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-e113889a-434e-4712-b935-b25606c23d9b",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-e113889a-434e-4712-b935-b25606c23d9b",
+      "origen": "feed",
+      "ruta_local": "expedientes\\34_2026__21009444\\documentos\\03_GENERAL_2026-e113889a-434e-4712-b935-b25606c23d9b.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-d45923b4-54e2-4b68-a34d-f6b3a626b33a",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-d45923b4-54e2-4b68-a34d-f6b3a626b33a",
+      "origen": "feed",
+      "ruta_local": "expedientes\\34_2026__21009444\\documentos\\04_GENERAL_2026-d45923b4-54e2-4b68-a34d-f6b3a626b33a.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-dd1cecf1-7e67-4e08-b4f4-294a2f2056fd",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-dd1cecf1-7e67-4e08-b4f4-294a2f2056fd",
+      "origen": "feed",
+      "ruta_local": "expedientes\\34_2026__21009444\\documentos\\05_GENERAL_2026-dd1cecf1-7e67-4e08-b4f4-294a2f2056fd.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-18fbf712-fd46-4b9b-aeb4-2694ffa8acd2",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-18fbf712-fd46-4b9b-aeb4-2694ffa8acd2",
+      "origen": "feed",
+      "ruta_local": "expedientes\\34_2026__21009444\\documentos\\06_GENERAL_2026-18fbf712-fd46-4b9b-aeb4-2694ffa8acd2.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-13894134-b7e5-4027-856d-83534047bbab",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-13894134-b7e5-4027-856d-83534047bbab",
+      "origen": "feed",
+      "ruta_local": "expedientes\\34_2026__21009444\\documentos\\07_GENERAL_2026-13894134-b7e5-4027-856d-83534047bbab.html",
+      "error": null
+    }
+  ]
+}

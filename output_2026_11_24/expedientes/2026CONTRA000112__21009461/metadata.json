@@ -1,0 +1,88 @@
+{
+  "expediente": "2026CONTRA000112",
+  "organo_contratacion": "Teniente de Alcalde de Contratación del Ayuntamiento de Antequera",
+  "titulo": "La  adquisición de tres licencias de Autodesk Architecture, Engineering and Construcction Collection, para el departamento de Urbanismo del Ayuntamiento de Antequera, con una vigencia de tres años, así como el servicio de soporte técnico necesario para su instalación y mantenimiento durante dicho periodo.",
+  "estado": "PUB",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 33600.0,
+  "importe_con_iva": 40656.0,
+  "valor_estimado": 33600.0,
+  "importe_filtrado": 33600.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:10:18",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Qyvu%2BZ7rojcaF6cS8TCh%2FA%3D%3D",
+  "terminos_coincidentes": [
+    "licencias",
+    "CPV:48321000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "48321000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009461",
+  "carpeta": "expedientes\\2026CONTRA000112__21009461",
+  "num_documentos": 5,
+  "documentos_descargados": 5,
+  "coincidencias_detalle": {
+    "licencias": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:48321000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026CONTRA000112; Órgano de Contratación: Teniente de Alcalde de Contratación del Ayuntamiento de Antequera; Importe: 33600 EUR; Estado: PUB",
+  "ultima_actualizacion_feed": "2026-11-24T14:10:18.070000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "PCAP 2026-112.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2Bl0bg3tkbr33KSyq1vY4dExWnP369BokrlPLXB/fATmwD4hd82JT7lC6SabBcv5v5cJA3aw7reRgCOn2wrnT/vxeTid5BYlR%2BmqxcVV1pPJJOVDbGCDM%2BMigrvuVS7Rv",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026CONTRA000112__21009461\\documentos\\01_PCAP_PCAP_2026-112.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "PPT 2026-112.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=3G3vQoC%2BSko6j12vE62hL7pFgUez6GH2Rd/XVPieLt2ZKzZYkepeRZz%2BmL4obRdiS2z77kWdi63oh6dxK3ktnkYYhCiI/9zd0GoRE/NB9uY//q7NB2iMZvNyf0xrJmjt",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026CONTRA000112__21009461\\documentos\\02_PPT_PPT_2026-112.pdf",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-a34dce39-dd8e-4f99-aeb3-bf026f60efde",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-a34dce39-dd8e-4f99-aeb3-bf026f60efde",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026CONTRA000112__21009461\\documentos\\03_GENERAL_2026-a34dce39-dd8e-4f99-aeb3-bf026f60efde.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-c8bc0e7d-550c-420d-942f-f571cf144822",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-c8bc0e7d-550c-420d-942f-f571cf144822",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026CONTRA000112__21009461\\documentos\\04_GENERAL_2026-c8bc0e7d-550c-420d-942f-f571cf144822.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-b2fe36ca-36f5-4d35-bf80-2de3d42e052a",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-b2fe36ca-36f5-4d35-bf80-2de3d42e052a",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026CONTRA000112__21009461\\documentos\\05_GENERAL_2026-b2fe36ca-36f5-4d35-bf80-2de3d42e052a.html",
+      "error": null
+    }
+  ]
+}

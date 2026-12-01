@@ -1,0 +1,63 @@
+{
+  "expediente": "B2026/017994",
+  "organo_contratacion": "Consejería de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León",
+  "titulo": "Dar a conocer el Proyecto del Puerto Seco de Segovia",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 7958.68,
+  "importe_con_iva": 9630.0,
+  "valor_estimado": 7958.68,
+  "importe_filtrado": 7958.68,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:41:26",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZooQ47ZdfJTgL1BHd3qjQA%3D%3D",
+  "terminos_coincidentes": [
+    "inteligencia artificial",
+    "transformacion digital",
+    "digital"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "79341000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001181",
+  "carpeta": "expedientes\\B2026_017994__21001181",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "inteligencia artificial": {
+      "peso": 3,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "transformacion digital": {
+      "peso": 3,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: B2026/017994; Órgano de Contratación: Consejería de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León; Importe: 7958.68 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:41:26.588000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=R8rRWeVSfxOWdS2Ywse6V6Q%2BkSuGF03/2b/EQApnCnnAHeXodwoR8vkfh6LCoyCjoQYua0lguK/l42dJT3GGxJPRlKpwM6x0aax%2BfRU9UXwZyAJWGsSt0OzTSTyw9JAs",
+      "origen": "feed",
+      "ruta_local": "expedientes\\B2026_017994__21001181\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

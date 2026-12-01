@@ -1,0 +1,29 @@
+{
+  "generado": "2026-12-01T12:35:02+01:00",
+  "criterios": {
+    "fecha_publicacion": "2026-11-24",
+    "importe_maximo_exclusivo": 70000.0,
+    "campo_importe": "sin_iva",
+    "feeds": [
+      "perfiles",
+      "agregadas",
+      "menores"
+    ],
+    "cpv_prefijos": [
+      "72",
+      "48"
+    ]
+  },
+  "estadisticas": {
+    "entradas": 38147,
+    "unicas": 34509,
+    "resultado_evaluacion": {
+      "fecha": 31656,
+      "palabras_clave": 2604,
+      "ok": 206,
+      "importe": 43
+    }
+  },
+  "total": 0,
+  "licitaciones": []
+}

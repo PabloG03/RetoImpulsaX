@@ -1,0 +1,49 @@
+{
+  "expediente": "Expte. 2026/060",
+  "organo_contratacion": "Consejo de Administración de Interalmería Televisión, S.A.U.",
+  "titulo": "Servicios de conexiones en directo con operador de cámara y sistema móvil de transmisión de vídeo y audio para la programación especial \"Elecciones generales 29N\"",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 350.0,
+  "importe_con_iva": 423.5,
+  "valor_estimado": 350.0,
+  "importe_filtrado": 350.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "12:26:34",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2m42wY59oQHkY6rls5tG9A%3D%3D",
+  "terminos_coincidentes": [
+    "programacion"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "64228100"
+  ],
+  "feed": "menores",
+  "id_interno": "21000748",
+  "carpeta": "expedientes\\Expte._2026_060__21000748",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "programacion": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: Expte. 2026/060; Órgano de Contratación: Consejo de Administración de Interalmería Televisión, S.A.U.; Importe: 350 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T12:26:34.758000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=v1YUNz0IHWlmcI/uqBPWIJw%2BlqK0JIdccJSLS8RUMOST9DgUrflDcg8%2B6/Uy6EeXbMLlOshLGQlghaITnVFDq4riidtN6pNcJmeCRsk2eCOCx2e6p7hqtlp2aFupgHMr",
+      "origen": "feed",
+      "ruta_local": "expedientes\\Expte._2026_060__21000748\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "expediente": "2026/NSP/001175",
+  "organo_contratacion": "Órganos Directivos del Ayuntamiento de Sevilla",
+  "titulo": "Representación de cinco espectáculos artísticos a celebrar los días 30 de noviembre, 2, 9 y 11 de diciembre dentro de la programación del ciclo de conciertos denominado Navidad musical en Distritos 2026",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 0.0,
+  "importe_con_iva": 0.0,
+  "valor_estimado": 17692.62,
+  "importe_filtrado": 0.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uWmcCnx9ob7CfVQHDepjGQ%3D%3D",
+  "terminos_coincidentes": [
+    "programacion"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "92312130",
+    "92312000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21008943",
+  "carpeta": "expedientes\\2026_NSP_001175__21008943",
+  "num_documentos": 4,
+  "documentos_descargados": 2,
+  "coincidencias_detalle": {
+    "programacion": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026/NSP/001175; Órgano de Contratación: Órganos Directivos del Ayuntamiento de Sevilla; Importe: 0 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-25T12:28:18.032000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=l1QH3PmJrY0Bax7TCyYO72cj%2BX7RNvI3n1K2vqg3AV7wRTot/vd91zlkhSC%2B4jpbtmsgyUacXAlwKTbNalzwCxVHty4TuDObNcg8ZdLByQAC1/zDIE0Kw/PWNnLS0Z0z",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026_NSP_001175__21008943\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_FORM_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kiDxhiZ%2B0fbK%2BRpkUKsYomgwpPpCETY4xcdVkCuYxfs%2BD6xq2FsJ2kLoBER8XKFJxZW3b/Zk6exjUQuMxrIAL8atutCLvjExKJD1oRO/LhIZyAJWGsSt0OzTSTyw9JAs",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026_NSP_001175__21008943\\documentos\\02_ANUNCIO_DOC_FORM_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PCAP",
+      "nombre": "5PCAP  TC FACTORY 411.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=eTWX4LxBKCNggSFY/MFoxMAk2KSKCPru6ipENbSYK4zUXAR4rU3/w6kqPHYficAPnJWpFnydnJr%2BHNJyBtw4ti0NZNd0afjRQPwwnQjrBKKB0nvVKRzfe4rpHcnlPhSZ",
+      "origen": "feed",
+      "ruta_local": null,
+      "error": "descarga https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=eTWX4LxBKCNggSFY/MFoxMAk2KSKCPru6ipENbSYK4zUXAR4rU3/w6kqPHYficAPnJWpFnydnJr%2BHNJyBtw4ti0NZNd0afjRQPwwnQjrBKKB0nvVKRzfe4rpHcnlPhSZ: agotados 5 intentos (HTTP 500)"
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "4PPT.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=QJeToh9HfzlR5H6rkwjYPKGMnLpe3NHk3RbhIk/Jvy4DJ9iMQgU2BiMGszmOBq%2B2x45DSHlOiWl676XYy5/KeQfQQjHUrnwBaA199aCjCrgC1/zDIE0Kw/PWNnLS0Z0z",
+      "origen": "feed",
+      "ruta_local": null,
+      "error": "descarga https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=QJeToh9HfzlR5H6rkwjYPKGMnLpe3NHk3RbhIk/Jvy4DJ9iMQgU2BiMGszmOBq%2B2x45DSHlOiWl676XYy5/KeQfQQjHUrnwBaA199aCjCrgC1/zDIE0Kw/PWNnLS0Z0z: agotados 5 intentos (HTTP 500)"
+    }
+  ]
+}

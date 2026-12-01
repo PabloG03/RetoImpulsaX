@@ -1,0 +1,96 @@
+{
+  "expediente": "SCT2026000011",
+  "organo_contratacion": "Junta de Gobierno del Ayuntamiento de Santa Cruz de Tenerife",
+  "titulo": "Contratación del Servicio de soporte y mantenimiento de la plataforma de comunicaciones EDITRAN implantada en el Ayuntamiento de Santa Cruz de Tenerife a tramitar mediante procedimiento negociado sin publicidad.",
+  "estado": "ADJ",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 12000.0,
+  "importe_con_iva": 12000.0,
+  "valor_estimado": 12000.0,
+  "importe_filtrado": 12000.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "16:12:53",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ASafukO5LOGOUi78BmzhOQ%3D%3D",
+  "terminos_coincidentes": [
+    "plataforma",
+    "CPV:72267100",
+    "CPV:72267000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72267100",
+    "72267000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009355",
+  "carpeta": "expedientes\\SCT2026000011__21009355",
+  "num_documentos": 5,
+  "documentos_descargados": 5,
+  "coincidencias_detalle": {
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:72267100": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    },
+    "CPV:72267000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: SCT2026000011; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Santa Cruz de Tenerife; Importe: 12000 EUR; Estado: ADJ",
+  "ultima_actualizacion_feed": "2026-11-24T16:12:53.534000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=GSpgfLtFv9gUO22Gy2L32RB7v%2BzMEr/fzV1XBsz6nhc9aTT30J/Uop7SPH3tY/KnU/i2ocMBndc5zRi2xkEjtcQMpK/Xb5cIa3FI45SG3MGHAj0WEJrB5sP7amrh2jBD",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SCT2026000011__21009355\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PCAP",
+      "nombre": "P2_Pliego_de_Clausulas_Administrativas_Particulares_2F.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=GwBHJ7sy35WlCoc1MKuDcNpQg55LSqhKIxs5aW90WulTi6/6DycOFcYPRaJrL6us0rej642QuoKsCWxfY1xV/N066qupDDpgkw99/gY6N7iB0nvVKRzfe4rpHcnlPhSZ",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SCT2026000011__21009355\\documentos\\02_PCAP_P2_Pliego_de_Clausulas_Administrativas_Particulares_2F.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "P2_Pliego_de_Prescripciones_Tecnicas_1F.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=AQrWDJIgwYUhfCg%2B78obaz8PGPsdRw2OThU2ljEMchFzTsVKRXdw0rRcJm7X0Yzraxk%2BOfonSEA%2BZ9F2h6JsnCGEerw1XUVynccjGJ9FNLrVTD3T98KC0nSgQFM0q%2B5s",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SCT2026000011__21009355\\documentos\\03_PPT_P2_Pliego_de_Prescripciones_Tecnicas_1F.pdf",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-ebd73f7a-8532-44dd-83b3-2df64ebb929b",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-ebd73f7a-8532-44dd-83b3-2df64ebb929b",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SCT2026000011__21009355\\documentos\\04_GENERAL_2026-ebd73f7a-8532-44dd-83b3-2df64ebb929b.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-faa39ea9-0b13-4e4e-9799-fd6bd6e57d46",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-faa39ea9-0b13-4e4e-9799-fd6bd6e57d46",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SCT2026000011__21009355\\documentos\\05_GENERAL_2026-faa39ea9-0b13-4e4e-9799-fd6bd6e57d46.html",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "expediente": "CM TU PSTD 2026/07",
+  "organo_contratacion": "Junta de Gobierno del Ayuntamiento de Aranjuez",
+  "titulo": "Contrato menor para la creación de página web con geo posicionamiento y descripción de los bienes de interés cultural del municipio, dentro de la intervención de recuperación del trazado de Sabatini en el Raso de la Estrella",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 14876.03,
+  "importe_con_iva": 18000.0,
+  "valor_estimado": null,
+  "importe_filtrado": 14876.03,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "20:33:49",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=hq6rcczT7JOP%2Bo96UAV7cQ%3D%3D",
+  "terminos_coincidentes": [
+    "pagina web",
+    "web"
+  ],
+  "confianza": "alta",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "20999835",
+  "carpeta": "expedientes\\CM_TU_PSTD_2026_07__20999835",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "pagina web": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "web": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: CM TU PSTD 2026/07; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Aranjuez; Importe: 14876.03 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T20:33:49.179000+01:00",
+  "documentos": []
+}

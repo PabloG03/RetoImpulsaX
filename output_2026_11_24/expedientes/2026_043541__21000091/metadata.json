@@ -1,0 +1,40 @@
+{
+  "expediente": "2026/043541",
+  "organo_contratacion": "Dirección Gerencia de Gestión Ambiental de Castilla-La Mancha S.A.",
+  "titulo": "Servicio de formación en el manejo de equipos de diagnosis, software de mantenimiento y reparación de maquinaria forestal ligera y herramientas de taller para la gestión de talleres de maquinaria Husqvarna. N.º: 103-TT-0-008-26 / SE14",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 7438.02,
+  "importe_con_iva": 9000.0,
+  "valor_estimado": 7438.02,
+  "importe_filtrado": 7438.02,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:40:21",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TPs1TJRZjm9QFSeKCRun4Q%3D%3D",
+  "terminos_coincidentes": [
+    "software"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "80531200"
+  ],
+  "feed": "menores",
+  "id_interno": "21000091",
+  "carpeta": "expedientes\\2026_043541__21000091",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "software": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026/043541; Órgano de Contratación: Dirección Gerencia de Gestión Ambiental de Castilla-La Mancha S.A.; Importe: 7438.02 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T14:40:21.552000+01:00",
+  "documentos": []
+}

@@ -1,0 +1,38 @@
+{
+  "expediente": "1243/2026",
+  "organo_contratacion": "Alcaldía del Ayuntamiento de Xove",
+  "titulo": "Curso de informática e taller de telefonía móbil.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 2184.0,
+  "importe_con_iva": 2184.0,
+  "valor_estimado": 2184.0,
+  "importe_filtrado": 2184.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "00:33:59",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UadGn60QI0KOUi78BmzhOQ%3D%3D",
+  "terminos_coincidentes": [
+    "informatica"
+  ],
+  "confianza": "media",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "20987266",
+  "carpeta": "expedientes\\1243_2026__20987266",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "informatica": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 1243/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Xove; Importe: 2184 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T00:33:59.832000+01:00",
+  "documentos": []
+}

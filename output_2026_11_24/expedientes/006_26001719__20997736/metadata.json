@@ -1,0 +1,71 @@
+{
+  "expediente": "006_26001719",
+  "organo_contratacion": "Institut de Cultura de Barcelona",
+  "titulo": "Les prestacions consisteixen en el servei d’oficina tècnica especialitzada per donar suport a la planificació, coordinació i seguiment dels projectes web impulsats per l’Institut de Cultura de Barcelona (ICUB), així com per aportar capacitat d’anàlisi i suport tècnic en la definició de solucions tecnològiques en l’àmbit digital.",
+  "estado": "PUB",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 57953.8,
+  "importe_con_iva": null,
+  "valor_estimado": 278178.24,
+  "importe_filtrado": 57953.8,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "12:02:28",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contractaciopublica.cat/ca/detall-publicacio/11d02b68-ffda-455e-9986-2ff66b62ef0f/300946888",
+  "terminos_coincidentes": [
+    "web",
+    "digital",
+    "CPV:72220000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72220000"
+  ],
+  "feed": "agregadas",
+  "id_interno": "20997736",
+  "carpeta": "expedientes\\006_26001719__20997736",
+  "num_documentos": 2,
+  "documentos_descargados": 2,
+  "coincidencias_detalle": {
+    "web": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:72220000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 006_26001719; Órgano de Contratación: Institut de Cultura de Barcelona; Importe: 57953.80 EUR; Estado: EN PLAZO",
+  "ultima_actualizacion_feed": "2026-11-24T12:02:28.919000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "006_26001719 PCAP.pdf",
+      "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302826009/E8190E4A7D8E7BD2CB13D6FB2B32D99A",
+      "origen": "feed",
+      "ruta_local": "expedientes\\006_26001719__20997736\\documentos\\01_PCAP_006_26001719_PCAP.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "006_26001719 PPT.pdf",
+      "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302826013/5B3033364B2C3E6B5036D7301CFB97A9",
+      "origen": "feed",
+      "ruta_local": "expedientes\\006_26001719__20997736\\documentos\\02_PPT_006_26001719_PPT.pdf",
+      "error": null
+    }
+  ]
+}

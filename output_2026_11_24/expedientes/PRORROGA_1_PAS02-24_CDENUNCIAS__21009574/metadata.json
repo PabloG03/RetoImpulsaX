@@ -1,0 +1,60 @@
+{
+  "expediente": "PRORROGA 1 PAS02-24 CDENUNCIAS",
+  "organo_contratacion": "Comisión ejecutiva del Consejo de Administración de la Empresa Municipal de Transportes de Fuenlabrada, S.A.",
+  "titulo": "Ejecución de la primera prórroga del contrato PAS02-24 CDENUNCIAS",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 2457.5,
+  "importe_con_iva": 2973.58,
+  "valor_estimado": 2457.5,
+  "importe_filtrado": 2457.5,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "12:57:10",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZAHrcihYlfM3vLk2DU2Ddg%3D%3D",
+  "terminos_coincidentes": [
+    "CPV:72263000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "79100000",
+    "30211300",
+    "72263000",
+    "79111000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009574",
+  "carpeta": "expedientes\\PRORROGA_1_PAS02-24_CDENUNCIAS__21009574",
+  "num_documentos": 2,
+  "documentos_descargados": 2,
+  "coincidencias_detalle": {
+    "CPV:72263000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: PRORROGA 1 PAS02-24 CDENUNCIAS; Órgano de Contratación: Comisión ejecutiva del Consejo de Administración de la Empresa Municipal de Transportes de Fuenlabrada, S.A.; Importe: 2457.5 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T12:57:10.597000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=FSzQbq1ULXaBDi4CjkvyfogeL1gg87Btdgls4Twck1cXH09rFvHn/t0Yk278eQz7Ww%2BAzQRPN4p1AKFvmJfB2arJogmnqYey7ilyoDtK33jDdQD9RyhUmzT4jZ2In4zL",
+      "origen": "feed",
+      "ruta_local": "expedientes\\PRORROGA_1_PAS02-24_CDENUNCIAS__21009574\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-3bbef262-001e-48c9-9f6f-b427f4de66dc",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-3bbef262-001e-48c9-9f6f-b427f4de66dc",
+      "origen": "feed",
+      "ruta_local": "expedientes\\PRORROGA_1_PAS02-24_CDENUNCIAS__21009574\\documentos\\02_GENERAL_2026-3bbef262-001e-48c9-9f6f-b427f4de66dc.html",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "expediente": "CBA5543/2026",
+  "organo_contratacion": "Dirección General de Racionalización y Centralización de la Contratación-Junta de Contratación Centralizada",
+  "titulo": "Suministro De Monitores Con Cámara Web Integrada Para El Ministerio De Cultura (Ministerio De Cultura-División De Tecnologías De La Información)",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 33320.0,
+  "importe_con_iva": 40317.2,
+  "valor_estimado": 33320.0,
+  "importe_filtrado": 33320.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "21:30:41",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=J%2FWzA%2FvaSCLI8aL3PRS10Q%3D%3D",
+  "terminos_coincidentes": [
+    "web"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "30231000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009284",
+  "carpeta": "expedientes\\CBA5543_2026__21009284",
+  "num_documentos": 5,
+  "documentos_descargados": 5,
+  "coincidencias_detalle": {
+    "web": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: CBA5543/2026; Órgano de Contratación: Dirección General de Racionalización y Centralización de la Contratación-Junta de Contratación Centralizada; Importe: 33320 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T21:30:41.455000+01:00",
+  "documentos": [
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-965c7aa4-e3ba-4bc7-a855-6c4e24561461",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-965c7aa4-e3ba-4bc7-a855-6c4e24561461",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CBA5543_2026__21009284\\documentos\\01_GENERAL_2026-965c7aa4-e3ba-4bc7-a855-6c4e24561461.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-ec60607c-7dbe-493a-8422-ed7fcec3b7bd",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-ec60607c-7dbe-493a-8422-ed7fcec3b7bd",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CBA5543_2026__21009284\\documentos\\02_GENERAL_2026-ec60607c-7dbe-493a-8422-ed7fcec3b7bd.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-78e0c8f0-9393-4722-92ec-879d958e084a",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-78e0c8f0-9393-4722-92ec-879d958e084a",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CBA5543_2026__21009284\\documentos\\03_GENERAL_2026-78e0c8f0-9393-4722-92ec-879d958e084a.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-7a9287a9-dd8e-4877-b6b0-1216223f63d3",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-7a9287a9-dd8e-4877-b6b0-1216223f63d3",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CBA5543_2026__21009284\\documentos\\04_GENERAL_2026-7a9287a9-dd8e-4877-b6b0-1216223f63d3.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-ce61136e-2a60-4557-8329-5af67913a8c5",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-ce61136e-2a60-4557-8329-5af67913a8c5",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CBA5543_2026__21009284\\documentos\\05_GENERAL_2026-ce61136e-2a60-4557-8329-5af67913a8c5.html",
+      "error": null
+    }
+  ]
+}

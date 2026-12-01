@@ -1,0 +1,57 @@
+{
+  "expediente": "914787/26",
+  "organo_contratacion": "Àrea Metropolitana de Barcelona",
+  "titulo": "Contracte administratiu de subministrament consistent en la subscripció de llicencies del programari BIMcollab",
+  "estado": "PUB",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 32793.0,
+  "importe_con_iva": null,
+  "valor_estimado": 32793.0,
+  "importe_filtrado": 32793.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:04:16",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contractaciopublica.cat/ca/detall-publicacio/570d7a9a-2ec6-4a26-89d0-4990beadccff/300948704",
+  "terminos_coincidentes": [
+    "CPV:48000000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "48000000"
+  ],
+  "feed": "agregadas",
+  "id_interno": "20997661",
+  "carpeta": "expedientes\\914787_26__20997661",
+  "num_documentos": 2,
+  "documentos_descargados": 2,
+  "coincidencias_detalle": {
+    "CPV:48000000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 914787/26; Órgano de Contratación: Àrea Metropolitana de Barcelona; Importe: 32793.00 EUR; Estado: EN PLAZO",
+  "ultima_actualizacion_feed": "2026-11-24T14:04:16.389000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "914787-26 plec administratiu.pdf",
+      "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302832984/EF1E0635F2287EBC3D59A69CD4E58ECD",
+      "origen": "feed",
+      "ruta_local": "expedientes\\914787_26__20997661\\documentos\\01_PCAP_914787-26_plec_administratiu.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "914787-26 plec tècnic.pdf",
+      "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302832987/98FF69252160B7565D9957764062280C",
+      "origen": "feed",
+      "ruta_local": "expedientes\\914787_26__20997661\\documentos\\02_PPT_914787-26_plec_tecnic.pdf",
+      "error": null
+    }
+  ]
+}

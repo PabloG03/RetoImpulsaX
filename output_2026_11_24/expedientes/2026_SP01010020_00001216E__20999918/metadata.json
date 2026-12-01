@@ -1,0 +1,49 @@
+{
+  "expediente": "2026/SP01010020/00001216E",
+  "organo_contratacion": "Subdirección General de Servicios Económicos y Pagadurías",
+  "titulo": "Contratación de un bono de acceso al servicio de FOTOTECA de EFE. Tramitación Anticipada 2027.",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 7754.52,
+  "importe_con_iva": 7754.52,
+  "valor_estimado": 7754.52,
+  "importe_filtrado": 7754.52,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "16:50:45",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3kHlficC3LA%2B1TMyIiZmzw%3D%3D",
+  "terminos_coincidentes": [
+    "CPV:48600000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "48600000"
+  ],
+  "feed": "menores",
+  "id_interno": "20999918",
+  "carpeta": "expedientes\\2026_SP01010020_00001216E__20999918",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "CPV:48600000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026/SP01010020/00001216E; Órgano de Contratación: Subdirección General de Servicios Económicos y Pagadurías; Importe: 7754.52 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T16:50:45.665000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=e7qclapBbYADdoy4BgDb4d3WDEVeGFF0aRZDwtxLISJOinxmatNaDrQxtPUrHl/cLGf3Ph5EBp/eEHD/qXdILZypG5Nfy6dGM6VN4jNkpOSB0nvVKRzfe4rpHcnlPhSZ",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026_SP01010020_00001216E__20999918\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

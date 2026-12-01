@@ -1,0 +1,47 @@
+{
+  "expediente": "2026EtL00064",
+  "organo_contratacion": "Secretaría de Estado de Digitalización e Inteligencia Artificial",
+  "titulo": "Servicios de apoyo técnico y jurídico para la implantación del «Código BOE del Dato»",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 4958.68,
+  "importe_con_iva": 6000.0,
+  "valor_estimado": null,
+  "importe_filtrado": 4958.68,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "15:24:24",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6xLsk3pMDyl%2BF6L2uCfUWg%3D%3D",
+  "terminos_coincidentes": [
+    "inteligencia artificial",
+    "digitalizacion"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "75000000"
+  ],
+  "feed": "menores",
+  "id_interno": "20999987",
+  "carpeta": "expedientes\\2026EtL00064__20999987",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "inteligencia artificial": {
+      "peso": 3,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "digitalizacion": {
+      "peso": 2,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026EtL00064; Órgano de Contratación: Secretaría de Estado de Digitalización e Inteligencia Artificial; Importe: 4958.68 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T15:24:24.413000+01:00",
+  "documentos": []
+}

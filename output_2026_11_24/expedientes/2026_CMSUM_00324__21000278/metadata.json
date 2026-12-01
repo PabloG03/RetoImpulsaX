@@ -1,0 +1,40 @@
+{
+  "expediente": "2026_CMSUM_00324",
+  "organo_contratacion": "Presidencia del Instituto de Empleo y Desarrollo Socioeconómico y Tecnológico de la Diputación Provincial de Cádiz",
+  "titulo": "Suministro colocación hitos fotográficos. camino santiago.",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 15500.1,
+  "importe_con_iva": 18190.2,
+  "valor_estimado": 15500.1,
+  "importe_filtrado": 15500.1,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:57:33",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=bEHKqP6PO44tm4eBPtV6eQ%3D%3D",
+  "terminos_coincidentes": [
+    "tecnologico"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "34928470"
+  ],
+  "feed": "menores",
+  "id_interno": "21000278",
+  "carpeta": "expedientes\\2026_CMSUM_00324__21000278",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "tecnologico": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026_CMSUM_00324; Órgano de Contratación: Presidencia del Instituto de Empleo y Desarrollo Socioeconómico y Tecnológico de la Diputación Provincial de Cádiz; Importe: 15500.1 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T13:57:33.378000+01:00",
+  "documentos": []
+}

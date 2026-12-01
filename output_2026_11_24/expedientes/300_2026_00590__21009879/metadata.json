@@ -1,0 +1,104 @@
+{
+  "expediente": "300/2026/00590",
+  "organo_contratacion": "Área de Gobierno de Cultura, Turismo y Deporte",
+  "titulo": "Contrato de suministro de una plataforma para la gestión de clubs de lectura virtuales y las licencias de ebooks necesarias para su desarrollo",
+  "estado": "PUB",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 28820.96,
+  "importe_con_iva": 34873.36,
+  "valor_estimado": 57641.92,
+  "importe_filtrado": 28820.96,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "09:03:00",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8B%2BBQLiuBxw3vLk2DU2Ddg%3D%3D",
+  "terminos_coincidentes": [
+    "plataforma",
+    "licencias"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "30211300"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009879",
+  "carpeta": "expedientes\\300_2026_00590__21009879",
+  "num_documentos": 7,
+  "documentos_descargados": 7,
+  "coincidencias_detalle": {
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "licencias": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 300/2026/00590; Órgano de Contratación: Área de Gobierno de Cultura, Turismo y Deporte; Importe: 28820.96 EUR; Estado: PUB",
+  "ultima_actualizacion_feed": "2026-11-24T09:03:00.130000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "28887833-PliegodeClusulasAdminist-001001PCA_OE.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=WGglP8hnlLCE1wW48ebeDnY9v19wtE4T/6QtdoYAnBVRkheuRajZZnZRSG93yvdsj23F5JRZ0AeU7Y6wk9I0PP/d%2BBCstsjh/23c1QMG4cffdyQgZAdTm3EfcUAC7CJ6",
+      "origen": "feed",
+      "ruta_local": "expedientes\\300_2026_00590__21009879\\documentos\\01_PCAP_28887833-PliegodeClusulasAdminist-001001PCA_OE.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "29250643--PPTClubLecturaVirtualfirmado_2026102.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Z5vv4YzyFjNHHEWJL6DlszXJIzmxTbAbMtZORBurClColOGEb3ChaHFJMemJlaaM7ygwPdoZzfOiRhZ%2BJv3Srjwf66Zx612p1zMC41pIkSgZyAJWGsSt0OzTSTyw9JAs",
+      "origen": "feed",
+      "ruta_local": "expedientes\\300_2026_00590__21009879\\documentos\\02_PPT_29250643--PPTClubLecturaVirtualfirmado_2026102.pdf",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-05e5422f-897c-4b8b-986d-a33503040f72",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-05e5422f-897c-4b8b-986d-a33503040f72",
+      "origen": "feed",
+      "ruta_local": "expedientes\\300_2026_00590__21009879\\documentos\\03_GENERAL_2026-05e5422f-897c-4b8b-986d-a33503040f72.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-18b64864-cfed-435b-a5bb-6b796e542fb5",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-18b64864-cfed-435b-a5bb-6b796e542fb5",
+      "origen": "feed",
+      "ruta_local": "expedientes\\300_2026_00590__21009879\\documentos\\04_GENERAL_2026-18b64864-cfed-435b-a5bb-6b796e542fb5.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-6555a264-bce2-4535-822b-7e090cecedb3",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-6555a264-bce2-4535-822b-7e090cecedb3",
+      "origen": "feed",
+      "ruta_local": "expedientes\\300_2026_00590__21009879\\documentos\\05_GENERAL_2026-6555a264-bce2-4535-822b-7e090cecedb3.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-59117a89-ef7d-41ab-b645-32a774bf8647",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-59117a89-ef7d-41ab-b645-32a774bf8647",
+      "origen": "feed",
+      "ruta_local": "expedientes\\300_2026_00590__21009879\\documentos\\06_GENERAL_2026-59117a89-ef7d-41ab-b645-32a774bf8647.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-74b5dba2-109a-4178-911b-8d6c888707cb",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-74b5dba2-109a-4178-911b-8d6c888707cb",
+      "origen": "feed",
+      "ruta_local": "expedientes\\300_2026_00590__21009879\\documentos\\07_GENERAL_2026-74b5dba2-109a-4178-911b-8d6c888707cb.html",
+      "error": null
+    }
+  ]
+}

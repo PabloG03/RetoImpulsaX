@@ -1,0 +1,1584 @@
+18:34:42 | INFO    | Expedientes a analizar: 10
+18:34:42 | INFO    | [1/10] 0008-26GPSU__21009748
+18:34:48 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:34:48 | INFO    | [2/10] 006_26001719__20997736
+18:34:55 | INFO    |   → VALIDA
+18:34:55 | INFO    | [3/10] 0098-26__21009502
+18:34:57 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+18:34:57 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:34:57 | INFO    | [4/10] 00_2026-155__21001615
+18:34:57 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:34:57 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:34:57 | DEBUG   |   aviso: no hay PPT legible
+18:34:57 | INFO    | [5/10] 00_2026-166__21000536
+18:34:57 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:34:57 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:34:57 | DEBUG   |   aviso: no hay PPT legible
+18:34:57 | INFO    | [6/10] 01-0425-2026__21000753
+18:34:57 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:34:57 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:34:57 | DEBUG   |   aviso: no hay PPT legible
+18:34:57 | INFO    | [7/10] 010026P80996__21001538
+18:34:57 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:34:57 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:34:57 | DEBUG   |   aviso: no hay PPT legible
+18:34:57 | INFO    | [8/10] 03_2026__21000451
+18:34:57 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:34:57 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:34:57 | DEBUG   |   aviso: no hay PPT legible
+18:34:57 | INFO    | [9/10] 090311_CM_26-431__21001489
+18:34:57 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:34:57 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:34:57 | DEBUG   |   aviso: no hay PPT legible
+18:34:57 | INFO    | [10/10] 100_26__21000349
+18:34:57 | INFO    |   → VALIDA
+18:34:57 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:34:57 | DEBUG   |   aviso: no hay PPT legible
+18:34:57 | INFO    | Válidas: 2 · En duda: 5 · Descartadas: 3
+18:34:57 | INFO    | Informe: C:\Users\Usuario\Desktop\Proyectos\Reto2\output_2026_11_24\informe_4_bloques.md
+18:34:57 | INFO    | JSON:    C:\Users\Usuario\Desktop\Proyectos\Reto2\output_2026_11_24\informe_4_bloques.json
+18:42:39 | INFO    | Expedientes a analizar: 205
+18:42:39 | INFO    | [1/205] 0008-26GPSU__21009748
+18:42:45 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:42:45 | INFO    | [2/205] 006_26001719__20997736
+18:42:51 | INFO    |   → VALIDA
+18:42:51 | INFO    | [3/205] 0098-26__21009502
+18:42:53 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+18:42:53 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:42:53 | INFO    | [4/205] 00_2026-155__21001615
+18:42:53 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:42:53 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:42:53 | DEBUG   |   aviso: no hay PPT legible
+18:42:53 | INFO    | [5/205] 00_2026-166__21000536
+18:42:53 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:42:53 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:42:53 | DEBUG   |   aviso: no hay PPT legible
+18:42:53 | INFO    | [6/205] 01-0425-2026__21000753
+18:42:53 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:42:53 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:42:53 | DEBUG   |   aviso: no hay PPT legible
+18:42:53 | INFO    | [7/205] 010026P80996__21001538
+18:42:53 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:42:53 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:42:53 | DEBUG   |   aviso: no hay PPT legible
+18:42:53 | INFO    | [8/205] 03_2026__21000451
+18:42:53 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:42:53 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:42:53 | DEBUG   |   aviso: no hay PPT legible
+18:42:53 | INFO    | [9/205] 090311_CM_26-431__21001489
+18:42:53 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:42:53 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:42:53 | DEBUG   |   aviso: no hay PPT legible
+18:42:53 | INFO    | [10/205] 100_26__21000349
+18:42:53 | INFO    |   → VALIDA
+18:42:53 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:42:53 | DEBUG   |   aviso: no hay PPT legible
+18:42:53 | INFO    | [11/205] 1102C2026075__21001056
+18:42:53 | INFO    |   → VALIDA
+18:42:53 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:42:53 | DEBUG   |   aviso: no hay PPT legible
+18:42:53 | INFO    | [12/205] 1126.1026R__21009773
+18:42:59 | INFO    |   → VALIDA
+18:42:59 | INFO    | [13/205] 1138_2026__21001323
+18:42:59 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:42:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:42:59 | DEBUG   |   aviso: no hay PPT legible
+18:42:59 | INFO    | [14/205] 11700_2026__21000478
+18:42:59 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:42:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:42:59 | DEBUG   |   aviso: no hay PPT legible
+18:42:59 | INFO    | [15/205] 1171_2026__21001420
+18:42:59 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:42:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:42:59 | DEBUG   |   aviso: no hay PPT legible
+18:42:59 | INFO    | [16/205] 118556_2026__21001522
+18:42:59 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:42:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:42:59 | DEBUG   |   aviso: no hay PPT legible
+18:42:59 | INFO    | [17/205] 11L2027_SBAD_3.1.1_0004__21001168
+18:42:59 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:42:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:42:59 | DEBUG   |   aviso: no hay PPT legible
+18:42:59 | INFO    | [18/205] 11L2027_SBAD_3.1.1_0005__21001084
+18:42:59 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:42:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:42:59 | DEBUG   |   aviso: no hay PPT legible
+18:42:59 | INFO    | [19/205] 1208_2026__21001457
+18:42:59 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:42:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:42:59 | DEBUG   |   aviso: no hay PPT legible
+18:42:59 | INFO    | [20/205] 1224_2026__21001284
+18:42:59 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:42:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:42:59 | DEBUG   |   aviso: no hay PPT legible
+18:42:59 | INFO    | [21/205] 12251_2026__21001209
+18:42:59 | INFO    |   → VALIDA
+18:42:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:42:59 | DEBUG   |   aviso: no hay PPT legible
+18:42:59 | INFO    | [22/205] 1241_2026__21001207
+18:42:59 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:42:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:42:59 | DEBUG   |   aviso: no hay PPT legible
+18:42:59 | INFO    | [23/205] 1243_2026__20987266
+18:42:59 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:42:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:42:59 | DEBUG   |   aviso: no hay PPT legible
+18:42:59 | INFO    | [24/205] 145_2023_00612.2.115__21009520
+18:43:01 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:43:01 | DEBUG   |   aviso: no hay PPT legible
+18:43:01 | INFO    | [25/205] 17-26_AM-SE-16-24__21009796
+18:43:01 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:43:01 | DEBUG   |   aviso: no hay PPT legible
+18:43:01 | INFO    | [26/205] 18-26_AM-SE-16-24__21009797
+18:43:01 | INFO    |   → VALIDA
+18:43:01 | DEBUG   |   aviso: no hay PPT legible
+18:43:01 | INFO    | [27/205] 180_2026_Medellin__21009887
+18:43:02 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:43:02 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:43:02 | DEBUG   |   aviso: no hay PPT legible
+18:43:02 | INFO    | [28/205] 2.26_20830.5011_01__20999935
+18:43:02 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:43:02 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:43:02 | DEBUG   |   aviso: no hay PPT legible
+18:43:02 | INFO    | [29/205] 2024.10.SDA.037__20997698
+18:43:02 | INFO    |   → VALIDA
+18:43:02 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:43:02 | DEBUG   |   aviso: no hay PPT legible
+18:43:02 | INFO    | [30/205] 202505250028_P__21009599
+18:43:02 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:43:02 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:43:02 | DEBUG   |   aviso: no hay PPT legible
+18:43:02 | INFO    | [31/205] 2026-02__20997692
+18:43:09 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:43:09 | INFO    | [32/205] 2026-065__21009401
+18:43:13 | INFO    |   → VALIDA
+18:43:13 | DEBUG   |   aviso: 04_ANEXO_MODELO_OFERTA.xlsx: formato no soportado (.xlsx)
+18:43:13 | INFO    | [33/205] 2026-P215__21009565
+18:43:24 | INFO    |   → VALIDA
+18:43:24 | DEBUG   |   aviso: 03_PPT_PPT.pdf: PDF sin apenas texto: posiblemente escaneado (requiere OCR)
+18:43:24 | INFO    | [34/205] 20260000070C__21000268
+18:43:24 | INFO    |   → VALIDA
+18:43:24 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:43:24 | DEBUG   |   aviso: no hay PPT legible
+18:43:24 | INFO    | [35/205] 20260000073C__21000225
+18:43:24 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:43:24 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:43:24 | DEBUG   |   aviso: no hay PPT legible
+18:43:24 | INFO    | [36/205] 2026000129_SERV_HAC__21008927
+18:43:32 | INFO    |   → VALIDA
+18:43:32 | DEBUG   |   aviso: 03_ANEXO_Dec_Responsable.doc: formato .doc antiguo: instala antiword o catdoc para leerlo
+18:43:32 | DEBUG   |   aviso: 04_ANEXO_Anexo_II.doc: formato .doc antiguo: instala antiword o catdoc para leerlo
+18:43:32 | DEBUG   |   aviso: 05_ANEXO_Mod_Proposicion.doc: formato .doc antiguo: instala antiword o catdoc para leerlo
+18:43:32 | INFO    | [37/205] 2026080SUMASA__21009813
+18:43:43 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:43:43 | INFO    | [38/205] 202647659__21001299
+18:43:43 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:43:43 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:43:43 | DEBUG   |   aviso: no hay PPT legible
+18:43:43 | INFO    | [39/205] 2026_043208__21000040
+18:43:43 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:43:43 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:43:43 | DEBUG   |   aviso: no hay PPT legible
+18:43:43 | INFO    | [40/205] 2026_043526__21001154
+18:43:43 | INFO    |   → VALIDA
+18:43:43 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:43:43 | DEBUG   |   aviso: no hay PPT legible
+18:43:43 | INFO    | [41/205] 2026_043541__21000091
+18:43:43 | INFO    |   → VALIDA
+18:43:43 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:43:43 | DEBUG   |   aviso: no hay PPT legible
+18:43:43 | INFO    | [42/205] 2026_1053__20999902
+18:43:43 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:43:43 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:43:43 | DEBUG   |   aviso: no hay PPT legible
+18:43:43 | INFO    | [43/205] 2026_1059__20999921
+18:43:43 | INFO    |   → VALIDA
+18:43:43 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:43:43 | DEBUG   |   aviso: no hay PPT legible
+18:43:43 | INFO    | [44/205] 2026_AR45U_00002346E__21008359
+18:43:44 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:43:44 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:43:44 | DEBUG   |   aviso: no hay PPT legible
+18:43:44 | INFO    | [45/205] 2026_CMPRI_00523__21000906
+18:43:44 | INFO    |   → VALIDA
+18:43:44 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:43:44 | DEBUG   |   aviso: no hay PPT legible
+18:43:44 | INFO    | [46/205] 2026_CMSER_00327__21000240
+18:43:44 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:43:44 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:43:44 | DEBUG   |   aviso: no hay PPT legible
+18:43:44 | INFO    | [47/205] 2026_CMSER_00346__21000262
+18:43:44 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:43:44 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:43:44 | DEBUG   |   aviso: no hay PPT legible
+18:43:44 | INFO    | [48/205] 2026_CMSUM_00324__21000278
+18:43:44 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:43:44 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:43:44 | DEBUG   |   aviso: no hay PPT legible
+18:43:44 | INFO    | [49/205] 2026_CMSUM_00333__21000295
+18:43:44 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:43:44 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:43:44 | DEBUG   |   aviso: no hay PPT legible
+18:43:44 | INFO    | [50/205] 2026_CO_SSUM_0046__20997613
+18:43:55 | INFO    |   → VALIDA
+18:43:55 | DEBUG   |   aviso: la suma de puntos del baremo es 15 (no 100): revisar
+18:43:55 | INFO    | [51/205] 2026_D22200_006-305_00007__21001588
+18:43:55 | INFO    |   → VALIDA
+18:43:55 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:43:55 | DEBUG   |   aviso: no hay PPT legible
+18:43:55 | INFO    | [52/205] 2026_EA15_00002788__21009820
+18:44:08 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:44:08 | DEBUG   |   aviso: 01_PCAP_19_PCAP_2788_v3_FDO.pdf: leídas solo 150 de 155 páginas
+18:44:08 | INFO    | [53/205] 2026_NSP_001174__21008956
+18:44:09 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:44:09 | DEBUG   |   aviso: no hay PPT legible
+18:44:09 | INFO    | [54/205] 2026_NSP_001175__21008943
+18:44:10 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA; importe sin IVA no verificable)
+18:44:10 | DEBUG   |   aviso: no hay PPT legible
+18:44:10 | INFO    | [55/205] 2026_SP01010020_00001216E__20999918
+18:44:10 | INFO    |   → VALIDA
+18:44:10 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:44:10 | DEBUG   |   aviso: no hay PPT legible
+18:44:10 | INFO    | [56/205] 2026CONTRA000112__21009461
+18:44:16 | INFO    |   → VALIDA
+18:44:16 | INFO    | [57/205] 2026EtL00064__20999987
+18:44:16 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:44:16 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:44:16 | DEBUG   |   aviso: no hay PPT legible
+18:44:16 | INFO    | [58/205] 2026IN000240__21001309
+18:44:16 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:44:16 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:44:16 | DEBUG   |   aviso: no hay PPT legible
+18:44:16 | INFO    | [59/205] 2026kqy00032__21001240
+18:44:16 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:44:16 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:44:16 | DEBUG   |   aviso: no hay PPT legible
+18:44:16 | INFO    | [60/205] 2026kqy00047__21000384
+18:44:16 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:44:16 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:44:16 | DEBUG   |   aviso: no hay PPT legible
+18:44:16 | INFO    | [61/205] 2026M00000184__20999930
+18:44:16 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:44:16 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:44:16 | DEBUG   |   aviso: no hay PPT legible
+18:44:16 | INFO    | [62/205] 2026SU21665CM__21001344
+18:44:17 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:44:17 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:44:17 | DEBUG   |   aviso: no hay PPT legible
+18:44:17 | INFO    | [63/205] 202_2026__21000570
+18:44:17 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:44:17 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:44:17 | DEBUG   |   aviso: no hay PPT legible
+18:44:17 | INFO    | [64/205] 205_2026_52128__21000074
+18:44:18 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:44:18 | DEBUG   |   aviso: no hay PPT legible
+18:44:18 | INFO    | [65/205] 22026016527__21000975
+18:44:19 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:44:19 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:44:19 | DEBUG   |   aviso: no hay PPT legible
+18:44:19 | INFO    | [66/205] 24802_2026__21000001
+18:44:19 | INFO    |   → VALIDA
+18:44:19 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:44:19 | DEBUG   |   aviso: no hay PPT legible
+18:44:19 | INFO    | [67/205] 25476_2026__21000534
+18:44:19 | INFO    |   → VALIDA
+18:44:19 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:44:19 | DEBUG   |   aviso: no hay PPT legible
+18:44:19 | INFO    | [68/205] 2611MS04__20997733
+18:44:22 | INFO    |   → VALIDA
+18:44:22 | INFO    | [69/205] 26_043_SR_FJS_CM__21001368
+18:44:22 | INFO    |   → VALIDA
+18:44:22 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:44:22 | DEBUG   |   aviso: no hay PPT legible
+18:44:22 | INFO    | [70/205] 26_11_L1_34__20997788
+18:44:22 | INFO    |   → VALIDA
+18:44:22 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:44:22 | DEBUG   |   aviso: no hay PPT legible
+18:44:22 | INFO    | [71/205] 26_ANT_46592__21008567
+18:44:27 | INFO    |   → VALIDA
+18:44:27 | INFO    | [72/205] 26_ANT_59252__21009788
+18:44:30 | INFO    |   → VALIDA
+18:44:30 | INFO    | [73/205] 300_2026_00590__21009879
+18:44:38 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:44:38 | INFO    | [74/205] 300_2026_03189__21001449
+18:44:39 | INFO    |   → VALIDA
+18:44:39 | INFO    | [75/205] 300_2026_03574__21000339
+18:44:39 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+18:44:39 | DEBUG   |   aviso: no hay PPT legible
+18:44:39 | INFO    | [76/205] 300_2026_03578__21001755
+18:44:40 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:44:40 | DEBUG   |   aviso: no hay PPT legible
+18:44:40 | INFO    | [77/205] 300_2026_03665__20999982
+18:44:41 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:44:41 | DEBUG   |   aviso: no hay PPT legible
+18:44:41 | INFO    | [78/205] 306_2026__21001019
+18:44:41 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:44:41 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:44:41 | DEBUG   |   aviso: no hay PPT legible
+18:44:41 | INFO    | [79/205] 310_26__21009809
+18:44:49 | INFO    |   → VALIDA
+18:44:49 | INFO    | [80/205] 337_26__21000755
+18:44:49 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:44:49 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:44:49 | DEBUG   |   aviso: no hay PPT legible
+18:44:49 | INFO    | [81/205] 34_2026__21009444
+18:45:04 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:45:04 | INFO    | [82/205] 35750_2026__21000495
+18:45:05 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:45:05 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:45:05 | DEBUG   |   aviso: no hay PPT legible
+18:45:05 | INFO    | [83/205] 413cm.26__21001645
+18:45:06 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:45:06 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:45:06 | DEBUG   |   aviso: no hay PPT legible
+18:45:06 | INFO    | [84/205] 5100078959_AM_suministro_equipos_informaticos__21009829
+18:45:17 | INFO    |   → DESCARTADA (importe sin IVA 214.300,00 € ≥ 70.000,00 €; falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:45:17 | INFO    | [85/205] 511_2026_86629__21001334
+18:45:20 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:45:20 | DEBUG   |   aviso: no hay PPT legible
+18:45:20 | INFO    | [86/205] 5680_2026__21001432
+18:45:20 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:45:20 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:45:20 | DEBUG   |   aviso: no hay PPT legible
+18:45:20 | INFO    | [87/205] 596_2026__21000541
+18:45:21 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:45:21 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:45:21 | DEBUG   |   aviso: no hay PPT legible
+18:45:21 | INFO    | [88/205] 60_CM-1577_26__20999894
+18:45:21 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:45:21 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:45:21 | DEBUG   |   aviso: no hay PPT legible
+18:45:21 | INFO    | [89/205] 61_O_26_OB_GE_M_0654__21000107
+18:45:22 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:45:22 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:45:22 | DEBUG   |   aviso: no hay PPT legible
+18:45:22 | INFO    | [90/205] 61_T_26_SS_GE_M_0583__21000412
+18:45:23 | INFO    |   → VALIDA
+18:45:23 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:45:23 | INFO    | [91/205] 690_2026__21009715
+18:45:23 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:45:23 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:45:23 | DEBUG   |   aviso: no hay PPT legible
+18:45:23 | INFO    | [92/205] 8004330008-2026-0011604__20997641
+18:45:33 | INFO    |   → VALIDA
+18:45:33 | INFO    | [93/205] 873_2026__21000302
+18:45:34 | INFO    |   → VALIDA
+18:45:34 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:45:34 | DEBUG   |   aviso: no hay PPT legible
+18:45:34 | INFO    | [94/205] 898_2026__21000845
+18:45:35 | INFO    |   → VALIDA
+18:45:35 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:45:35 | DEBUG   |   aviso: no hay PPT legible
+18:45:35 | INFO    | [95/205] 914787_26__20997661
+18:45:40 | INFO    |   → VALIDA
+18:45:40 | INFO    | [96/205] 9200_2026__20999965
+18:45:42 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:45:42 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:45:42 | DEBUG   |   aviso: no hay PPT legible
+18:45:42 | INFO    | [97/205] 962_2026__20997611
+18:45:58 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+18:45:58 | DEBUG   |   aviso: la suma de puntos del baremo es 50 (no 100): revisar
+18:45:58 | INFO    | [98/205] 99_2026__21000686
+18:45:58 | INFO    |   → VALIDA
+18:45:58 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:45:58 | DEBUG   |   aviso: no hay PPT legible
+18:45:58 | INFO    | [99/205] A_SER-035830_2026__20997803
+18:46:13 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:46:13 | DEBUG   |   aviso: la suma de puntos del baremo es 200 (no 100): revisar
+18:46:13 | INFO    | [100/205] AST-2026-MN-00023__21001491
+18:46:15 | INFO    |   → VALIDA
+18:46:15 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:15 | INFO    | [101/205] B2026_016126__21000804
+18:46:15 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:46:15 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:15 | DEBUG   |   aviso: no hay PPT legible
+18:46:15 | INFO    | [102/205] B2026_017741__21001187
+18:46:15 | INFO    |   → VALIDA
+18:46:15 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:15 | DEBUG   |   aviso: no hay PPT legible
+18:46:15 | INFO    | [103/205] B2026_017790__21001188
+18:46:16 | INFO    |   → VALIDA
+18:46:16 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:16 | DEBUG   |   aviso: no hay PPT legible
+18:46:16 | INFO    | [104/205] B2026_017872__21001253
+18:46:16 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:46:16 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:16 | DEBUG   |   aviso: no hay PPT legible
+18:46:16 | INFO    | [105/205] B2026_017994__21001181
+18:46:16 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:46:16 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:16 | DEBUG   |   aviso: no hay PPT legible
+18:46:16 | INFO    | [106/205] B2026_018374__21000076
+18:46:17 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:46:17 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:17 | DEBUG   |   aviso: no hay PPT legible
+18:46:17 | INFO    | [107/205] B2026_018411__21000053
+18:46:17 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:46:17 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:17 | DEBUG   |   aviso: no hay PPT legible
+18:46:17 | INFO    | [108/205] B2026_018419__21001442
+18:46:17 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:46:17 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:17 | DEBUG   |   aviso: no hay PPT legible
+18:46:17 | INFO    | [109/205] B2026_018438__21001069
+18:46:17 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+18:46:17 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:17 | DEBUG   |   aviso: no hay PPT legible
+18:46:17 | INFO    | [110/205] B2026_018456__21000066
+18:46:17 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:46:17 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:17 | DEBUG   |   aviso: no hay PPT legible
+18:46:17 | INFO    | [111/205] B2026_018475__21001068
+18:46:18 | INFO    |   → VALIDA
+18:46:18 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:18 | DEBUG   |   aviso: no hay PPT legible
+18:46:18 | INFO    | [112/205] B2026_019120__21000077
+18:46:18 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:46:18 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:18 | DEBUG   |   aviso: no hay PPT legible
+18:46:18 | INFO    | [113/205] B2026_019136__21000083
+18:46:18 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:46:18 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:18 | DEBUG   |   aviso: no hay PPT legible
+18:46:18 | INFO    | [114/205] B2026_019259__21000368
+18:46:18 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:46:18 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:18 | DEBUG   |   aviso: no hay PPT legible
+18:46:18 | INFO    | [115/205] B2026_019325__21001485
+18:46:19 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:46:19 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:19 | DEBUG   |   aviso: no hay PPT legible
+18:46:19 | INFO    | [116/205] B2026_019365__20999960
+18:46:19 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:46:19 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:19 | DEBUG   |   aviso: no hay PPT legible
+18:46:19 | INFO    | [117/205] B2026_019366__20999959
+18:46:19 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:46:19 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:19 | DEBUG   |   aviso: no hay PPT legible
+18:46:19 | INFO    | [118/205] B2026_019373__20999957
+18:46:20 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:46:20 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:20 | DEBUG   |   aviso: no hay PPT legible
+18:46:20 | INFO    | [119/205] B2026_019378__20999953
+18:46:20 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:46:20 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:20 | DEBUG   |   aviso: no hay PPT legible
+18:46:20 | INFO    | [120/205] B2026_019380__20999951
+18:46:20 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:46:20 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:20 | DEBUG   |   aviso: no hay PPT legible
+18:46:20 | INFO    | [121/205] B2026_019383__20999950
+18:46:21 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:46:21 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:21 | DEBUG   |   aviso: no hay PPT legible
+18:46:21 | INFO    | [122/205] B2026_019392__20999949
+18:46:21 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:46:21 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:21 | DEBUG   |   aviso: no hay PPT legible
+18:46:21 | INFO    | [123/205] B2026_019393__20999947
+18:46:21 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:46:21 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:21 | DEBUG   |   aviso: no hay PPT legible
+18:46:21 | INFO    | [124/205] B2026_019394__20999945
+18:46:21 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:46:21 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:21 | DEBUG   |   aviso: no hay PPT legible
+18:46:21 | INFO    | [125/205] B2027_000330__21001172
+18:46:22 | INFO    |   → VALIDA
+18:46:22 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:22 | DEBUG   |   aviso: no hay PPT legible
+18:46:22 | INFO    | [126/205] B2027_000419__21001176
+18:46:22 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:46:22 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:22 | DEBUG   |   aviso: no hay PPT legible
+18:46:22 | INFO    | [127/205] B2027_000599__21000946
+18:46:22 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:46:22 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:22 | DEBUG   |   aviso: no hay PPT legible
+18:46:22 | INFO    | [128/205] CBA5543_2026__21009284
+18:46:22 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:46:22 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:22 | DEBUG   |   aviso: no hay PPT legible
+18:46:22 | INFO    | [129/205] CBA5650_2026__21009282
+18:46:22 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:46:22 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:22 | DEBUG   |   aviso: no hay PPT legible
+18:46:22 | INFO    | [130/205] CBA5885_2026__21009297
+18:46:22 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:46:22 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:22 | DEBUG   |   aviso: no hay PPT legible
+18:46:22 | INFO    | [131/205] CESDA_2089_2026__21009880
+18:46:33 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+18:46:33 | INFO    | [132/205] CM-EASP26_026__21001152
+18:46:36 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:46:36 | INFO    | [133/205] CM-FEI26_010__21000002
+18:46:38 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:46:38 | INFO    | [134/205] CM_2026_047_CND__21000347
+18:46:38 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:46:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:38 | DEBUG   |   aviso: no hay PPT legible
+18:46:38 | INFO    | [135/205] CM_2026_050_CND__21000408
+18:46:38 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:46:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:38 | DEBUG   |   aviso: no hay PPT legible
+18:46:38 | INFO    | [136/205] CM_21_2026__21000896
+18:46:38 | INFO    |   → VALIDA
+18:46:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:38 | DEBUG   |   aviso: no hay PPT legible
+18:46:38 | INFO    | [137/205] CM_2644_2026__21001325
+18:46:38 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:46:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:38 | DEBUG   |   aviso: no hay PPT legible
+18:46:38 | INFO    | [138/205] CM_431-2026__21022257
+18:46:38 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:46:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:38 | DEBUG   |   aviso: no hay PPT legible
+18:46:38 | INFO    | [139/205] CM_TU_PSTD_2026_07__20999835
+18:46:38 | INFO    |   → VALIDA
+18:46:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:38 | DEBUG   |   aviso: no hay PPT legible
+18:46:38 | INFO    | [140/205] CM_TU_PSTD_2026_08__20999837
+18:46:38 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:46:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:46:38 | DEBUG   |   aviso: no hay PPT legible
+18:46:38 | INFO    | [141/205] CMAYOR_2026_SPTD0_0045__21009510
+18:46:58 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:46:58 | INFO    | [142/205] CMAYOR_2026_SPTD0_0048__21009588
+18:47:17 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:47:17 | INFO    | [143/205] CMENOR_2026_CONSE_024__21000568
+18:47:18 | INFO    |   → VALIDA
+18:47:18 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:18 | INFO    | [144/205] CMN06_2026_31978__21000818
+18:47:18 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:47:18 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:18 | DEBUG   |   aviso: no hay PPT legible
+18:47:18 | INFO    | [145/205] CO-2026_002052__21001773
+18:47:18 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:47:18 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:18 | DEBUG   |   aviso: no hay PPT legible
+18:47:18 | INFO    | [146/205] CON-MEN_2026000235__21001061
+18:47:18 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:47:18 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:18 | DEBUG   |   aviso: no hay PPT legible
+18:47:18 | INFO    | [147/205] CON-MEN_2026000237__21000994
+18:47:18 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:47:18 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:18 | DEBUG   |   aviso: no hay PPT legible
+18:47:18 | INFO    | [148/205] CONMIX-0310_2026__20997668
+18:47:29 | INFO    |   → VALIDA
+18:47:29 | INFO    | [149/205] CONTM_2026_0000114481__21001126
+18:47:29 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:47:29 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:29 | DEBUG   |   aviso: no hay PPT legible
+18:47:29 | INFO    | [150/205] CONTM_2026_0000222413__21000805
+18:47:29 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:47:29 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:29 | DEBUG   |   aviso: no hay PPT legible
+18:47:29 | INFO    | [151/205] CTRL_28_99_2026_0816__20999999
+18:47:29 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:47:29 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:29 | DEBUG   |   aviso: no hay PPT legible
+18:47:29 | INFO    | [152/205] E2026026141__21000785
+18:47:29 | INFO    |   → VALIDA
+18:47:29 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:29 | DEBUG   |   aviso: no hay PPT legible
+18:47:29 | INFO    | [153/205] E65_2026__21009242
+18:47:29 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:47:29 | DEBUG   |   aviso: 01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf: PDF sin apenas texto: posiblemente escaneado (requiere OCR)
+18:47:29 | DEBUG   |   aviso: 02_PCAP_E65-2026_3-PLIEGO_ADMIN_Censurado.pdf: PDF sin apenas texto: posiblemente escaneado (requiere OCR)
+18:47:29 | DEBUG   |   aviso: 03_PPT_E65-2026_1-PLIEGO_TECNICO.pdf: PDF sin apenas texto: posiblemente escaneado (requiere OCR)
+18:47:29 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:29 | DEBUG   |   aviso: no hay PPT legible
+18:47:29 | INFO    | [154/205] Expte._2026_057__21000705
+18:47:30 | INFO    |   → VALIDA
+18:47:30 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:30 | INFO    | [155/205] Expte._2026_060__21000748
+18:47:30 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:47:30 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:30 | INFO    | [156/205] GEST-PPT-SERCOM-11.26__21008432
+18:47:30 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:47:30 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:30 | DEBUG   |   aviso: no hay PPT legible
+18:47:30 | INFO    | [157/205] INF_2026_85__21001261
+18:47:30 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:47:30 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:30 | DEBUG   |   aviso: no hay PPT legible
+18:47:30 | INFO    | [158/205] J_0059_M_26_1__21001679
+18:47:30 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:47:30 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:30 | DEBUG   |   aviso: no hay PPT legible
+18:47:30 | INFO    | [159/205] LIC_000014_2026__21009380
+18:47:41 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+18:47:41 | DEBUG   |   aviso: 03_ANEXO_LIC_000014_2026.xml: formato no soportado (.xml)
+18:47:41 | INFO    | [160/205] M_AL_174_26__21001083
+18:47:41 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:47:41 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:41 | DEBUG   |   aviso: no hay PPT legible
+18:47:41 | INFO    | [161/205] M_AL_175_26__21000658
+18:47:41 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:47:41 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:41 | DEBUG   |   aviso: no hay PPT legible
+18:47:41 | INFO    | [162/205] M_CU_61_26-04__21000069
+18:47:41 | INFO    |   → VALIDA
+18:47:41 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:41 | DEBUG   |   aviso: no hay PPT legible
+18:47:41 | INFO    | [163/205] MEN_2026000937__21000769
+18:47:41 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:47:41 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:41 | DEBUG   |   aviso: no hay PPT legible
+18:47:41 | INFO    | [164/205] MEN_2026001299__21000842
+18:47:41 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:47:41 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:41 | DEBUG   |   aviso: no hay PPT legible
+18:47:41 | INFO    | [165/205] MEN_2026001336__21000404
+18:47:41 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:47:42 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:42 | DEBUG   |   aviso: no hay PPT legible
+18:47:42 | INFO    | [166/205] MEN_SERV_A09_2026000901__21000194
+18:47:42 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:47:42 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:42 | DEBUG   |   aviso: no hay PPT legible
+18:47:42 | INFO    | [167/205] N202600613__21000274
+18:47:42 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:47:42 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:42 | DEBUG   |   aviso: no hay PPT legible
+18:47:42 | INFO    | [168/205] OBR-MEN_INFRAESTRUCT2026000274__21000006
+18:47:42 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:47:42 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:42 | DEBUG   |   aviso: no hay PPT legible
+18:47:42 | INFO    | [169/205] P-2026-979__21000891
+18:47:42 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:47:42 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:42 | DEBUG   |   aviso: no hay PPT legible
+18:47:42 | INFO    | [170/205] P4102600F-2026_000199-PES__21001465
+18:47:43 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:47:43 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:43 | DEBUG   |   aviso: no hay PPT legible
+18:47:43 | INFO    | [171/205] P4109400D-2026_000105-PEM__21000241
+18:47:43 | INFO    |   → VALIDA
+18:47:43 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:43 | DEBUG   |   aviso: no hay PPT legible
+18:47:43 | INFO    | [172/205] P_302-26__21001756
+18:47:43 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:47:43 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:43 | DEBUG   |   aviso: no hay PPT legible
+18:47:43 | INFO    | [173/205] PcPG_2026_829652__20997632
+18:47:46 | INFO    |   → VALIDA
+18:47:46 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:46 | DEBUG   |   aviso: no hay PPT legible
+18:47:46 | INFO    | [174/205] PR-2027-50__20997673
+18:47:56 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:47:56 | INFO    | [175/205] PRM_2026_0000052613__21000072
+18:47:56 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:47:56 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:56 | DEBUG   |   aviso: no hay PPT legible
+18:47:56 | INFO    | [176/205] PRM_2026_0000095146__21001115
+18:47:56 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:47:56 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:56 | DEBUG   |   aviso: no hay PPT legible
+18:47:56 | INFO    | [177/205] PRM_2026_0000095149__21000917
+18:47:56 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+18:47:56 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:56 | DEBUG   |   aviso: no hay PPT legible
+18:47:56 | INFO    | [178/205] PRM_2026_0000115688__21000020
+18:47:57 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:47:57 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:57 | DEBUG   |   aviso: no hay PPT legible
+18:47:57 | INFO    | [179/205] PRM_2026_0000115689__21000168
+18:47:57 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:47:57 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:57 | DEBUG   |   aviso: no hay PPT legible
+18:47:57 | INFO    | [180/205] PRM_2026_0000127694__21001367
+18:47:58 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:47:58 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:58 | DEBUG   |   aviso: no hay PPT legible
+18:47:58 | INFO    | [181/205] PRM_2026_0000127698__21001356
+18:47:59 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:47:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:59 | DEBUG   |   aviso: no hay PPT legible
+18:47:59 | INFO    | [182/205] PRM_2026_0000127700__21001321
+18:47:59 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:47:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:47:59 | DEBUG   |   aviso: no hay PPT legible
+18:47:59 | INFO    | [183/205] PRM_2026_0000127703__21001311
+18:48:00 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:48:00 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:48:00 | DEBUG   |   aviso: no hay PPT legible
+18:48:00 | INFO    | [184/205] PRM_2026_0000127705__21001288
+18:48:00 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:48:00 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:48:00 | DEBUG   |   aviso: no hay PPT legible
+18:48:00 | INFO    | [185/205] PRM_2026_0000127720__21000095
+18:48:01 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:48:01 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:48:01 | DEBUG   |   aviso: no hay PPT legible
+18:48:01 | INFO    | [186/205] PRM_2026_0000127722__21000051
+18:48:01 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:48:01 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:48:01 | DEBUG   |   aviso: no hay PPT legible
+18:48:01 | INFO    | [187/205] PRM_2026_0000127729__21000019
+18:48:02 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:48:02 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:48:02 | DEBUG   |   aviso: no hay PPT legible
+18:48:02 | INFO    | [188/205] PRM_2026_0000132853__21000223
+18:48:02 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:48:02 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:48:02 | DEBUG   |   aviso: no hay PPT legible
+18:48:02 | INFO    | [189/205] PRM_2026_0000136672__21000171
+18:48:03 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:48:03 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:48:03 | DEBUG   |   aviso: no hay PPT legible
+18:48:03 | INFO    | [190/205] PRM_2026_0000140931__21001266
+18:48:03 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:48:03 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:48:03 | DEBUG   |   aviso: no hay PPT legible
+18:48:03 | INFO    | [191/205] PRM_2026_0000140932__21001434
+18:48:03 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:48:03 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:48:03 | DEBUG   |   aviso: no hay PPT legible
+18:48:03 | INFO    | [192/205] PRORROGA_1_PAS02-24_CDENUNCIAS__21009574
+18:48:03 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+18:48:03 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:48:03 | INFO    | [193/205] S-04790-2026__21009630
+18:48:05 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+18:48:05 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:48:05 | INFO    | [194/205] SA-2027-104__20997574
+18:48:05 | INFO    |   → VALIDA
+18:48:05 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:48:05 | DEBUG   |   aviso: no hay PPT legible
+18:48:05 | INFO    | [195/205] SA-2027-95__20997572
+18:48:05 | INFO    |   → VALIDA
+18:48:05 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:48:05 | DEBUG   |   aviso: no hay PPT legible
+18:48:05 | INFO    | [196/205] SCT2026000011__21009355
+18:48:14 | INFO    |   → VALIDA
+18:48:14 | INFO    | [197/205] SDA_TIC_3-21CC_2026_SGISE_0016_CES__21009665
+18:48:15 | INFO    |   → VALIDA
+18:48:15 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:48:15 | DEBUG   |   aviso: no hay PPT legible
+18:48:15 | INFO    | [198/205] SE_310_26__21009322
+18:48:24 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:48:24 | INFO    | [199/205] SU0162026__21009836
+18:48:33 | INFO    |   → VALIDA
+18:48:33 | INFO    | [200/205] T-SU_20.03_042024_10.7__21009674
+18:48:33 | INFO    |   → VALIDA
+18:48:33 | DEBUG   |   aviso: 03_ANEXO_Oferta_Lote_10_7.xlsx: formato no soportado (.xlsx)
+18:48:33 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:48:33 | INFO    | [201/205] T-SU_20.03_042024_5.2__21009711
+18:48:34 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+18:48:34 | DEBUG   |   aviso: 03_ANEXO_Oferta_Lote_5_2.xlsx: formato no soportado (.xlsx)
+18:48:34 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:48:34 | INFO    | [202/205] T-SU_20.03_042024_7.16__21009621
+18:48:34 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+18:48:34 | DEBUG   |   aviso: 02_ANEXO_Oferta_Lote_7_16.xlsx: formato no soportado (.xlsx)
+18:48:34 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:48:34 | INFO    | [203/205] T-SU_20.03_042024_9.3__21009609
+18:48:35 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+18:48:35 | DEBUG   |   aviso: 03_ANEXO_Oferta_Lote_9_3.xlsx: formato no soportado (.xlsx)
+18:48:35 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:48:35 | INFO    | [204/205] XP0973_2026__21001136
+18:48:35 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+18:48:35 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:48:35 | DEBUG   |   aviso: no hay PPT legible
+18:48:35 | INFO    | [205/205] Y10311P20124__21001620
+18:48:35 | INFO    |   → VALIDA
+18:48:35 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+18:48:35 | DEBUG   |   aviso: no hay PPT legible
+18:48:35 | INFO    | Válidas: 55 · En duda: 62 · Descartadas: 88
+18:48:35 | INFO    | Informe: C:\Users\Usuario\Desktop\Proyectos\Reto2\output_2026_11_24\informe_4_bloques.md
+18:48:35 | INFO    | JSON:    C:\Users\Usuario\Desktop\Proyectos\Reto2\output_2026_11_24\informe_4_bloques.json
+12:10:18 | INFO    | Expedientes a analizar: 10
+12:10:18 | INFO    | [1/10] 0008-26GPSU__21009748
+12:10:25 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:10:25 | INFO    | [2/10] 00301-2026_434__21031722
+12:10:25 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:10:25 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:10:25 | DEBUG   |   aviso: no hay PPT legible
+12:10:25 | INFO    | [3/10] 006_26001719__20997736
+12:10:32 | INFO    |   → VALIDA
+12:10:32 | INFO    | [4/10] 0098-26__21009502
+12:10:34 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+12:10:34 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:10:34 | INFO    | [5/10] 00_2026-155__21001615
+12:10:34 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:10:34 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:10:34 | DEBUG   |   aviso: no hay PPT legible
+12:10:34 | INFO    | [6/10] 00_2026-166__21000536
+12:10:34 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:10:34 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:10:34 | DEBUG   |   aviso: no hay PPT legible
+12:10:34 | INFO    | [7/10] 01-0425-2026__21000753
+12:10:34 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:10:34 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:10:34 | DEBUG   |   aviso: no hay PPT legible
+12:10:34 | INFO    | [8/10] 010026P80996__21001538
+12:10:34 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:10:34 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:10:34 | DEBUG   |   aviso: no hay PPT legible
+12:10:34 | INFO    | [9/10] 03_2026__21000451
+12:10:34 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:10:34 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:10:34 | DEBUG   |   aviso: no hay PPT legible
+12:10:34 | INFO    | [10/10] 090311_CM_26-431__21001489
+12:10:34 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:10:34 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:10:34 | DEBUG   |   aviso: no hay PPT legible
+12:10:34 | INFO    | Válidas: 1 · En duda: 6 · Descartadas: 3
+12:10:34 | INFO    | Informe: C:\Users\Usuario\Desktop\Proyectos\Reto2\output_2026_11_24\informe_4_bloques.md
+12:10:34 | INFO    | JSON:    C:\Users\Usuario\Desktop\Proyectos\Reto2\output_2026_11_24\informe_4_bloques.json
+12:47:51 | INFO    | Expedientes a analizar: 206
+12:47:51 | INFO    | [1/206] 0008-26GPSU__21009748
+12:47:57 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:47:57 | INFO    | [2/206] 00301-2026_434__21031722
+12:47:57 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:47:57 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:47:57 | DEBUG   |   aviso: no hay PPT legible
+12:47:57 | INFO    | [3/206] 006_26001719__20997736
+12:48:04 | INFO    |   → VALIDA
+12:48:04 | INFO    | [4/206] 0098-26__21009502
+12:48:06 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+12:48:06 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:06 | INFO    | [5/206] 00_2026-155__21001615
+12:48:06 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:06 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:06 | DEBUG   |   aviso: no hay PPT legible
+12:48:06 | INFO    | [6/206] 00_2026-166__21000536
+12:48:06 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:48:06 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:06 | DEBUG   |   aviso: no hay PPT legible
+12:48:06 | INFO    | [7/206] 01-0425-2026__21000753
+12:48:06 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:06 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:06 | DEBUG   |   aviso: no hay PPT legible
+12:48:06 | INFO    | [8/206] 010026P80996__21001538
+12:48:06 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:48:06 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:06 | DEBUG   |   aviso: no hay PPT legible
+12:48:06 | INFO    | [9/206] 03_2026__21000451
+12:48:06 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:06 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:06 | DEBUG   |   aviso: no hay PPT legible
+12:48:06 | INFO    | [10/206] 090311_CM_26-431__21001489
+12:48:06 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:06 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:06 | DEBUG   |   aviso: no hay PPT legible
+12:48:06 | INFO    | [11/206] 100_26__21000349
+12:48:06 | INFO    |   → VALIDA
+12:48:06 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:06 | DEBUG   |   aviso: no hay PPT legible
+12:48:06 | INFO    | [12/206] 1102C2026075__21001056
+12:48:06 | INFO    |   → VALIDA
+12:48:06 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:06 | DEBUG   |   aviso: no hay PPT legible
+12:48:06 | INFO    | [13/206] 1126.1026R__21009773
+12:48:13 | INFO    |   → VALIDA
+12:48:13 | INFO    | [14/206] 1138_2026__21001323
+12:48:13 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:48:13 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:13 | DEBUG   |   aviso: no hay PPT legible
+12:48:13 | INFO    | [15/206] 11700_2026__21000478
+12:48:13 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:48:13 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:13 | DEBUG   |   aviso: no hay PPT legible
+12:48:13 | INFO    | [16/206] 1171_2026__21001420
+12:48:13 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:48:13 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:13 | DEBUG   |   aviso: no hay PPT legible
+12:48:13 | INFO    | [17/206] 118556_2026__21001522
+12:48:13 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:13 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:13 | DEBUG   |   aviso: no hay PPT legible
+12:48:13 | INFO    | [18/206] 11L2027_SBAD_3.1.1_0004__21001168
+12:48:13 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:13 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:13 | DEBUG   |   aviso: no hay PPT legible
+12:48:13 | INFO    | [19/206] 11L2027_SBAD_3.1.1_0005__21001084
+12:48:13 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:13 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:13 | DEBUG   |   aviso: no hay PPT legible
+12:48:13 | INFO    | [20/206] 1208_2026__21001457
+12:48:13 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:13 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:13 | DEBUG   |   aviso: no hay PPT legible
+12:48:13 | INFO    | [21/206] 1224_2026__21001284
+12:48:13 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:48:13 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:13 | DEBUG   |   aviso: no hay PPT legible
+12:48:13 | INFO    | [22/206] 12251_2026__21001209
+12:48:13 | INFO    |   → VALIDA
+12:48:13 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:13 | DEBUG   |   aviso: no hay PPT legible
+12:48:13 | INFO    | [23/206] 1241_2026__21001207
+12:48:13 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:48:13 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:13 | DEBUG   |   aviso: no hay PPT legible
+12:48:13 | INFO    | [24/206] 1243_2026__20987266
+12:48:13 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:48:13 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:13 | DEBUG   |   aviso: no hay PPT legible
+12:48:13 | INFO    | [25/206] 145_2023_00612.2.115__21009520
+12:48:14 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:48:14 | DEBUG   |   aviso: no hay PPT legible
+12:48:14 | INFO    | [26/206] 17-26_AM-SE-16-24__21009796
+12:48:14 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:14 | DEBUG   |   aviso: no hay PPT legible
+12:48:14 | INFO    | [27/206] 18-26_AM-SE-16-24__21009797
+12:48:15 | INFO    |   → VALIDA
+12:48:15 | DEBUG   |   aviso: no hay PPT legible
+12:48:15 | INFO    | [28/206] 180_2026_Medellin__21009887
+12:48:15 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:15 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:15 | DEBUG   |   aviso: no hay PPT legible
+12:48:15 | INFO    | [29/206] 2.26_20830.5011_01__20999935
+12:48:15 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:15 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:15 | DEBUG   |   aviso: no hay PPT legible
+12:48:15 | INFO    | [30/206] 2024.10.SDA.037__20997698
+12:48:16 | INFO    |   → VALIDA
+12:48:16 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:16 | DEBUG   |   aviso: no hay PPT legible
+12:48:16 | INFO    | [31/206] 202505250028_P__21009599
+12:48:16 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:16 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:16 | DEBUG   |   aviso: no hay PPT legible
+12:48:16 | INFO    | [32/206] 2026-02__20997692
+12:48:20 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:20 | INFO    | [33/206] 2026-065__21009401
+12:48:22 | INFO    |   → VALIDA
+12:48:22 | DEBUG   |   aviso: 04_ANEXO_MODELO_OFERTA.xlsx: formato no soportado (.xlsx)
+12:48:22 | INFO    | [34/206] 2026-P215__21009565
+12:48:28 | INFO    |   → VALIDA
+12:48:28 | DEBUG   |   aviso: 03_PPT_PPT.pdf: PDF sin apenas texto: posiblemente escaneado (requiere OCR)
+12:48:28 | INFO    | [35/206] 20260000070C__21000268
+12:48:28 | INFO    |   → VALIDA
+12:48:28 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:28 | DEBUG   |   aviso: no hay PPT legible
+12:48:28 | INFO    | [36/206] 20260000073C__21000225
+12:48:28 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:28 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:28 | DEBUG   |   aviso: no hay PPT legible
+12:48:28 | INFO    | [37/206] 2026000129_SERV_HAC__21008927
+12:48:32 | INFO    |   → VALIDA
+12:48:32 | DEBUG   |   aviso: 03_ANEXO_Dec_Responsable.doc: formato .doc antiguo: instala antiword o catdoc para leerlo
+12:48:32 | DEBUG   |   aviso: 04_ANEXO_Anexo_II.doc: formato .doc antiguo: instala antiword o catdoc para leerlo
+12:48:32 | DEBUG   |   aviso: 05_ANEXO_Mod_Proposicion.doc: formato .doc antiguo: instala antiword o catdoc para leerlo
+12:48:32 | INFO    | [38/206] 2026080SUMASA__21009813
+12:48:38 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:38 | INFO    | [39/206] 202647659__21001299
+12:48:38 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:38 | DEBUG   |   aviso: no hay PPT legible
+12:48:38 | INFO    | [40/206] 2026_043208__21000040
+12:48:38 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:38 | DEBUG   |   aviso: no hay PPT legible
+12:48:38 | INFO    | [41/206] 2026_043526__21001154
+12:48:38 | INFO    |   → VALIDA
+12:48:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:38 | DEBUG   |   aviso: no hay PPT legible
+12:48:38 | INFO    | [42/206] 2026_043541__21000091
+12:48:38 | INFO    |   → VALIDA
+12:48:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:38 | DEBUG   |   aviso: no hay PPT legible
+12:48:38 | INFO    | [43/206] 2026_1053__20999902
+12:48:38 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:48:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:38 | DEBUG   |   aviso: no hay PPT legible
+12:48:38 | INFO    | [44/206] 2026_1059__20999921
+12:48:38 | INFO    |   → VALIDA
+12:48:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:38 | DEBUG   |   aviso: no hay PPT legible
+12:48:38 | INFO    | [45/206] 2026_AR45U_00002346E__21008359
+12:48:38 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:48:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:38 | DEBUG   |   aviso: no hay PPT legible
+12:48:38 | INFO    | [46/206] 2026_CMPRI_00523__21000906
+12:48:38 | INFO    |   → VALIDA
+12:48:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:38 | DEBUG   |   aviso: no hay PPT legible
+12:48:38 | INFO    | [47/206] 2026_CMSER_00327__21000240
+12:48:38 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:48:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:38 | DEBUG   |   aviso: no hay PPT legible
+12:48:38 | INFO    | [48/206] 2026_CMSER_00346__21000262
+12:48:38 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:48:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:38 | DEBUG   |   aviso: no hay PPT legible
+12:48:38 | INFO    | [49/206] 2026_CMSUM_00324__21000278
+12:48:38 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:48:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:38 | DEBUG   |   aviso: no hay PPT legible
+12:48:38 | INFO    | [50/206] 2026_CMSUM_00333__21000295
+12:48:38 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:48:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:38 | DEBUG   |   aviso: no hay PPT legible
+12:48:38 | INFO    | [51/206] 2026_CO_SSUM_0046__20997613
+12:48:45 | INFO    |   → VALIDA
+12:48:45 | DEBUG   |   aviso: la suma de puntos del baremo es 15 (no 100): revisar
+12:48:45 | INFO    | [52/206] 2026_D22200_006-305_00007__21001588
+12:48:45 | INFO    |   → VALIDA
+12:48:45 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:45 | DEBUG   |   aviso: no hay PPT legible
+12:48:45 | INFO    | [53/206] 2026_EA15_00002788__21009820
+12:48:53 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:53 | DEBUG   |   aviso: 01_PCAP_19_PCAP_2788_v3_FDO.pdf: leídas solo 150 de 155 páginas
+12:48:53 | INFO    | [54/206] 2026_NSP_001174__21008956
+12:48:53 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:48:53 | DEBUG   |   aviso: no hay PPT legible
+12:48:53 | INFO    | [55/206] 2026_NSP_001175__21008943
+12:48:54 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA; importe sin IVA no verificable)
+12:48:54 | DEBUG   |   aviso: no hay PPT legible
+12:48:54 | INFO    | [56/206] 2026_SP01010020_00001216E__20999918
+12:48:54 | INFO    |   → VALIDA
+12:48:54 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:54 | DEBUG   |   aviso: no hay PPT legible
+12:48:54 | INFO    | [57/206] 2026CONTRA000112__21009461
+12:48:57 | INFO    |   → VALIDA
+12:48:57 | INFO    | [58/206] 2026EtL00064__20999987
+12:48:57 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:48:57 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:57 | DEBUG   |   aviso: no hay PPT legible
+12:48:57 | INFO    | [59/206] 2026IN000240__21001309
+12:48:57 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:48:57 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:57 | DEBUG   |   aviso: no hay PPT legible
+12:48:57 | INFO    | [60/206] 2026kqy00032__21001240
+12:48:57 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:48:57 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:57 | DEBUG   |   aviso: no hay PPT legible
+12:48:57 | INFO    | [61/206] 2026kqy00047__21000384
+12:48:57 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:48:57 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:57 | DEBUG   |   aviso: no hay PPT legible
+12:48:57 | INFO    | [62/206] 2026M00000184__20999930
+12:48:57 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:57 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:57 | DEBUG   |   aviso: no hay PPT legible
+12:48:57 | INFO    | [63/206] 2026SU21665CM__21001344
+12:48:58 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:48:58 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:58 | DEBUG   |   aviso: no hay PPT legible
+12:48:58 | INFO    | [64/206] 202_2026__21000570
+12:48:58 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:58 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:58 | DEBUG   |   aviso: no hay PPT legible
+12:48:58 | INFO    | [65/206] 205_2026_52128__21000074
+12:48:59 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:59 | DEBUG   |   aviso: no hay PPT legible
+12:48:59 | INFO    | [66/206] 22026016527__21000975
+12:48:59 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:48:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:59 | DEBUG   |   aviso: no hay PPT legible
+12:48:59 | INFO    | [67/206] 24802_2026__21000001
+12:48:59 | INFO    |   → VALIDA
+12:48:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:59 | DEBUG   |   aviso: no hay PPT legible
+12:48:59 | INFO    | [68/206] 25476_2026__21000534
+12:48:59 | INFO    |   → VALIDA
+12:48:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:48:59 | DEBUG   |   aviso: no hay PPT legible
+12:48:59 | INFO    | [69/206] 2611MS04__20997733
+12:49:00 | INFO    |   → VALIDA
+12:49:00 | INFO    | [70/206] 26_043_SR_FJS_CM__21001368
+12:49:01 | INFO    |   → VALIDA
+12:49:01 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:01 | DEBUG   |   aviso: no hay PPT legible
+12:49:01 | INFO    | [71/206] 26_11_L1_34__20997788
+12:49:01 | INFO    |   → VALIDA
+12:49:01 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:01 | DEBUG   |   aviso: no hay PPT legible
+12:49:01 | INFO    | [72/206] 26_ANT_46592__21008567
+12:49:03 | INFO    |   → VALIDA
+12:49:03 | INFO    | [73/206] 26_ANT_59252__21009788
+12:49:05 | INFO    |   → VALIDA
+12:49:05 | INFO    | [74/206] 300_2026_00590__21009879
+12:49:09 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:49:09 | INFO    | [75/206] 300_2026_03189__21001449
+12:49:09 | INFO    |   → VALIDA
+12:49:09 | INFO    | [76/206] 300_2026_03574__21000339
+12:49:10 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+12:49:10 | DEBUG   |   aviso: no hay PPT legible
+12:49:10 | INFO    | [77/206] 300_2026_03578__21001755
+12:49:10 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:49:10 | DEBUG   |   aviso: no hay PPT legible
+12:49:10 | INFO    | [78/206] 300_2026_03665__20999982
+12:49:10 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:49:10 | DEBUG   |   aviso: no hay PPT legible
+12:49:10 | INFO    | [79/206] 306_2026__21001019
+12:49:10 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:49:10 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:10 | DEBUG   |   aviso: no hay PPT legible
+12:49:10 | INFO    | [80/206] 310_26__21009809
+12:49:15 | INFO    |   → VALIDA
+12:49:15 | INFO    | [81/206] 337_26__21000755
+12:49:15 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:49:15 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:15 | DEBUG   |   aviso: no hay PPT legible
+12:49:15 | INFO    | [82/206] 34_2026__21009444
+12:49:22 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:49:22 | INFO    | [83/206] 35750_2026__21000495
+12:49:23 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:49:23 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:23 | DEBUG   |   aviso: no hay PPT legible
+12:49:23 | INFO    | [84/206] 413cm.26__21001645
+12:49:23 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:49:23 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:23 | DEBUG   |   aviso: no hay PPT legible
+12:49:23 | INFO    | [85/206] 5100078959_AM_suministro_equipos_informaticos__21009829
+12:49:29 | INFO    |   → DESCARTADA (importe sin IVA 214.300,00 € ≥ 70.000,00 €; falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:49:29 | INFO    | [86/206] 511_2026_86629__21001334
+12:49:30 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:49:30 | DEBUG   |   aviso: no hay PPT legible
+12:49:30 | INFO    | [87/206] 5680_2026__21001432
+12:49:31 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:49:31 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:31 | DEBUG   |   aviso: no hay PPT legible
+12:49:31 | INFO    | [88/206] 596_2026__21000541
+12:49:31 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:49:31 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:31 | DEBUG   |   aviso: no hay PPT legible
+12:49:31 | INFO    | [89/206] 60_CM-1577_26__20999894
+12:49:31 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:49:31 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:31 | DEBUG   |   aviso: no hay PPT legible
+12:49:31 | INFO    | [90/206] 61_O_26_OB_GE_M_0654__21000107
+12:49:31 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:49:31 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:31 | DEBUG   |   aviso: no hay PPT legible
+12:49:31 | INFO    | [91/206] 61_T_26_SS_GE_M_0583__21000412
+12:49:32 | INFO    |   → VALIDA
+12:49:32 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:32 | INFO    | [92/206] 690_2026__21009715
+12:49:32 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:49:32 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:32 | DEBUG   |   aviso: no hay PPT legible
+12:49:32 | INFO    | [93/206] 8004330008-2026-0011604__20997641
+12:49:37 | INFO    |   → VALIDA
+12:49:37 | INFO    | [94/206] 873_2026__21000302
+12:49:37 | INFO    |   → VALIDA
+12:49:37 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:37 | DEBUG   |   aviso: no hay PPT legible
+12:49:37 | INFO    | [95/206] 898_2026__21000845
+12:49:38 | INFO    |   → VALIDA
+12:49:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:38 | DEBUG   |   aviso: no hay PPT legible
+12:49:38 | INFO    | [96/206] 914787_26__20997661
+12:49:40 | INFO    |   → VALIDA
+12:49:40 | INFO    | [97/206] 9200_2026__20999965
+12:49:41 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:49:41 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:41 | DEBUG   |   aviso: no hay PPT legible
+12:49:41 | INFO    | [98/206] 962_2026__20997611
+12:49:50 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+12:49:50 | DEBUG   |   aviso: la suma de puntos del baremo es 50 (no 100): revisar
+12:49:50 | INFO    | [99/206] 99_2026__21000686
+12:49:50 | INFO    |   → VALIDA
+12:49:50 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:50 | DEBUG   |   aviso: no hay PPT legible
+12:49:50 | INFO    | [100/206] A_SER-035830_2026__20997803
+12:49:56 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:49:56 | DEBUG   |   aviso: la suma de puntos del baremo es 200 (no 100): revisar
+12:49:56 | INFO    | [101/206] AST-2026-MN-00023__21001491
+12:49:57 | INFO    |   → VALIDA
+12:49:57 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:57 | INFO    | [102/206] B2026_016126__21000804
+12:49:58 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:49:58 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:58 | DEBUG   |   aviso: no hay PPT legible
+12:49:58 | INFO    | [103/206] B2026_017741__21001187
+12:49:58 | INFO    |   → VALIDA
+12:49:58 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:58 | DEBUG   |   aviso: no hay PPT legible
+12:49:58 | INFO    | [104/206] B2026_017790__21001188
+12:49:58 | INFO    |   → VALIDA
+12:49:58 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:58 | DEBUG   |   aviso: no hay PPT legible
+12:49:58 | INFO    | [105/206] B2026_017872__21001253
+12:49:58 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:49:58 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:58 | DEBUG   |   aviso: no hay PPT legible
+12:49:58 | INFO    | [106/206] B2026_017994__21001181
+12:49:58 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:49:58 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:58 | DEBUG   |   aviso: no hay PPT legible
+12:49:58 | INFO    | [107/206] B2026_018374__21000076
+12:49:58 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:49:58 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:58 | DEBUG   |   aviso: no hay PPT legible
+12:49:58 | INFO    | [108/206] B2026_018411__21000053
+12:49:58 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:49:58 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:58 | DEBUG   |   aviso: no hay PPT legible
+12:49:58 | INFO    | [109/206] B2026_018419__21001442
+12:49:59 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:49:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:59 | DEBUG   |   aviso: no hay PPT legible
+12:49:59 | INFO    | [110/206] B2026_018438__21001069
+12:49:59 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+12:49:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:59 | DEBUG   |   aviso: no hay PPT legible
+12:49:59 | INFO    | [111/206] B2026_018456__21000066
+12:49:59 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:49:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:59 | DEBUG   |   aviso: no hay PPT legible
+12:49:59 | INFO    | [112/206] B2026_018475__21001068
+12:49:59 | INFO    |   → VALIDA
+12:49:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:59 | DEBUG   |   aviso: no hay PPT legible
+12:49:59 | INFO    | [113/206] B2026_019120__21000077
+12:49:59 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:49:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:59 | DEBUG   |   aviso: no hay PPT legible
+12:49:59 | INFO    | [114/206] B2026_019136__21000083
+12:49:59 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:49:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:59 | DEBUG   |   aviso: no hay PPT legible
+12:49:59 | INFO    | [115/206] B2026_019259__21000368
+12:49:59 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:49:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:49:59 | DEBUG   |   aviso: no hay PPT legible
+12:49:59 | INFO    | [116/206] B2026_019325__21001485
+12:50:00 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:50:00 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:00 | DEBUG   |   aviso: no hay PPT legible
+12:50:00 | INFO    | [117/206] B2026_019365__20999960
+12:50:00 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:00 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:00 | DEBUG   |   aviso: no hay PPT legible
+12:50:00 | INFO    | [118/206] B2026_019366__20999959
+12:50:00 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:00 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:00 | DEBUG   |   aviso: no hay PPT legible
+12:50:00 | INFO    | [119/206] B2026_019373__20999957
+12:50:00 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:00 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:00 | DEBUG   |   aviso: no hay PPT legible
+12:50:00 | INFO    | [120/206] B2026_019378__20999953
+12:50:00 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:00 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:00 | DEBUG   |   aviso: no hay PPT legible
+12:50:00 | INFO    | [121/206] B2026_019380__20999951
+12:50:00 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:00 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:00 | DEBUG   |   aviso: no hay PPT legible
+12:50:00 | INFO    | [122/206] B2026_019383__20999950
+12:50:01 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:01 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:01 | DEBUG   |   aviso: no hay PPT legible
+12:50:01 | INFO    | [123/206] B2026_019392__20999949
+12:50:01 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:01 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:01 | DEBUG   |   aviso: no hay PPT legible
+12:50:01 | INFO    | [124/206] B2026_019393__20999947
+12:50:01 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:01 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:01 | DEBUG   |   aviso: no hay PPT legible
+12:50:01 | INFO    | [125/206] B2026_019394__20999945
+12:50:01 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:01 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:01 | DEBUG   |   aviso: no hay PPT legible
+12:50:01 | INFO    | [126/206] B2027_000330__21001172
+12:50:01 | INFO    |   → VALIDA
+12:50:01 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:01 | DEBUG   |   aviso: no hay PPT legible
+12:50:01 | INFO    | [127/206] B2027_000419__21001176
+12:50:01 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:50:01 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:01 | DEBUG   |   aviso: no hay PPT legible
+12:50:01 | INFO    | [128/206] B2027_000599__21000946
+12:50:02 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:50:02 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:02 | DEBUG   |   aviso: no hay PPT legible
+12:50:02 | INFO    | [129/206] CBA5543_2026__21009284
+12:50:02 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:02 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:02 | DEBUG   |   aviso: no hay PPT legible
+12:50:02 | INFO    | [130/206] CBA5650_2026__21009282
+12:50:02 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:02 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:02 | DEBUG   |   aviso: no hay PPT legible
+12:50:02 | INFO    | [131/206] CBA5885_2026__21009297
+12:50:02 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:50:02 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:02 | DEBUG   |   aviso: no hay PPT legible
+12:50:02 | INFO    | [132/206] CESDA_2089_2026__21009880
+12:50:08 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+12:50:08 | INFO    | [133/206] CM-EASP26_026__21001152
+12:50:10 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:50:10 | INFO    | [134/206] CM-FEI26_010__21000002
+12:50:10 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:10 | INFO    | [135/206] CM_2026_047_CND__21000347
+12:50:11 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:50:11 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:11 | DEBUG   |   aviso: no hay PPT legible
+12:50:11 | INFO    | [136/206] CM_2026_050_CND__21000408
+12:50:11 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:50:11 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:11 | DEBUG   |   aviso: no hay PPT legible
+12:50:11 | INFO    | [137/206] CM_21_2026__21000896
+12:50:11 | INFO    |   → VALIDA
+12:50:11 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:11 | DEBUG   |   aviso: no hay PPT legible
+12:50:11 | INFO    | [138/206] CM_2644_2026__21001325
+12:50:11 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:50:11 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:11 | DEBUG   |   aviso: no hay PPT legible
+12:50:11 | INFO    | [139/206] CM_431-2026__21022257
+12:50:11 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:11 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:11 | DEBUG   |   aviso: no hay PPT legible
+12:50:11 | INFO    | [140/206] CM_TU_PSTD_2026_07__20999835
+12:50:11 | INFO    |   → VALIDA
+12:50:11 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:11 | DEBUG   |   aviso: no hay PPT legible
+12:50:11 | INFO    | [141/206] CM_TU_PSTD_2026_08__20999837
+12:50:11 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:50:11 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:11 | DEBUG   |   aviso: no hay PPT legible
+12:50:11 | INFO    | [142/206] CMAYOR_2026_SPTD0_0045__21009510
+12:50:21 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:21 | INFO    | [143/206] CMAYOR_2026_SPTD0_0048__21009588
+12:50:31 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:31 | INFO    | [144/206] CMENOR_2026_CONSE_024__21000568
+12:50:32 | INFO    |   → VALIDA
+12:50:32 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:32 | INFO    | [145/206] CMN06_2026_31978__21000818
+12:50:32 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:32 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:32 | DEBUG   |   aviso: no hay PPT legible
+12:50:32 | INFO    | [146/206] CO-2026_002052__21001773
+12:50:32 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:50:32 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:32 | DEBUG   |   aviso: no hay PPT legible
+12:50:32 | INFO    | [147/206] CON-MEN_2026000235__21001061
+12:50:32 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:50:32 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:32 | DEBUG   |   aviso: no hay PPT legible
+12:50:32 | INFO    | [148/206] CON-MEN_2026000237__21000994
+12:50:32 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:50:32 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:32 | DEBUG   |   aviso: no hay PPT legible
+12:50:32 | INFO    | [149/206] CONMIX-0310_2026__20997668
+12:50:37 | INFO    |   → VALIDA
+12:50:37 | INFO    | [150/206] CONTM_2026_0000114481__21001126
+12:50:37 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:50:37 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:37 | DEBUG   |   aviso: no hay PPT legible
+12:50:37 | INFO    | [151/206] CONTM_2026_0000222413__21000805
+12:50:37 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:37 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:37 | DEBUG   |   aviso: no hay PPT legible
+12:50:37 | INFO    | [152/206] CTRL_28_99_2026_0816__20999999
+12:50:37 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:50:37 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:37 | DEBUG   |   aviso: no hay PPT legible
+12:50:37 | INFO    | [153/206] E2026026141__21000785
+12:50:37 | INFO    |   → VALIDA
+12:50:37 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:37 | DEBUG   |   aviso: no hay PPT legible
+12:50:37 | INFO    | [154/206] E65_2026__21009242
+12:50:37 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:50:37 | DEBUG   |   aviso: 01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf: PDF sin apenas texto: posiblemente escaneado (requiere OCR)
+12:50:37 | DEBUG   |   aviso: 02_PCAP_E65-2026_3-PLIEGO_ADMIN_Censurado.pdf: PDF sin apenas texto: posiblemente escaneado (requiere OCR)
+12:50:37 | DEBUG   |   aviso: 03_PPT_E65-2026_1-PLIEGO_TECNICO.pdf: PDF sin apenas texto: posiblemente escaneado (requiere OCR)
+12:50:37 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:37 | DEBUG   |   aviso: no hay PPT legible
+12:50:37 | INFO    | [155/206] Expte._2026_057__21000705
+12:50:38 | INFO    |   → VALIDA
+12:50:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:38 | INFO    | [156/206] Expte._2026_060__21000748
+12:50:38 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:50:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:38 | INFO    | [157/206] GEST-PPT-SERCOM-11.26__21008432
+12:50:38 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:50:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:38 | DEBUG   |   aviso: no hay PPT legible
+12:50:38 | INFO    | [158/206] INF_2026_85__21001261
+12:50:38 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:38 | DEBUG   |   aviso: no hay PPT legible
+12:50:38 | INFO    | [159/206] J_0059_M_26_1__21001679
+12:50:38 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:50:38 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:38 | DEBUG   |   aviso: no hay PPT legible
+12:50:38 | INFO    | [160/206] LIC_000014_2026__21009380
+12:50:46 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+12:50:46 | DEBUG   |   aviso: 03_ANEXO_LIC_000014_2026.xml: formato no soportado (.xml)
+12:50:46 | INFO    | [161/206] M_AL_174_26__21001083
+12:50:46 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:50:46 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:46 | DEBUG   |   aviso: no hay PPT legible
+12:50:46 | INFO    | [162/206] M_AL_175_26__21000658
+12:50:46 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:50:46 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:46 | DEBUG   |   aviso: no hay PPT legible
+12:50:46 | INFO    | [163/206] M_CU_61_26-04__21000069
+12:50:46 | INFO    |   → VALIDA
+12:50:46 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:46 | DEBUG   |   aviso: no hay PPT legible
+12:50:46 | INFO    | [164/206] MEN_2026000937__21000769
+12:50:46 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:46 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:46 | DEBUG   |   aviso: no hay PPT legible
+12:50:46 | INFO    | [165/206] MEN_2026001299__21000842
+12:50:46 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:50:46 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:46 | DEBUG   |   aviso: no hay PPT legible
+12:50:46 | INFO    | [166/206] MEN_2026001336__21000404
+12:50:46 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:50:46 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:46 | DEBUG   |   aviso: no hay PPT legible
+12:50:46 | INFO    | [167/206] MEN_SERV_A09_2026000901__21000194
+12:50:46 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:50:46 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:46 | DEBUG   |   aviso: no hay PPT legible
+12:50:46 | INFO    | [168/206] N202600613__21000274
+12:50:46 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:50:46 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:46 | DEBUG   |   aviso: no hay PPT legible
+12:50:46 | INFO    | [169/206] OBR-MEN_INFRAESTRUCT2026000274__21000006
+12:50:47 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:47 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:47 | DEBUG   |   aviso: no hay PPT legible
+12:50:47 | INFO    | [170/206] P-2026-979__21000891
+12:50:47 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:50:47 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:47 | DEBUG   |   aviso: no hay PPT legible
+12:50:47 | INFO    | [171/206] P4102600F-2026_000199-PES__21001465
+12:50:47 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:50:47 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:47 | DEBUG   |   aviso: no hay PPT legible
+12:50:47 | INFO    | [172/206] P4109400D-2026_000105-PEM__21000241
+12:50:47 | INFO    |   → VALIDA
+12:50:47 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:47 | DEBUG   |   aviso: no hay PPT legible
+12:50:47 | INFO    | [173/206] P_302-26__21001756
+12:50:47 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:50:47 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:47 | DEBUG   |   aviso: no hay PPT legible
+12:50:47 | INFO    | [174/206] PcPG_2026_829652__20997632
+12:50:49 | INFO    |   → VALIDA
+12:50:49 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:49 | DEBUG   |   aviso: no hay PPT legible
+12:50:49 | INFO    | [175/206] PR-2027-50__20997673
+12:50:54 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:50:54 | INFO    | [176/206] PRM_2026_0000052613__21000072
+12:50:54 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:54 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:54 | DEBUG   |   aviso: no hay PPT legible
+12:50:54 | INFO    | [177/206] PRM_2026_0000095146__21001115
+12:50:54 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:50:54 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:54 | DEBUG   |   aviso: no hay PPT legible
+12:50:54 | INFO    | [178/206] PRM_2026_0000095149__21000917
+12:50:54 | INFO    |   → DUDOSA (solo coincidencias temáticas genéricas)
+12:50:54 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:54 | DEBUG   |   aviso: no hay PPT legible
+12:50:54 | INFO    | [179/206] PRM_2026_0000115688__21000020
+12:50:54 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:54 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:54 | DEBUG   |   aviso: no hay PPT legible
+12:50:54 | INFO    | [180/206] PRM_2026_0000115689__21000168
+12:50:55 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:55 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:55 | DEBUG   |   aviso: no hay PPT legible
+12:50:55 | INFO    | [181/206] PRM_2026_0000127694__21001367
+12:50:55 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:55 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:55 | DEBUG   |   aviso: no hay PPT legible
+12:50:55 | INFO    | [182/206] PRM_2026_0000127698__21001356
+12:50:55 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:55 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:55 | DEBUG   |   aviso: no hay PPT legible
+12:50:55 | INFO    | [183/206] PRM_2026_0000127700__21001321
+12:50:56 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:56 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:56 | DEBUG   |   aviso: no hay PPT legible
+12:50:56 | INFO    | [184/206] PRM_2026_0000127703__21001311
+12:50:56 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:56 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:56 | DEBUG   |   aviso: no hay PPT legible
+12:50:56 | INFO    | [185/206] PRM_2026_0000127705__21001288
+12:50:56 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:56 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:56 | DEBUG   |   aviso: no hay PPT legible
+12:50:56 | INFO    | [186/206] PRM_2026_0000127720__21000095
+12:50:56 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:56 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:56 | DEBUG   |   aviso: no hay PPT legible
+12:50:56 | INFO    | [187/206] PRM_2026_0000127722__21000051
+12:50:57 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:57 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:57 | DEBUG   |   aviso: no hay PPT legible
+12:50:57 | INFO    | [188/206] PRM_2026_0000127729__21000019
+12:50:57 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:57 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:57 | DEBUG   |   aviso: no hay PPT legible
+12:50:57 | INFO    | [189/206] PRM_2026_0000132853__21000223
+12:50:57 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:50:57 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:57 | DEBUG   |   aviso: no hay PPT legible
+12:50:57 | INFO    | [190/206] PRM_2026_0000136672__21000171
+12:50:58 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:58 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:58 | DEBUG   |   aviso: no hay PPT legible
+12:50:58 | INFO    | [191/206] PRM_2026_0000140931__21001266
+12:50:58 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:58 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:58 | DEBUG   |   aviso: no hay PPT legible
+12:50:58 | INFO    | [192/206] PRM_2026_0000140932__21001434
+12:50:58 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:50:58 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:58 | DEBUG   |   aviso: no hay PPT legible
+12:50:58 | INFO    | [193/206] PRORROGA_1_PAS02-24_CDENUNCIAS__21009574
+12:50:58 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+12:50:58 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:58 | INFO    | [194/206] S-04790-2026__21009630
+12:50:59 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+12:50:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:59 | INFO    | [195/206] SA-2027-104__20997574
+12:50:59 | INFO    |   → VALIDA
+12:50:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:59 | DEBUG   |   aviso: no hay PPT legible
+12:50:59 | INFO    | [196/206] SA-2027-95__20997572
+12:50:59 | INFO    |   → VALIDA
+12:50:59 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:50:59 | DEBUG   |   aviso: no hay PPT legible
+12:50:59 | INFO    | [197/206] SCT2026000011__21009355
+12:51:04 | INFO    |   → VALIDA
+12:51:04 | INFO    | [198/206] SDA_TIC_3-21CC_2026_SGISE_0016_CES__21009665
+12:51:04 | INFO    |   → VALIDA
+12:51:04 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:51:04 | DEBUG   |   aviso: no hay PPT legible
+12:51:04 | INFO    | [199/206] SE_310_26__21009322
+12:51:09 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:51:09 | INFO    | [200/206] SU0162026__21009836
+12:51:14 | INFO    |   → VALIDA
+12:51:14 | INFO    | [201/206] T-SU_20.03_042024_10.7__21009674
+12:51:14 | INFO    |   → VALIDA
+12:51:14 | DEBUG   |   aviso: 03_ANEXO_Oferta_Lote_10_7.xlsx: formato no soportado (.xlsx)
+12:51:14 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:51:14 | INFO    | [202/206] T-SU_20.03_042024_5.2__21009711
+12:51:14 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+12:51:14 | DEBUG   |   aviso: 03_ANEXO_Oferta_Lote_5_2.xlsx: formato no soportado (.xlsx)
+12:51:14 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:51:14 | INFO    | [203/206] T-SU_20.03_042024_7.16__21009621
+12:51:15 | INFO    |   → DUDOSA (temática TI mezclada con indicios de hardware/otros servicios)
+12:51:15 | DEBUG   |   aviso: 02_ANEXO_Oferta_Lote_7_16.xlsx: formato no soportado (.xlsx)
+12:51:15 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:51:15 | INFO    | [204/206] T-SU_20.03_042024_9.3__21009609
+12:51:15 | INFO    |   → DESCARTADA (falso positivo temático (hardware, telecomunicaciones u otro objeto))
+12:51:15 | DEBUG   |   aviso: 03_ANEXO_Oferta_Lote_9_3.xlsx: formato no soportado (.xlsx)
+12:51:15 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:51:15 | INFO    | [205/206] XP0973_2026__21001136
+12:51:15 | INFO    |   → DESCARTADA (sin relación con desarrollo web, software o IA)
+12:51:15 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:51:15 | DEBUG   |   aviso: no hay PPT legible
+12:51:15 | INFO    | [206/206] Y10311P20124__21001620
+12:51:15 | INFO    |   → VALIDA
+12:51:15 | DEBUG   |   aviso: no hay PCAP legible: datos de pliego limitados
+12:51:15 | DEBUG   |   aviso: no hay PPT legible
+12:51:15 | INFO    | Válidas: 55 · En duda: 63 · Descartadas: 88
+12:51:15 | INFO    | Informe: C:\Users\Usuario\Desktop\Proyectos\Reto2\output_2026_11_24\informe_4_bloques.md
+12:51:15 | INFO    | JSON:    C:\Users\Usuario\Desktop\Proyectos\Reto2\output_2026_11_24\informe_4_bloques.json

@@ -1,0 +1,194 @@
+{
+  "expediente": "SE 310/26",
+  "organo_contratacion": "Junta de Gobierno del Ayuntamiento de Marbella",
+  "titulo": "Contrato del Servicio de Mantenimiento y Soporte Técnico del Programa Informático SSManager V.7.00 para el Servicio de Limpieza del Ayuntamiento de Marbella",
+  "estado": "RES",
+  "tipo_contrato": "Privado",
+  "importe_sin_iva": 5945.81,
+  "importe_con_iva": 7194.43,
+  "valor_estimado": 29729.05,
+  "importe_filtrado": 5945.81,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "17:41:34",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8%2FNZUhMuYT7N3k3tjedSGw%3D%3D",
+  "terminos_coincidentes": [
+    "informatico"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "50324100",
+    "50324200"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009322",
+  "carpeta": "expedientes\\SE_310_26__21009322",
+  "num_documentos": 19,
+  "documentos_descargados": 19,
+  "coincidencias_detalle": {
+    "informatico": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: SE 310/26; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Marbella; Importe: 5945.81 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-30T09:31:38.300000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ipHjzEYKZn6ZvvaAdDOZBG8Tqs0BEAKLmpkmRtjHOvt6zCE1IkZ6lLD4vnR1PBmDnr4kBwp9GFbJfhuaMrjtWWOq4/MlY7gjQdB2dDCDZdf6CYyL7SIrUOBFfNf52ZqA",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SE_310_26__21009322\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PCAP",
+      "nombre": "PCAP.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kL%2B4z6SU395ofYmfBF20LEQrQT8Ae0zRgfLXbJ2pKxOrgwyCnXA75WLfY5Tvyck66WyHFt5L0KtYMZnaV1RWYomXb8Pfx46vlKlx4D8V77cC1/zDIE0Kw/PWNnLS0Z0z",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SE_310_26__21009322\\documentos\\02_PCAP_PCAP.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "PPTP.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=nZI4tTE4zy65Y0BbYH7CMOuPpUA0eP8V8ZLJB68qOay2o4SYN8n1hcC83jWqJ7djzJ/xKqvgD6KL2z1E9vcZUw3Y3KwRQVUoI5bEO/3CDjWB0nvVKRzfe4rpHcnlPhSZ",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SE_310_26__21009322\\documentos\\03_PPT_PPTP.pdf",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-224e1e5e-6fe6-4399-bb05-06d0e7e32b14",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-224e1e5e-6fe6-4399-bb05-06d0e7e32b14",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SE_310_26__21009322\\documentos\\04_GENERAL_2026-224e1e5e-6fe6-4399-bb05-06d0e7e32b14.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-9002a294-9c24-4e98-9e5c-33804f26a6ff",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-9002a294-9c24-4e98-9e5c-33804f26a6ff",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SE_310_26__21009322\\documentos\\05_GENERAL_2026-9002a294-9c24-4e98-9e5c-33804f26a6ff.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-5ba7f64c-7a6a-41c6-bd2a-a84048ee4cb9",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-5ba7f64c-7a6a-41c6-bd2a-a84048ee4cb9",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SE_310_26__21009322\\documentos\\06_GENERAL_2026-5ba7f64c-7a6a-41c6-bd2a-a84048ee4cb9.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-663c0d73-5eca-4121-8e56-1a0cf0068a7c",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-663c0d73-5eca-4121-8e56-1a0cf0068a7c",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SE_310_26__21009322\\documentos\\07_GENERAL_2026-663c0d73-5eca-4121-8e56-1a0cf0068a7c.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-cc0e30a6-566e-45f0-968c-96b4b4162247",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-cc0e30a6-566e-45f0-968c-96b4b4162247",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SE_310_26__21009322\\documentos\\08_GENERAL_2026-cc0e30a6-566e-45f0-968c-96b4b4162247.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-7c2bf58b-b4ed-4524-92ba-78b1bc126a0a",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-7c2bf58b-b4ed-4524-92ba-78b1bc126a0a",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SE_310_26__21009322\\documentos\\09_GENERAL_2026-7c2bf58b-b4ed-4524-92ba-78b1bc126a0a.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-5c6dcac6-6db0-4e6b-bc88-5642b7db7e45",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-5c6dcac6-6db0-4e6b-bc88-5642b7db7e45",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SE_310_26__21009322\\documentos\\10_GENERAL_2026-5c6dcac6-6db0-4e6b-bc88-5642b7db7e45.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-777d68ae-72a7-45ff-b3b4-aa8dcdacf1bc",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-777d68ae-72a7-45ff-b3b4-aa8dcdacf1bc",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SE_310_26__21009322\\documentos\\11_GENERAL_2026-777d68ae-72a7-45ff-b3b4-aa8dcdacf1bc.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-e634f0f9-4f02-485d-ab5b-33cc704dcc56",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-e634f0f9-4f02-485d-ab5b-33cc704dcc56",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SE_310_26__21009322\\documentos\\12_GENERAL_2026-e634f0f9-4f02-485d-ab5b-33cc704dcc56.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-280c0e0d-d00d-41a6-b38d-ac586d628151",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-280c0e0d-d00d-41a6-b38d-ac586d628151",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SE_310_26__21009322\\documentos\\13_GENERAL_2026-280c0e0d-d00d-41a6-b38d-ac586d628151.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-0fafed03-93c4-4874-bfbf-5bca510af288",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-0fafed03-93c4-4874-bfbf-5bca510af288",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SE_310_26__21009322\\documentos\\14_GENERAL_2026-0fafed03-93c4-4874-bfbf-5bca510af288.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-44f62d8a-6b47-42a7-9b16-05eb454e4bed",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-44f62d8a-6b47-42a7-9b16-05eb454e4bed",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SE_310_26__21009322\\documentos\\15_GENERAL_2026-44f62d8a-6b47-42a7-9b16-05eb454e4bed.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-ad187a60-4c72-418e-9a2e-14122ef453d1",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-ad187a60-4c72-418e-9a2e-14122ef453d1",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SE_310_26__21009322\\documentos\\16_GENERAL_2026-ad187a60-4c72-418e-9a2e-14122ef453d1.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-ecba5160-baa9-4c1f-bc80-7770788e7008",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-ecba5160-baa9-4c1f-bc80-7770788e7008",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SE_310_26__21009322\\documentos\\17_GENERAL_2026-ecba5160-baa9-4c1f-bc80-7770788e7008.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-01d5a7d8-8948-4bea-a7fc-73f82b8e808c",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-01d5a7d8-8948-4bea-a7fc-73f82b8e808c",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SE_310_26__21009322\\documentos\\18_GENERAL_2026-01d5a7d8-8948-4bea-a7fc-73f82b8e808c.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-f3917a78-8e03-4ad4-bf28-5365051d7c4d",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-f3917a78-8e03-4ad4-bf28-5365051d7c4d",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SE_310_26__21009322\\documentos\\19_GENERAL_2026-f3917a78-8e03-4ad4-bf28-5365051d7c4d.html",
+      "error": null
+    }
+  ]
+}

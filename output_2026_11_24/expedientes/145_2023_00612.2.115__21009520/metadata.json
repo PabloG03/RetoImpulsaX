@@ -1,0 +1,57 @@
+{
+  "expediente": "145/2023/00612.2.115",
+  "organo_contratacion": "Área de Gobierno de Vicealcaldía, Portavoz, Seguridad y Emergencias del Ayuntamiento de Madrid",
+  "titulo": "Diseño gráfico de la programación navideña 2026",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 3583.4,
+  "importe_con_iva": 4335.91,
+  "valor_estimado": 3583.4,
+  "importe_filtrado": 3583.4,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:29:47",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ea883%2FDHCZri0Kd8%2Brcp6w%3D%3D",
+  "terminos_coincidentes": [
+    "programacion"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "79341000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009520",
+  "carpeta": "expedientes\\145_2023_00612.2.115__21009520",
+  "num_documentos": 2,
+  "documentos_descargados": 2,
+  "coincidencias_detalle": {
+    "programacion": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 145/2023/00612.2.115; Órgano de Contratación: Área de Gobierno de Vicealcaldía, Portavoz, Seguridad y Emergencias del Ayuntamiento de Madrid; Importe: 3583.4 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T13:29:47.974000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=lyGdG7WPhDcrQahE9Jfq6/gw4a3%2BWs%2Bv0kFfmXWALKP/MVRQ84Wx5D3HT8NtWPOvXYv9TIKoqJiSX6Lilp6%2Bx6k2lBmk1Gljfp7nWgy9asP3GVhXrFFqN7yFncy7YfRK",
+      "origen": "feed",
+      "ruta_local": "expedientes\\145_2023_00612.2.115__21009520\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PCAP",
+      "nombre": "CB2 115 Navidad 2026 Carabanchel.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=7788PlxsZmx%2BAEpv6fYO%2BvL05IS3R7Wv0vidOVoTSNiGgirQhFZYJ7ZKnHUsbCzAC6ETl9IUVwN3r7Estun2I1PPDdZnp35wQQcqdhNy%2BiC1aXEvq3KHa/AEHgtDrQw0",
+      "origen": "feed",
+      "ruta_local": "expedientes\\145_2023_00612.2.115__21009520\\documentos\\02_PCAP_CB2_115_Navidad_2026_Carabanchel.pdf",
+      "error": null
+    }
+  ]
+}

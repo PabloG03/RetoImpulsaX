@@ -1,0 +1,49 @@
+{
+  "expediente": "B2026/019325",
+  "organo_contratacion": "Servicio Territorial de Cultura y Turismo de Zamora",
+  "titulo": "Impartición de 4 talleres de carácter práctico sobre el uso de nuevas tecnologías Tu vida Digital, más Fácil Nuevas Herramientas para el día a día impartidos en la Biblioteca Pública de Zamora dentro de las actividades culturales programadas para el 2026.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 825.0,
+  "importe_con_iva": 998.25,
+  "valor_estimado": 825.0,
+  "importe_filtrado": 825.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "09:32:04",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fTqte%2BtfBIsmMOlAXxDEjw%3D%3D",
+  "terminos_coincidentes": [
+    "digital"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "92312200"
+  ],
+  "feed": "menores",
+  "id_interno": "21001485",
+  "carpeta": "expedientes\\B2026_019325__21001485",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: B2026/019325; Órgano de Contratación: Servicio Territorial de Cultura y Turismo de Zamora; Importe: 825 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T09:32:04.385000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/tp7uTNTdc7gY6hJeafvnqWtYAlXCB0%2BKunkkkP0j4/NVyidJhukWb4eWp7bnPVDaPMIveKjKaSAUROLboO%2B8ST3RlwTvl1WmEgejg4E4L1JOVDbGCDM%2BMigrvuVS7Rv",
+      "origen": "feed",
+      "ruta_local": "expedientes\\B2026_019325__21001485\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

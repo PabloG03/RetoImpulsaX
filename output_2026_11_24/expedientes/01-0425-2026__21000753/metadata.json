@@ -1,0 +1,38 @@
+{
+  "expediente": "01-0425-2026",
+  "organo_contratacion": "Alcaldía del Ayuntamiento de Cútar",
+  "titulo": "Gestión de datos aplicativo SILOE 2025",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 100.0,
+  "importe_con_iva": 121.0,
+  "valor_estimado": null,
+  "importe_filtrado": 100.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "12:25:43",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=61jIifhwIpbpxJFXpLZ%2B2A%3D%3D",
+  "terminos_coincidentes": [
+    "datos"
+  ],
+  "confianza": "baja",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21000753",
+  "carpeta": "expedientes\\01-0425-2026__21000753",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "datos": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 01-0425-2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Cútar; Importe: 100 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T12:25:43.276000+01:00",
+  "documentos": []
+}

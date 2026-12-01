@@ -1,0 +1,38 @@
+{
+  "expediente": "1224/2026",
+  "organo_contratacion": "Dirección del Consorcio para el Diseño, la Construcción, el Equipamiento y la Explotación de la Plataforma Oceánica de Canarias",
+  "titulo": "Instalación y Configuración de un Sistema HDAS 3.0 (Sismología/Acústica - 100 km) dentro del ámbito del proyecto Atlas",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 16000.0,
+  "importe_con_iva": 16000.0,
+  "valor_estimado": 16000.0,
+  "importe_filtrado": 16000.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:17:32",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ag4BBH03x3okJPJS%2BPS9vg%3D%3D",
+  "terminos_coincidentes": [
+    "plataforma"
+  ],
+  "confianza": "baja",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21001284",
+  "carpeta": "expedientes\\1224_2026__21001284",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 1224/2026; Órgano de Contratación: Dirección del Consorcio para el Diseño, la Construcción, el Equipamiento y la Explotación de la Plataforma Oceánica de Canarias; Importe: 16000 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:17:32.134000+01:00",
+  "documentos": []
+}

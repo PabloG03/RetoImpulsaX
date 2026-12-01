@@ -1,0 +1,159 @@
+{
+  "expediente": "CESDA 2089/2026",
+  "organo_contratacion": "Dirección Gerencia del Departamento de Salud de la Ribera de la Conselleria de Sanidad de la Generalitat Valenciana",
+  "titulo": "Suministro de ampliación almacenamiento informático para el Servicio de Salud Mental, Departamento de Salud de La Ribera. Contratación específica en el marco del Lote 2 Y Categoría 1. Equipo y material informático. Pequeño suministro del sistema dinámico de adquisición para el suministro de equipos y material informático diverso y licencias y paquetes de software, EXP. SDA-TIC/2-21CC.",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 6528.93,
+  "importe_con_iva": 7900.0,
+  "valor_estimado": 6528.93,
+  "importe_filtrado": 6528.93,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "09:01:11",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BhwtL4yOrv2P66GS%2BONYvQ%3D%3D",
+  "terminos_coincidentes": [
+    "software",
+    "informatico",
+    "licencias"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "30200000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009880",
+  "carpeta": "expedientes\\CESDA_2089_2026__21009880",
+  "num_documentos": 13,
+  "documentos_descargados": 13,
+  "coincidencias_detalle": {
+    "software": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "informatico": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "licencias": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: CESDA 2089/2026; Órgano de Contratación: Dirección Gerencia del Departamento de Salud de la Ribera de la Conselleria de Sanidad de la Generalitat Valenciana; Importe: 6528.93 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T09:01:11.821000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=XVJlwm//LEAdKG06DfrJw6zAGL%2B%2By7f8yQCL1T1m44D18hEA2BoeOXHIqvWUzAjVd25gwTzg4/c3edBf30vnB0Ye6Rhns7t56/7R16OVXqG1aXEvq3KHa/AEHgtDrQw0",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CESDA_2089_2026__21009880\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PCAP",
+      "nombre": "SDA TIC 2 21CC.zip",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=gb7WzUJWd4qtKvhT61w9rTGXYOrxXfiPP%2Byx5op8BaX0ZwCij5c8aaeiQalLa%2Br87qtRz6%2BRE576FS5XFV2B4D8VZ2yCMNMj/wHLV7YvJG7VTD3T98KC0nSgQFM0q%2B5s",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CESDA_2089_2026__21009880\\documentos\\02_PCAP_SDA_TIC_2_21CC.zip",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "CESDA 2089 2026 PPT Ampliacion Almacenamiento Salud Mental_signat.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=oFvxQENyTW2ZwwPsy5n4SX%2BxK3QnTolxmy3uOJzTAelLZafTGYsIMdefzbvXdCVQzS0eH7x9KGn1aI8USk/UG2aB8fjVqlS6ZXlgPDuvic%2BHAj0WEJrB5sP7amrh2jBD",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CESDA_2089_2026__21009880\\documentos\\03_PPT_CESDA_2089_2026_PPT_Ampliacion_Almacenamiento_Salud_Mental_s.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "ANEXO II CESDA 2089 2026.docx",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=TRI46HqJ87lL6XXkmDKF2WojyxkdrH4iStAk3lnefS0RWxaCnOmMWHc3q84HyBVNfoyQhEsWIR3FR40Ll4dbhS71tPbg1h8SrghcDS1cPrlt/o8fNevwsujgRzaBbugn",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CESDA_2089_2026__21009880\\documentos\\04_ANEXO_ANEXO_II_CESDA_2089_2026.docx",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "CESDA 2089 2026  Invitacion Anexo 5_firmado.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ab%2B8Mp%2BBS3Adgunz3Tpf521ujzdGSN9mmTH6K1V3l/ncPYZPTiotxYvz2TTNc/paLOiOIP8XRhPSxx8zCPhhsXZHcrN1DLx1KCkYvWEUfS6B0nvVKRzfe4rpHcnlPhSZ",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CESDA_2089_2026__21009880\\documentos\\05_ANEXO_CESDA_2089_2026_Invitacion_Anexo_5_firmado.pdf",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-cb6d643d-e802-4133-be20-61d4435798b7",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-cb6d643d-e802-4133-be20-61d4435798b7",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CESDA_2089_2026__21009880\\documentos\\06_GENERAL_2026-cb6d643d-e802-4133-be20-61d4435798b7.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-19ccb76f-6a34-475c-94bf-43772f78559f",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-19ccb76f-6a34-475c-94bf-43772f78559f",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CESDA_2089_2026__21009880\\documentos\\07_GENERAL_2026-19ccb76f-6a34-475c-94bf-43772f78559f.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-d2f96b74-c080-4220-9230-257927d51beb",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-d2f96b74-c080-4220-9230-257927d51beb",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CESDA_2089_2026__21009880\\documentos\\08_GENERAL_2026-d2f96b74-c080-4220-9230-257927d51beb.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-45779179-56f5-4b2a-8a0d-f408bbc8f4c4",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-45779179-56f5-4b2a-8a0d-f408bbc8f4c4",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CESDA_2089_2026__21009880\\documentos\\09_GENERAL_2026-45779179-56f5-4b2a-8a0d-f408bbc8f4c4.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-6d8c8058-a746-4a36-a60a-8f75fb380693",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-6d8c8058-a746-4a36-a60a-8f75fb380693",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CESDA_2089_2026__21009880\\documentos\\10_GENERAL_2026-6d8c8058-a746-4a36-a60a-8f75fb380693.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-b55eeb1e-795d-4fd9-a0f9-5d5345c0dec0",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-b55eeb1e-795d-4fd9-a0f9-5d5345c0dec0",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CESDA_2089_2026__21009880\\documentos\\11_GENERAL_2026-b55eeb1e-795d-4fd9-a0f9-5d5345c0dec0.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-663a4aa7-d7b2-4cae-8e71-bf9d6e928347",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-663a4aa7-d7b2-4cae-8e71-bf9d6e928347",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CESDA_2089_2026__21009880\\documentos\\12_GENERAL_2026-663a4aa7-d7b2-4cae-8e71-bf9d6e928347.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-c5176152-1830-435a-a442-ad767dd833b1",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-c5176152-1830-435a-a442-ad767dd833b1",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CESDA_2089_2026__21009880\\documentos\\13_GENERAL_2026-c5176152-1830-435a-a442-ad767dd833b1.html",
+      "error": null
+    }
+  ]
+}

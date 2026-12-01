@@ -1,0 +1,50 @@
+{
+  "expediente": "61/T/26/SS/GE/M/0583",
+  "organo_contratacion": "Gerencia de Atención Primaria del Area de Salud de Tenerife",
+  "titulo": "Servicio de consultoría para el desarrollo de la primera fase del marco estratégico para la transformación del departamento de sistemas de información y servicios de la Gerencia de Atención Primaria del Área de Salud de Tenerife",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 14551.0,
+  "importe_con_iva": 15569.57,
+  "valor_estimado": null,
+  "importe_filtrado": 14551.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:33:04",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qfOuKX8uSZ16nTs9LZ9RhQ%3D%3D",
+  "terminos_coincidentes": [
+    "sistemas de informacion"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "73200000",
+    "73220000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000412",
+  "carpeta": "expedientes\\61_T_26_SS_GE_M_0583__21000412",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "sistemas de informacion": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 61/T/26/SS/GE/M/0583; Órgano de Contratación: Gerencia de Atención Primaria del Area de Salud de Tenerife; Importe: 14551 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T13:33:04.030000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=SbacyD1Lg8xvcPhIComPcNMDTGl5DKQIwKRfB27OMr98EK4Co%2B0fw11hSkkwHNI7WMmlXjQO2WxMj%2BWqzzmg7ooUjNqjkpi0s6zZxxfyoWD6CYyL7SIrUOBFfNf52ZqA",
+      "origen": "feed",
+      "ruta_local": "expedientes\\61_T_26_SS_GE_M_0583__21000412\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "expediente": "2026kqy00047",
+  "organo_contratacion": "Gerencias de los Institutos de la Agencia Estatal Consejo Superior de Investigaciones Científicas",
+  "titulo": "Suministro de material informático proyecto 24C-ESMARES3-C10 para el Centro Oceanográfico de Murcia, IEO-CSIC",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 4200.0,
+  "importe_con_iva": 5082.0,
+  "valor_estimado": null,
+  "importe_filtrado": 4200.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:37:28",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5VlgXP1GfbA%2Bk2oCbDosIw%3D%3D",
+  "terminos_coincidentes": [
+    "informatico"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "30213300"
+  ],
+  "feed": "menores",
+  "id_interno": "21000384",
+  "carpeta": "expedientes\\2026kqy00047__21000384",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "informatico": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026kqy00047; Órgano de Contratación: Gerencias de los Institutos de la Agencia Estatal Consejo Superior de Investigaciones Científicas; Importe: 4200 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T13:37:28.052000+01:00",
+  "documentos": []
+}

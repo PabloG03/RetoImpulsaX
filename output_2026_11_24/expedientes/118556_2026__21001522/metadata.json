@@ -1,0 +1,38 @@
+{
+  "expediente": "118556/2026",
+  "organo_contratacion": "Junta de Gobierno del Ayuntamiento de Marbella",
+  "titulo": "MSE 591/26 Contratación de Servicio  de confección, elaboración y preparación de material informativo y divulgativo de Plan General de Ordenación Municipal (PGOM) de Marbella, en soportes impresos y digitales",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 12234.33,
+  "importe_con_iva": 14803.54,
+  "valor_estimado": 12234.33,
+  "importe_filtrado": 12234.33,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "09:22:50",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RShiFWRo1KYUqXM96WStVA%3D%3D",
+  "terminos_coincidentes": [
+    "digital"
+  ],
+  "confianza": "baja",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21001522",
+  "carpeta": "expedientes\\118556_2026__21001522",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 118556/2026; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Marbella; Importe: 12234.33 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T09:22:50.525000+01:00",
+  "documentos": []
+}

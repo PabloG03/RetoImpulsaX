@@ -1,0 +1,40 @@
+{
+  "expediente": "M AL 175/26",
+  "organo_contratacion": "Junta de Gobierno Local del Ayuntamiento de Alicante",
+  "titulo": "Impresión 2 Póster, 400 programas A5, cartel digital, para el concierto del 4 de octubre de 2026, en el ADDA y organizado por la Concejalía de Cultura.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 221.45,
+  "importe_con_iva": 267.95,
+  "valor_estimado": 221.45,
+  "importe_filtrado": 221.45,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "12:43:17",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CvgFfAggbMKExvMJXBMHHQ%3D%3D",
+  "terminos_coincidentes": [
+    "digital"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "79811000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000658",
+  "carpeta": "expedientes\\M_AL_175_26__21000658",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: M AL 175/26; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Alicante; Importe: 221.45 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T12:43:17.436000+01:00",
+  "documentos": []
+}

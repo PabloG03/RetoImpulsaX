@@ -1,0 +1,38 @@
+{
+  "expediente": "CO-2026/002052",
+  "organo_contratacion": "Presidencia de la Diputación Provincial de Jaén",
+  "titulo": "Suministro merchandising del Parque Científico y Tecnológico Geolit.",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 7257.76,
+  "importe_con_iva": 8781.89,
+  "valor_estimado": null,
+  "importe_filtrado": 7257.76,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "07:00:32",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZCPICFyl0CWdkQsA7ROvsg%3D%3D",
+  "terminos_coincidentes": [
+    "tecnologico"
+  ],
+  "confianza": "baja",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21001773",
+  "carpeta": "expedientes\\CO-2026_002052__21001773",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "tecnologico": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: CO-2026/002052; Órgano de Contratación: Presidencia de la Diputación Provincial de Jaén; Importe: 7257.76 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T07:00:32.365000+01:00",
+  "documentos": []
+}

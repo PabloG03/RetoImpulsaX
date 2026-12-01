@@ -1,0 +1,45 @@
+{
+  "expediente": "00/2026-155",
+  "organo_contratacion": "Concejal Delegado de Contratación del Ayuntamiento de Chiclana de la Frontera",
+  "titulo": "Difusión institucional de la Feria de San Antonio 2026 en plataformas digitales.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 4958.68,
+  "importe_con_iva": 6000.0,
+  "valor_estimado": 4958.68,
+  "importe_filtrado": 4958.68,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "08:57:08",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wnWNPLrS9gGExvMJXBMHHQ%3D%3D",
+  "terminos_coincidentes": [
+    "plataforma",
+    "digital"
+  ],
+  "confianza": "baja",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21001615",
+  "carpeta": "expedientes\\00_2026-155__21001615",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 00/2026-155; Órgano de Contratación: Concejal Delegado de Contratación del Ayuntamiento de Chiclana de la Frontera; Importe: 4958.68 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T08:57:08.368000+01:00",
+  "documentos": []
+}

@@ -1,0 +1,57 @@
+{
+  "expediente": "2611MS04",
+  "organo_contratacion": "Corporació Catalana de Mitjans Audiovisuals, SA (CCMA, SA)",
+  "titulo": "Renovar per un any més la subscripció de les llicències de RedHat actuals. * 17 Red Hat Enterprise Linux Server, Standard (Physical or Virtual Nodes) * 1 Red Hat JBoss Enterprise Application Platform, 16-Core Standard",
+  "estado": "PUB",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 22000.0,
+  "importe_con_iva": null,
+  "valor_estimado": 22000.0,
+  "importe_filtrado": 22000.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "12:03:10",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contractaciopublica.cat/ca/detall-publicacio/4f2c6e23-791f-4bcb-abf9-fda32fbc0089/300947898",
+  "terminos_coincidentes": [
+    "CPV:48700000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "48700000"
+  ],
+  "feed": "agregadas",
+  "id_interno": "20997733",
+  "carpeta": "expedientes\\2611MS04__20997733",
+  "num_documentos": 2,
+  "documentos_descargados": 2,
+  "coincidencias_detalle": {
+    "CPV:48700000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2611MS04; Órgano de Contratación: Corporació Catalana de Mitjans Audiovisuals, SA (CCMA, SA); Importe: 22000.00 EUR; Estado: EN PLAZO",
+  "ultima_actualizacion_feed": "2026-11-24T12:03:10.102000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "PCA QC 2611MS04.pdf",
+      "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302829724/7FAD866EDDC8DBBACBE3752C26E01977",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2611MS04__20997733\\documentos\\01_PCAP_PCA_QC_2611MS04.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "PPT 2611MS04.pdf",
+      "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302829725/925E93E27BC2C1A81C6AF6B604672CAA",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2611MS04__20997733\\documentos\\02_PPT_PPT_2611MS04.pdf",
+      "error": null
+    }
+  ]
+}

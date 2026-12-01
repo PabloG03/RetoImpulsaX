@@ -1,0 +1,56 @@
+{
+  "expediente": "B2027/000419",
+  "organo_contratacion": "Servicio Territorial de Movilidad y Transformación Digital de Burgos",
+  "titulo": "Apoyo  en la tramitación del procedimiento expropiatorio, mediante la comprobación del anejo de expropiaciones, preparación del expediente, elaboración de las actas previas, actas de ocupación, expedientes de depósitos previos y justiprecios.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 14993.8,
+  "importe_con_iva": 18142.5,
+  "valor_estimado": 14993.8,
+  "importe_filtrado": 14993.8,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:41:42",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fo73vcGqmppt5r0ngvMetA%3D%3D",
+  "terminos_coincidentes": [
+    "transformacion digital",
+    "digital"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "71311210"
+  ],
+  "feed": "menores",
+  "id_interno": "21001176",
+  "carpeta": "expedientes\\B2027_000419__21001176",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "transformacion digital": {
+      "peso": 3,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: B2027/000419; Órgano de Contratación: Servicio Territorial de Movilidad y Transformación Digital de Burgos; Importe: 14993.8 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:41:42.702000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=UD5QQ2o21%2BaiELZ6DxAlUhRc%2BPZKnicPOUgGI0W8Hn7ljAh1SBDifgAc7SRN4w7u1EK1kPz0IGa9ALtnFdwi9m51lDb/dQiYqJnj/vfMFRm1aXEvq3KHa/AEHgtDrQw0",
+      "origen": "feed",
+      "ruta_local": "expedientes\\B2027_000419__21001176\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

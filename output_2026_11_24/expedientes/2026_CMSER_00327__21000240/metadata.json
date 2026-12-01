@@ -1,0 +1,40 @@
+{
+  "expediente": "2026_CMSER_00327",
+  "organo_contratacion": "Presidencia del Instituto de Empleo y Desarrollo Socioeconómico y Tecnológico de la Diputación Provincial de Cádiz",
+  "titulo": "Stand fegasur 2026-planea cádiz",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 11858.0,
+  "importe_con_iva": 13916.0,
+  "valor_estimado": 11858.0,
+  "importe_filtrado": 11858.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:04:29",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=meojvjBd%2Fzc36J9Lctlsuw%3D%3D",
+  "terminos_coincidentes": [
+    "tecnologico"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "79952000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000240",
+  "carpeta": "expedientes\\2026_CMSER_00327__21000240",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "tecnologico": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026_CMSER_00327; Órgano de Contratación: Presidencia del Instituto de Empleo y Desarrollo Socioeconómico y Tecnológico de la Diputación Provincial de Cádiz; Importe: 11858 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T14:04:29.702000+01:00",
+  "documentos": []
+}

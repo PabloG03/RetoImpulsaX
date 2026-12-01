@@ -1,0 +1,50 @@
+{
+  "expediente": "300/2026/03574",
+  "organo_contratacion": "Organismo Autónomo Madrid Salud",
+  "titulo": "Servicio de Protección radiológica, garantía de calidad y vigilancia de la salud, según exigencia legal, de las instalaciones y el personal de la Unidades de Diagnóstico por Imagen (RX), dependientes de la Subdirección General de Prevención y Promoción de la Salud, para el año 2027",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 5750.0,
+  "importe_con_iva": 6957.5,
+  "valor_estimado": 5750.0,
+  "importe_filtrado": 5750.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:46:39",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Qv4qVU2A7Hh6nTs9LZ9RhQ%3D%3D",
+  "terminos_coincidentes": [
+    "CPV:72225000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "90721600",
+    "72225000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000339",
+  "carpeta": "expedientes\\300_2026_03574__21000339",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "CPV:72225000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 300/2026/03574; Órgano de Contratación: Organismo Autónomo Madrid Salud; Importe: 5750 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T13:46:39.301000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "29433271-MemoriaJustificativadel-001001MJCM_OE.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=DzAVDKxceWPlheehYTQUP9QKX%2BReYUCHphC/jAozGYlKgqIZcW8txq5wVUTe6Hs1%2BqWSzsOCH470XMbOrUc0Ejd/hDGukFPA5033KfDVaPMC1/zDIE0Kw/PWNnLS0Z0z",
+      "origen": "feed",
+      "ruta_local": "expedientes\\300_2026_03574__21000339\\documentos\\01_PCAP_29433271-MemoriaJustificativadel-001001MJCM_OE.pdf",
+      "error": null
+    }
+  ]
+}

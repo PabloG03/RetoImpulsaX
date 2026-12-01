@@ -1,0 +1,57 @@
+{
+  "expediente": "205/2026/52128",
+  "organo_contratacion": "Organismo Autónomo Agencia Tributaria Madrid",
+  "titulo": "Suscripción a la Revista de Contabilidad y Tributación por el período de un año natural de enero a diciembre de 2027. \r\nCabe señalar, que el objeto del contrato no se ha configurado para evitar la aplicación de los umbrales descritos en el apartado 118.1 LCSP.",
+  "estado": "RES",
+  "tipo_contrato": "Privado",
+  "importe_sin_iva": 141.59,
+  "importe_con_iva": 147.25,
+  "valor_estimado": 141.59,
+  "importe_filtrado": 141.59,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:42:26",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PpdWoY5YDB5Vq4S9zvaQpQ%3D%3D",
+  "terminos_coincidentes": [
+    "aplicacion"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "79980000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000074",
+  "carpeta": "expedientes\\205_2026_52128__21000074",
+  "num_documentos": 2,
+  "documentos_descargados": 2,
+  "coincidencias_detalle": {
+    "aplicacion": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 205/2026/52128; Órgano de Contratación: Organismo Autónomo Agencia Tributaria Madrid; Importe: 141.59 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T14:42:26.665000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=n/HkGZifc31ScVq6mTjsQR6UBf/GtgZzF/8B574f3izBWP1TvUBDoZ%2BfC9VIaVSGGUmqme7fOakaM/wgaToOAlN%2BRAG25IhnfAqZEO5G1Dm1aXEvq3KHa/AEHgtDrQw0",
+      "origen": "feed",
+      "ruta_local": "expedientes\\205_2026_52128__21000074\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PCAP",
+      "nombre": "MEMORIA JUSTIFICATIVA SUSCRIPCION RCyT PLACSP.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=AOGtND1pET/D7zoygPXk6hrwxOSDPsWaw0nR0PwKI61JarCv6mwEOAvZX77REH1BWyn6boixk6b4qZc7Fy22VaqmaLAO38YpuAJ8iBKg6phJOVDbGCDM%2BMigrvuVS7Rv",
+      "origen": "feed",
+      "ruta_local": "expedientes\\205_2026_52128__21000074\\documentos\\02_PCAP_MEMORIA_JUSTIFICATIVA_SUSCRIPCION_RCyT_PLACSP.pdf",
+      "error": null
+    }
+  ]
+}

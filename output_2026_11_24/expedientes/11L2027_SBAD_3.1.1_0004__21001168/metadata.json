@@ -1,0 +1,45 @@
+{
+  "expediente": "11L2027/SBAD/3.1.1/0004",
+  "organo_contratacion": "Mesa-Comisión de Gobierno del Parlamento de Cantabria",
+  "titulo": "Contrato de acceso a la base de datos TIRANT PRIME, SOFIA 4.0 y BIBLIOTECA VIRTUAL, cuyo destino es servir de soporte documental y jurídico a los diferentes usuarios del Parlamento, Grupos Parlamentarios y servicios administrativos.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 6120.0,
+  "importe_con_iva": 7405.2,
+  "valor_estimado": null,
+  "importe_filtrado": 6120.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:43:53",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=C0AEEzl%2FNUHL1rX3q%2FMAPA%3D%3D",
+  "terminos_coincidentes": [
+    "base de datos",
+    "datos"
+  ],
+  "confianza": "media",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21001168",
+  "carpeta": "expedientes\\11L2027_SBAD_3.1.1_0004__21001168",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "base de datos": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "datos": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 11L2027/SBAD/3.1.1/0004; Órgano de Contratación: Mesa-Comisión de Gobierno del Parlamento de Cantabria; Importe: 6120 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:43:53.646000+01:00",
+  "documentos": []
+}

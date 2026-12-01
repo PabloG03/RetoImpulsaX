@@ -1,0 +1,40 @@
+{
+  "expediente": "2026_CMSER_00346",
+  "organo_contratacion": "Presidencia del Instituto de Empleo y Desarrollo Socioeconómico y Tecnológico de la Diputación Provincial de Cádiz",
+  "titulo": "M-2021, gastos portocolarios fegasur 2026",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 136.5,
+  "importe_con_iva": 150.15,
+  "valor_estimado": 136.5,
+  "importe_filtrado": 136.5,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:59:31",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=64weM3u%2FgO7kY6rls5tG9A%3D%3D",
+  "terminos_coincidentes": [
+    "tecnologico"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "55520000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000262",
+  "carpeta": "expedientes\\2026_CMSER_00346__21000262",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "tecnologico": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026_CMSER_00346; Órgano de Contratación: Presidencia del Instituto de Empleo y Desarrollo Socioeconómico y Tecnológico de la Diputación Provincial de Cádiz; Importe: 136.5 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T13:59:31.368000+01:00",
+  "documentos": []
+}

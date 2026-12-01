@@ -1,0 +1,40 @@
+{
+  "expediente": "CON-MEN/2026000235",
+  "organo_contratacion": "Junta de Gobierno del Ayuntamiento de Molina de Segura",
+  "titulo": "Realización de dos pasacalles itinerantes familiares y navideños, por las inmediaciones del Mercado Semanal. “KUMBRE”, el 12 de diciembre de 2026 y “LOS RATONES DE LA BELLE ÉPOQUE” el 26 de diciembre, en el marco de la programación festiva de Navidad y Año Nuevo del municipio de Molina de Segura 2026-2027.",
+  "estado": "RES",
+  "tipo_contrato": "Privado",
+  "importe_sin_iva": 1870.0,
+  "importe_con_iva": 2262.7,
+  "valor_estimado": 1870.0,
+  "importe_filtrado": 1870.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "11:10:06",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=p5AVSi2JmkWqb7rCcv76BA%3D%3D",
+  "terminos_coincidentes": [
+    "programacion"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "92312000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001061",
+  "carpeta": "expedientes\\CON-MEN_2026000235__21001061",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "programacion": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: CON-MEN/2026000235; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Molina de Segura; Importe: 1870 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T11:10:06.220000+01:00",
+  "documentos": []
+}

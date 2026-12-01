@@ -1,0 +1,40 @@
+{
+  "expediente": "XP0973/2026",
+  "organo_contratacion": "Consejería de Gobierno de Cultura del Cabildo de Gran Canaria",
+  "titulo": "Celebración de un concierto musical “TABAIBA”, conforme a  la programación de actividades del Departamento de Música para el ejercicio 2026,  que tuvo  lugar en el municipio de Artenara.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 1500.0,
+  "importe_con_iva": 1605.0,
+  "valor_estimado": 1500.0,
+  "importe_filtrado": 1500.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:51:16",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7UQiT6NFqmJq1DdmE7eaXg%3D%3D",
+  "terminos_coincidentes": [
+    "programacion"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "92000000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001136",
+  "carpeta": "expedientes\\XP0973_2026__21001136",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "programacion": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: XP0973/2026; Órgano de Contratación: Consejería de Gobierno de Cultura del Cabildo de Gran Canaria; Importe: 1500 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:51:16.410000+01:00",
+  "documentos": []
+}

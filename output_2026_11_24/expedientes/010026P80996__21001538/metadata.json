@@ -1,0 +1,47 @@
+{
+  "expediente": "010026P80996",
+  "organo_contratacion": "Presidencia de la Confederación Hidrográfica del Ebro",
+  "titulo": "Servicio de Delegado de Proteccion de Datos de la CHE. Gasto Plurianual",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 11682.35,
+  "importe_con_iva": 14135.64,
+  "valor_estimado": 11682.35,
+  "importe_filtrado": 11682.35,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "09:18:09",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wCS0Al0M73SKeVWTb9Scog%3D%3D",
+  "terminos_coincidentes": [
+    "datos",
+    "CPV:72300000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72300000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001538",
+  "carpeta": "expedientes\\010026P80996__21001538",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "datos": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:72300000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 010026P80996; Órgano de Contratación: Presidencia de la Confederación Hidrográfica del Ebro; Importe: 11682.35 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T09:18:09.736000+01:00",
+  "documentos": []
+}

@@ -1,0 +1,65 @@
+{
+  "expediente": "CBA5885/2026",
+  "organo_contratacion": "Dirección General de Racionalización y Centralización de la Contratación-Junta de Contratación Centralizada",
+  "titulo": "Suministro De Combustible Para Vehículos Oficiales Y Pequeña Maquinaria  Que Dispone La Gerencia De Informática De La Seguridad Social (Ministerio De Inclusión, Seguridad Social Y Migraciones-Gerencia De Informatica De La Seguridad Social)",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 12000.0,
+  "importe_con_iva": 14520.0,
+  "valor_estimado": 12000.0,
+  "importe_filtrado": 12000.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "21:23:44",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YXjVOL6zqQtt5r0ngvMetA%3D%3D",
+  "terminos_coincidentes": [
+    "informatica"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "09132000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009297",
+  "carpeta": "expedientes\\CBA5885_2026__21009297",
+  "num_documentos": 3,
+  "documentos_descargados": 3,
+  "coincidencias_detalle": {
+    "informatica": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: CBA5885/2026; Órgano de Contratación: Dirección General de Racionalización y Centralización de la Contratación-Junta de Contratación Centralizada; Importe: 12000 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T21:23:44.806000+01:00",
+  "documentos": [
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-1f630f7e-07dc-4c07-b2a9-e4c6e9499063",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-1f630f7e-07dc-4c07-b2a9-e4c6e9499063",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CBA5885_2026__21009297\\documentos\\01_GENERAL_2026-1f630f7e-07dc-4c07-b2a9-e4c6e9499063.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-a5dcb6f6-1a9e-4ccf-b75c-bf2a5c7825cc",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-a5dcb6f6-1a9e-4ccf-b75c-bf2a5c7825cc",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CBA5885_2026__21009297\\documentos\\02_GENERAL_2026-a5dcb6f6-1a9e-4ccf-b75c-bf2a5c7825cc.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-d5faaf96-1fec-436d-9fee-c553837b2880",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-d5faaf96-1fec-436d-9fee-c553837b2880",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CBA5885_2026__21009297\\documentos\\03_GENERAL_2026-d5faaf96-1fec-436d-9fee-c553837b2880.html",
+      "error": null
+    }
+  ]
+}

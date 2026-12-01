@@ -1,0 +1,40 @@
+{
+  "expediente": "M AL 174/26",
+  "organo_contratacion": "Junta de Gobierno Local del Ayuntamiento de Alicante",
+  "titulo": "Suscripción anual 2026/2027 del diario digital  El Pais, para el Gabinete de Prensa al objeto de mejorar la labor diaria desarrollada en dicho Gabinete.",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 266.13,
+  "importe_con_iva": 297.18,
+  "valor_estimado": 266.13,
+  "importe_filtrado": 266.13,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "11:05:37",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=hPaXWXkmfsXVGIpKDxgsAQ%3D%3D",
+  "terminos_coincidentes": [
+    "digital"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "22200000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001083",
+  "carpeta": "expedientes\\M_AL_174_26__21001083",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: M AL 174/26; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Alicante; Importe: 266.13 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T11:05:37.364000+01:00",
+  "documentos": []
+}

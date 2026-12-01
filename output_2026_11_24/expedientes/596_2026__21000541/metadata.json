@@ -1,0 +1,38 @@
+{
+  "expediente": "596/2026",
+  "organo_contratacion": "Alcaldía del Ayuntamiento de Gata de Gorgos",
+  "titulo": "Loguer de plataforma elevadora per a muntatge de l'event-exposició \"ART AL VENT 2026\"",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 459.2,
+  "importe_con_iva": 555.63,
+  "valor_estimado": 555.63,
+  "importe_filtrado": 459.2,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:08:30",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KoreQPczVgOdkQsA7ROvsg%3D%3D",
+  "terminos_coincidentes": [
+    "plataforma"
+  ],
+  "confianza": "baja",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21000541",
+  "carpeta": "expedientes\\596_2026__21000541",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 596/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Gata de Gorgos; Importe: 459.2 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T13:08:30.323000+01:00",
+  "documentos": []
+}

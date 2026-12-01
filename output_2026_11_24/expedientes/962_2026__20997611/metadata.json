@@ -1,0 +1,72 @@
+{
+  "expediente": "962/2026",
+  "organo_contratacion": "Parlamento Vasco-Mesa del Parlamento Vasco",
+  "titulo": "Servicios de mantenimiento de equipos y aplicaciones informáticas",
+  "estado": "PUB",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 45700.0,
+  "importe_con_iva": null,
+  "valor_estimado": 45700.0,
+  "importe_filtrado": 45700.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "15:11:52",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766292/es_doc/index.html",
+  "terminos_coincidentes": [
+    "informatica",
+    "aplicacion"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "50323000"
+  ],
+  "feed": "agregadas",
+  "id_interno": "20997611",
+  "carpeta": "expedientes\\962_2026__20997611",
+  "num_documentos": 3,
+  "documentos_descargados": 3,
+  "coincidencias_detalle": {
+    "informatica": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "aplicacion": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 962/2026; Órgano de Contratación: Parlamento Vasco-Mesa del Parlamento Vasco; Importe: 45700EUR; Estado: PUB",
+  "ultima_actualizacion_feed": "2026-11-24T15:11:52.888000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "PCAP.pdf",
+      "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999560&R01HNoPortal=true",
+      "origen": "feed",
+      "ruta_local": "expedientes\\962_2026__20997611\\documentos\\01_PCAP_PCAP.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "Agiri teknikoa.pdf",
+      "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999561&R01HNoPortal=true",
+      "origen": "feed",
+      "ruta_local": "expedientes\\962_2026__20997611\\documentos\\02_PPT_Agiri_teknikoa.pdf",
+      "error": null
+    },
+    {
+      "tipo": "FICHA_ANUNCIO",
+      "nombre": "Imprimir",
+      "url": "https://www.contratacion.euskadi.eus/contenidos/anuncio_contratacion/expjaso766292/es_doc/adjuntos/fichaExpediente.pdf",
+      "origen": "ficha",
+      "ruta_local": "expedientes\\962_2026__20997611\\documentos\\03_FICHA_ANUNCIO_Imprimir.pdf",
+      "error": null
+    }
+  ]
+}

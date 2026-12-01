@@ -1,0 +1,126 @@
+{
+  "expediente": "SDA TIC 3-21CC/2026/SGISE/0016/CES",
+  "organo_contratacion": "Consejo Ejecutivo de la Sociedad Valenciana de Gestión Integral de Servicios de Emergencia",
+  "titulo": "Contratación de servicios de pentesting sobre sistemas, aplicaciones, servicios web e infraestructuras de SGISE, incluyendo pruebas internas y externas, análisis Wi-Fi y web, campaña de phishing/hacking ético para hasta 100 usuarios, informes y apoyo en medidas correctoras, en el marco del SDA-TIC/3-21CC, categoría 2, Auditorías de Seguridad Informática.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 14750.0,
+  "importe_con_iva": 17847.5,
+  "valor_estimado": 14750.0,
+  "importe_filtrado": 14750.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "11:51:20",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pTiWdh1EddHXOjazN1Dw9Q%3D%3D",
+  "terminos_coincidentes": [
+    "web",
+    "informatica",
+    "aplicacion",
+    "CPV:72000000",
+    "CPV:72800000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72000000",
+    "72800000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009665",
+  "carpeta": "expedientes\\SDA_TIC_3-21CC_2026_SGISE_0016_CES__21009665",
+  "num_documentos": 7,
+  "documentos_descargados": 7,
+  "coincidencias_detalle": {
+    "web": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "informatica": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "aplicacion": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:72000000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    },
+    "CPV:72800000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: SDA TIC 3-21CC/2026/SGISE/0016/CES; Órgano de Contratación: Consejo Ejecutivo de la Sociedad Valenciana de Gestión Integral de Servicios de Emergencia; Importe: 14750 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T11:51:20.376000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=vekg3Q7WdJqbDxNCsiaxENQJ12BkElpUPeWG1d%2B3ngq2istP9Wy%2Br2C1AQPUfZgXH6sjQUVxAX83mh6F5kF0Nm3cyjknbkNOUV04ecM9nd0ZyAJWGsSt0OzTSTyw9JAs",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SDA_TIC_3-21CC_2026_SGISE_0016_CES__21009665\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-f320353a-3943-4f64-a1c1-ed7a083144b1",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-f320353a-3943-4f64-a1c1-ed7a083144b1",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SDA_TIC_3-21CC_2026_SGISE_0016_CES__21009665\\documentos\\02_GENERAL_2026-f320353a-3943-4f64-a1c1-ed7a083144b1.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-446dd55e-7ece-4144-ae29-c10c5bcd7d2a",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-446dd55e-7ece-4144-ae29-c10c5bcd7d2a",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SDA_TIC_3-21CC_2026_SGISE_0016_CES__21009665\\documentos\\03_GENERAL_2026-446dd55e-7ece-4144-ae29-c10c5bcd7d2a.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-8e0d9575-7e27-40d2-9022-16977bf56989",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-8e0d9575-7e27-40d2-9022-16977bf56989",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SDA_TIC_3-21CC_2026_SGISE_0016_CES__21009665\\documentos\\04_GENERAL_2026-8e0d9575-7e27-40d2-9022-16977bf56989.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-f46cca0c-48fc-4b92-9e5f-94b2cb333e8a",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-f46cca0c-48fc-4b92-9e5f-94b2cb333e8a",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SDA_TIC_3-21CC_2026_SGISE_0016_CES__21009665\\documentos\\05_GENERAL_2026-f46cca0c-48fc-4b92-9e5f-94b2cb333e8a.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-38a53652-398f-467d-97a0-395e23c33288",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-38a53652-398f-467d-97a0-395e23c33288",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SDA_TIC_3-21CC_2026_SGISE_0016_CES__21009665\\documentos\\06_GENERAL_2026-38a53652-398f-467d-97a0-395e23c33288.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-b182da57-2cb3-4837-ad59-df3b4d7afd95",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-b182da57-2cb3-4837-ad59-df3b4d7afd95",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SDA_TIC_3-21CC_2026_SGISE_0016_CES__21009665\\documentos\\07_GENERAL_2026-b182da57-2cb3-4837-ad59-df3b4d7afd95.html",
+      "error": null
+    }
+  ]
+}

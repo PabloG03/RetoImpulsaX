@@ -1,0 +1,38 @@
+{
+  "expediente": "J/0059/M/26/1",
+  "organo_contratacion": "Jefatura de Enseñanza. Dirección General Guardia Civil",
+  "titulo": "Curso Brocade Sannav Management Portal.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 3300.0,
+  "importe_con_iva": 3993.0,
+  "valor_estimado": 3993.0,
+  "importe_filtrado": 3300.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "08:38:21",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WRG%2Bur2ML%2FAXhk1FZxEyvw%3D%3D",
+  "terminos_coincidentes": [
+    "portal"
+  ],
+  "confianza": "baja",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21001679",
+  "carpeta": "expedientes\\J_0059_M_26_1__21001679",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "portal": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: J/0059/M/26/1; Órgano de Contratación: Jefatura de Enseñanza. Dirección General Guardia Civil; Importe: 3300 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T08:38:21.757000+01:00",
+  "documentos": []
+}

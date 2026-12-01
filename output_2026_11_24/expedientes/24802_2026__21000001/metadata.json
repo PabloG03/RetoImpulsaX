@@ -1,0 +1,75 @@
+{
+  "expediente": "24802/2026",
+  "organo_contratacion": "Consejería Delegada de Gestión y Planeamiento Territorial y Medioambiental, S.A.",
+  "titulo": "servicio denominado mantenimiento de seguridad, desarrollos evolutivos y desarrollo web/software a demanda de la página web corporativa de Gesplan, para garantizar su integridad, disponibilidad, confidencialidad y mejora funcional, así como el desarrollo de soluciones digitales ad hoc vinculadas a los proyectos de la Dirección de Estrategia Corporativa.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 9000.0,
+  "importe_con_iva": 9630.0,
+  "valor_estimado": 9000.0,
+  "importe_filtrado": 9000.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "15:06:38",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5ONOXKbqfcW8ebB%2FXTwy0A%3D%3D",
+  "terminos_coincidentes": [
+    "desarrollo web",
+    "software",
+    "pagina web",
+    "web",
+    "digital",
+    "CPV:72000000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72000000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000001",
+  "carpeta": "expedientes\\24802_2026__21000001",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "desarrollo web": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "software": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "pagina web": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "web": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:72000000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 24802/2026; Órgano de Contratación: Consejería Delegada de Gestión y Planeamiento Territorial y Medioambiental, S.A.; Importe: 9000 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T15:06:38.473000+01:00",
+  "documentos": []
+}

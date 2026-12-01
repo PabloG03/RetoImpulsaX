@@ -1,0 +1,58 @@
+{
+  "expediente": "300/2026/03578",
+  "organo_contratacion": "Distrito de Moratalaz",
+  "titulo": "\"Contrato menor para la adquisición de distinto material informático para las impresoras de los puestos de trabajo de la Junta de Distrito de Moratalaz\"",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 7500.0,
+  "importe_con_iva": 9075.0,
+  "valor_estimado": 7500.0,
+  "importe_filtrado": 7500.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "07:43:16",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ph5yNLV%2BRDA7u6%2B%2FR7DUoA%3D%3D",
+  "terminos_coincidentes": [
+    "informatico"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "30237300",
+    "30125000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001755",
+  "carpeta": "expedientes\\300_2026_03578__21001755",
+  "num_documentos": 2,
+  "documentos_descargados": 2,
+  "coincidencias_detalle": {
+    "informatico": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 300/2026/03578; Órgano de Contratación: Distrito de Moratalaz; Importe: 7500 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T07:43:16.597000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=PAC5brfGoAoWGI5I%2BYWX9GnZiP84uWDMU/DzqF/gwTsQrUsNX9bCZlMwMndOZ7QcDd5jTAH9eSLo1LpBdykpZbOSy1HE%2B0aH6ja3TbN8dfiHAj0WEJrB5sP7amrh2jBD",
+      "origen": "feed",
+      "ruta_local": "expedientes\\300_2026_03578__21001755\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PCAP",
+      "nombre": "29414074-MemoriaJustificativadel-001001MJCM_OE.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=E%2B2PqfSm98lilsICUGV2Q3tvHEMIYgHLiM8bjIiZPm1sHONKGVi8iG8GrGfRIm2neIQNKh2LC1Fuy7lsB8HUjintCEYDmFiwou3MrFfiElCB0nvVKRzfe4rpHcnlPhSZ",
+      "origen": "feed",
+      "ruta_local": "expedientes\\300_2026_03578__21001755\\documentos\\02_PCAP_29414074-MemoriaJustificativadel-001001MJCM_OE.pdf",
+      "error": null
+    }
+  ]
+}

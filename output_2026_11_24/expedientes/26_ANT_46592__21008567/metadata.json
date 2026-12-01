@@ -1,0 +1,152 @@
+{
+  "expediente": "26/ANT/46592",
+  "organo_contratacion": "Rectorado de la Universidad de Sevilla",
+  "titulo": "Contrato de suministro. Mantenimiento del programa informático (Gtbib) que gestiona la tramitación\r\ny facturación de los préstamos bibliotecarios con otras instituciones.",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 3584.0,
+  "importe_con_iva": 4336.64,
+  "valor_estimado": 3584.0,
+  "importe_filtrado": 3584.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GSs3h%2FUMrMn%2B3JAijKO%2Bkg%3D%3D",
+  "terminos_coincidentes": [
+    "informatico",
+    "CPV:48000000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "48000000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21008567",
+  "carpeta": "expedientes\\26_ANT_46592__21008567",
+  "num_documentos": 13,
+  "documentos_descargados": 13,
+  "coincidencias_detalle": {
+    "informatico": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:48000000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 26/ANT/46592; Órgano de Contratación: Rectorado de la Universidad de Sevilla; Importe: 3584 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-26T08:47:12.654000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4IoVrz4MPfqTBB%2B9siEfw0ESnBhOFiJo%2BTKrzY7TLZEKrWrIcshmsyAw8lZJ%2BUr7YVd24zTHiCNv6HrA1%2BYp3p9akPzpGQtBBbcbY1vcLkN7QB3HKyQaFUExmUVQCerk",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_46592__21008567\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PCAP",
+      "nombre": "3 Pcapsumnegociado2025.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=CaiB1y8LFRk4LuJsMXuF3LTNzC5eHm%2Be0LMFWyTtjOVVrszug74/T98qQBOJGXm/EPsLk0vpaiiwCxpt1BqEN9h4s4xSGjd8JgCSaKPeaRxJOVDbGCDM%2BMigrvuVS7Rv",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_46592__21008567\\documentos\\02_PCAP_3_Pcapsumnegociado2025.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "6 PPT.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=7SfJagxWYIuQ%2BPatvkup9/Ub0sggHlfBG2WW1xWb63PAxr2ifPR3GGHxUQMeh0JqSt18b/OE089xwLV6pNAojHCA4QcFpDPcPAvhvF03wvp45ClyWkoJ44mKM70IFcOu",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_46592__21008567\\documentos\\03_PPT_6_PPT.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "5 Modelos PCAP.docx",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=UD5QQ2o21%2BaiELZ6DxAlUu67rCcLIbFB8JHKHUZUWjfOxyLtVuCYh71st5TCeRL1oY7HhGlcb6cP9o2smcUG7o0CGnYd3BUn/M5oQe9uufLVTD3T98KC0nSgQFM0q%2B5s",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_46592__21008567\\documentos\\04_ANEXO_5_Modelos_PCAP.docx",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "4 ANEXOS PCAP.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/BRTLvgTD7j1uBWvrL0c5JtxssOKiJQbeX8ALHVmoN2zhPrRQqMFYw5Cmogeuj1nuPGphEfYU%2B/Tus%2BtK3twp5nWlGUjQ6mp9pySf%2Bi8ZDP3GVhXrFFqN7yFncy7YfRK",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_46592__21008567\\documentos\\05_ANEXO_4_ANEXOS_PCAP.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "0 Autorizacion Empresa Reajuste Anualidades2026.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=L/8lYKqp8sUMyNYrbQeQnqVOXPY1xxPVxPy8uy3cftAPmwwf4Im76/PBPAUw4XLEMLdyPmv3IUV9%2BcPbaPOVJEMfChUwLNY1PyOlubLXcfY//q7NB2iMZvNyf0xrJmjt",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_46592__21008567\\documentos\\06_ANEXO_0_Autorizacion_Empresa_Reajuste_Anualidades2026.pdf",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-72b8c083-2c8e-46c2-9745-234462d6a522",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-72b8c083-2c8e-46c2-9745-234462d6a522",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_46592__21008567\\documentos\\07_GENERAL_2026-72b8c083-2c8e-46c2-9745-234462d6a522.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-90c060e2-a604-44c4-a8aa-c2eb386088b3",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-90c060e2-a604-44c4-a8aa-c2eb386088b3",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_46592__21008567\\documentos\\08_GENERAL_2026-90c060e2-a604-44c4-a8aa-c2eb386088b3.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-2af75714-76a2-4b86-9b1d-c45e055c52f1",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-2af75714-76a2-4b86-9b1d-c45e055c52f1",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_46592__21008567\\documentos\\09_GENERAL_2026-2af75714-76a2-4b86-9b1d-c45e055c52f1.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-f7e40e3d-9b15-4ae8-89ff-32450cb8aaf7",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-f7e40e3d-9b15-4ae8-89ff-32450cb8aaf7",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_46592__21008567\\documentos\\10_GENERAL_2026-f7e40e3d-9b15-4ae8-89ff-32450cb8aaf7.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-aed34df6-97db-4f5e-90e7-75b13c4c3356",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-aed34df6-97db-4f5e-90e7-75b13c4c3356",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_46592__21008567\\documentos\\11_GENERAL_2026-aed34df6-97db-4f5e-90e7-75b13c4c3356.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-dad13282-b9c9-48d6-9529-ded76e9b4a0c",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-dad13282-b9c9-48d6-9529-ded76e9b4a0c",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_46592__21008567\\documentos\\12_GENERAL_2026-dad13282-b9c9-48d6-9529-ded76e9b4a0c.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-2d97d5d9-05e8-47eb-9a0c-5217ca0feed6",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-2d97d5d9-05e8-47eb-9a0c-5217ca0feed6",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_46592__21008567\\documentos\\13_GENERAL_2026-2d97d5d9-05e8-47eb-9a0c-5217ca0feed6.html",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "expediente": "PRM/2026/0000127705",
+  "organo_contratacion": "Vicepresidencia y Consejería de Presidencia, Coordinación de la Acción de Gobierno, Interior y Emergencias",
+  "titulo": "Servicio de campaña de publicidad institucional para la sensibilización y prevención de la violencia contra la mujer en el marco del día internacional de la eliminación de la violencia contra la mujer, 25 de noviembre, mediante la planificación e inserción de publicidad en las ediciones impresa y digital del periódico mensual gratuito La Gaceta Independiente.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 600.0,
+  "importe_con_iva": 726.0,
+  "valor_estimado": null,
+  "importe_filtrado": 600.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:17:19",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=q%2FSsCIERppl4zIRvjBVCSw%3D%3D",
+  "terminos_coincidentes": [
+    "digital"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "79341000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001288",
+  "carpeta": "expedientes\\PRM_2026_0000127705__21001288",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: PRM/2026/0000127705; Órgano de Contratación: Vicepresidencia y Consejería de Presidencia, Coordinación de la Acción de Gobierno, Interior y Emergencias; Importe: 600 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:17:19.115000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=SCwaa%2BfhIJdvWeCIGozDOujORBI3/TJ%2B3T1ERnFS7YcKQ9DiI0rQ5Ndre0/%2BufPjHgoXLYqc1ax/0At/deAZMY6WKKtYGMQFk/9JsfyriUv3GVhXrFFqN7yFncy7YfRK",
+      "origen": "feed",
+      "ruta_local": "expedientes\\PRM_2026_0000127705__21001288\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

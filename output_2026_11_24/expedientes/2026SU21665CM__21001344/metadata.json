@@ -1,0 +1,49 @@
+{
+  "expediente": "2026SU21665CM",
+  "organo_contratacion": "Rectorado de la Universitat de València",
+  "titulo": "Material informático",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 5007.02,
+  "importe_con_iva": 5007.02,
+  "valor_estimado": 5007.02,
+  "importe_filtrado": 5007.02,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:04:26",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ra8eYA4RIpWGCFcHcNGIlQ%3D%3D",
+  "terminos_coincidentes": [
+    "informatico"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "30200000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001344",
+  "carpeta": "expedientes\\2026SU21665CM__21001344",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "informatico": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026SU21665CM; Órgano de Contratación: Rectorado de la Universitat de València; Importe: 5007.02 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:04:26.638000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=QNRHYNsp8mGsjWQO%2B%2BMm9dZPyUSt4bzI3Km9/Xttw0KkCYmTv7KwGd6K/w0ua/nXCluyHvHMwEPHXf14Xu5c1f8qyY8tnK606JWClkUM4WZ45ClyWkoJ44mKM70IFcOu",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026SU21665CM__21001344\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

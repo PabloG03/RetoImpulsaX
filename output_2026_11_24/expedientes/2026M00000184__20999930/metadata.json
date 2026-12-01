@@ -1,0 +1,47 @@
+{
+  "expediente": "2026M00000184",
+  "organo_contratacion": "Subsecretaría de Política Territorial y Memoria Democrática",
+  "titulo": "Servicios de digitalización de materiales audiovisuales de singular relevancia en materia de memoria democrática   -COM50-",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 14500.0,
+  "importe_con_iva": 17545.0,
+  "valor_estimado": null,
+  "importe_filtrado": 14500.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "16:36:36",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=c%2Bl1SEb%2Bsn4kJPJS%2BPS9vg%3D%3D",
+  "terminos_coincidentes": [
+    "digitalizacion",
+    "CPV:72000000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72000000"
+  ],
+  "feed": "menores",
+  "id_interno": "20999930",
+  "carpeta": "expedientes\\2026M00000184__20999930",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "digitalizacion": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:72000000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026M00000184; Órgano de Contratación: Subsecretaría de Política Territorial y Memoria Democrática; Importe: 14500 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T16:36:36.594000+01:00",
+  "documentos": []
+}

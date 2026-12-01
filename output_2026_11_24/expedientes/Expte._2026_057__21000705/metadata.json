@@ -1,0 +1,63 @@
+{
+  "expediente": "Expte. 2026/057",
+  "organo_contratacion": "Consejo de Administración de Interalmería Televisión, S.A.U.",
+  "titulo": "Servicios de soporte y mantenimiento del paquete de software de VSN y sistema de Archivo de datos",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 14999.0,
+  "importe_con_iva": 18148.79,
+  "valor_estimado": 4150.0,
+  "importe_filtrado": 14999.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "12:35:34",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=t31GoKE9NPq2gkLQ8TeYKA%3D%3D",
+  "terminos_coincidentes": [
+    "software",
+    "datos",
+    "CPV:72540000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72540000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000705",
+  "carpeta": "expedientes\\Expte._2026_057__21000705",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "software": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "datos": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:72540000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: Expte. 2026/057; Órgano de Contratación: Consejo de Administración de Interalmería Televisión, S.A.U.; Importe: 14999 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T12:35:34.770000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=QNdTt/U1P2exyaJNVeKvgb1IWjgdZeFY8ghhIaQPYAGMxNvvqBxUDIXwJ1dB6nW9GaM5XR7ztDEV/7zB1mkQLmLYCLKwQzX7oP3Vd1nhveL3GVhXrFFqN7yFncy7YfRK",
+      "origen": "feed",
+      "ruta_local": "expedientes\\Expte._2026_057__21000705\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

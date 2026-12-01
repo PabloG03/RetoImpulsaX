@@ -1,0 +1,64 @@
+{
+  "expediente": "P4109400D-2026/000105-PEM",
+  "organo_contratacion": "Alcaldia del Ayuntamiento de Umbrete",
+  "titulo": "Suscripción a la plataforma Drag (Gestiona) para Policía Local.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 4828.28,
+  "importe_con_iva": 5842.22,
+  "valor_estimado": 4828.28,
+  "importe_filtrado": 4828.28,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:04:16",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5uTCdlEtCCBxseVhcqrkhw%3D%3D",
+  "terminos_coincidentes": [
+    "plataforma",
+    "CPV:72260000",
+    "CPV:72268000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72260000",
+    "72268000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000241",
+  "carpeta": "expedientes\\P4109400D-2026_000105-PEM__21000241",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:72260000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    },
+    "CPV:72268000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: P4109400D-2026/000105-PEM; Órgano de Contratación: Alcaldia del Ayuntamiento de Umbrete; Importe: 4828.28 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T14:04:16.522000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=izdUCwB9INXVU9hgz1%2Bz7V29NyRRenNBI8ojr8i/UgrgrLN29K4pZfHWvClj6IfytreVN%2BxIAMmhfCfCBFUFapQH5iX3xo9NckhTysPfucTVTD3T98KC0nSgQFM0q%2B5s",
+      "origen": "feed",
+      "ruta_local": "expedientes\\P4109400D-2026_000105-PEM__21000241\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

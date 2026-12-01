@@ -1,0 +1,56 @@
+{
+  "expediente": "PRM/2026/0000140932",
+  "organo_contratacion": "Consejería de Economía, Empleo y Transformación Digital",
+  "titulo": "Campaña de publicidad institucional en CADENA SER RADIO destinada a difundir las actuaciones del programa ELLAS LIDERAN, para garantizar el conocimiento efectivo de esta iniciativa por parte de las potenciales participantes, emprendedoras, empresarias, profesionales y agentes económicos interesados, favoreciendo su participación y contribuyendo al cumplimiento de los objetivos de promoción del emprendimiento femenino, fortalecimiento del tejido empresarial y avance hacia una mayor igualdad de oportunidades en el ámbito económico de Extremadura.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 4183.2,
+  "importe_con_iva": 5061.67,
+  "valor_estimado": null,
+  "importe_filtrado": 4183.2,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "09:43:20",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YJuN0fO6gcskJPJS%2BPS9vg%3D%3D",
+  "terminos_coincidentes": [
+    "transformacion digital",
+    "digital"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "79341400"
+  ],
+  "feed": "menores",
+  "id_interno": "21001434",
+  "carpeta": "expedientes\\PRM_2026_0000140932__21001434",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "transformacion digital": {
+      "peso": 3,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: PRM/2026/0000140932; Órgano de Contratación: Consejería de Economía, Empleo y Transformación Digital; Importe: 4183.2 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T09:43:20.560000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Mzmw2g006enGqFJZS0li1u6duCxZ%2Bt7KatAq91BOTvBNpRxSb1iA7Nnar5y/YdceByydVS0/0efURQgsf2afD0i9o37cnQAfJyndVC8cwkb3GVhXrFFqN7yFncy7YfRK",
+      "origen": "feed",
+      "ruta_local": "expedientes\\PRM_2026_0000140932__21001434\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

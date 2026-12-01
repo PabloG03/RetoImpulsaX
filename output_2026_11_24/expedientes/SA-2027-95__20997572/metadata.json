@@ -1,0 +1,54 @@
+{
+  "expediente": "SA-2027-95",
+  "organo_contratacion": "Departament de Salut",
+  "titulo": "Subscripció de la plataforma de descoberta que permet accedir a la informació que contenen els recursos bibliogràfics digital subscrits per la Biblioteca (bases de dades, revistes i llibres), especialitzada en ciències de la salut.",
+  "estado": "ADJ",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 17171.0,
+  "importe_con_iva": null,
+  "valor_estimado": 17171.0,
+  "importe_filtrado": 17171.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "18:01:05",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contractaciopublica.cat/ca/detall-publicacio/0d890773-18bc-4c5d-a3fa-9037193cae5a/300949508",
+  "terminos_coincidentes": [
+    "plataforma",
+    "digital",
+    "CPV:48610000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "48610000"
+  ],
+  "feed": "agregadas",
+  "id_interno": "20997572",
+  "carpeta": "expedientes\\SA-2027-95__20997572",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:48610000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: SA-2027-95; Órgano de Contratación: Departament de Salut; Importe: 17171.00 EUR; Estado: Adjudicada",
+  "ultima_actualizacion_feed": "2026-11-24T18:01:05.127000+01:00",
+  "documentos": []
+}

@@ -1,0 +1,40 @@
+{
+  "expediente": "690/2026",
+  "organo_contratacion": "Presidencia de la Autoridad Portuaria de Ferrol San Cibrao",
+  "titulo": "Mantenimiento de suscripciones Microsoft Office 365, correo electrónico, Visio, Copilot y servicios de Internet",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 27422.34,
+  "importe_con_iva": 33181.03,
+  "valor_estimado": 27422.34,
+  "importe_filtrado": 27422.34,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "11:10:41",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oFd4V6SmpYMQyBAnWzHfCg%3D%3D",
+  "terminos_coincidentes": [
+    "CPV:72513000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72513000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009715",
+  "carpeta": "expedientes\\690_2026__21009715",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "CPV:72513000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 690/2026; Órgano de Contratación: Presidencia de la Autoridad Portuaria de Ferrol San Cibrao; Importe: 27422.34 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T11:10:41.997000+01:00",
+  "documentos": []
+}

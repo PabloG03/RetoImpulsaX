@@ -1,0 +1,65 @@
+{
+  "expediente": "2026/EA15/00002788",
+  "organo_contratacion": "Jefatura de la Sección Económico Administrativa 15 Agrupación del Cuartel General del Ejército del Aire",
+  "titulo": "EA0414 Asistencia técnica de apoyo logístico y distribución de material informático del ejército del aire y del espacio",
+  "estado": "PUB",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 16800.0,
+  "importe_con_iva": 20328.0,
+  "valor_estimado": 420000.0,
+  "importe_filtrado": 16800.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:01:51",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aK%2FzedsGRelrSd8H4b2soA%3D%3D",
+  "terminos_coincidentes": [
+    "informatico"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "63100000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009820",
+  "carpeta": "expedientes\\2026_EA15_00002788__21009820",
+  "num_documentos": 3,
+  "documentos_descargados": 3,
+  "coincidencias_detalle": {
+    "informatico": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026/EA15/00002788; Órgano de Contratación: Jefatura de la Sección Económico Administrativa 15 Agrupación del Cuartel General del Ejército del Aire; Importe: 16800 EUR; Estado: PUB",
+  "ultima_actualizacion_feed": "2026-11-27T08:05:19.081000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "19 PCAP 2788 v3 FDO.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Tn5DVJelagBzG9chRtLYPgU6eQv9rUVY8sDP8yMljdUfZC3BInSasShWjvXK4IxbrI6kDsZB5kqhBs%2BF%2BC2R1PdwzvtQ6S%2BURfnpOFJyHsT6CYyL7SIrUOBFfNf52ZqA",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026_EA15_00002788__21009820\\documentos\\01_PCAP_19_PCAP_2788_v3_FDO.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "02 PPT.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=7vQuKLSEv5kR0lB1HLUL6tZz5NYy9j0sxGYxlfXmSx2CAOULPAhw8kqp0GG35HmnpFgTKXr9ew7T/CxtPTaKE3D/RWh0Um9%2Bw9OnFx7lOqCCx2e6p7hqtlp2aFupgHMr",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026_EA15_00002788__21009820\\documentos\\02_PPT_02_PPT.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "13 Memoria Economica.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=0Z3VDPCr9grWvzH3U%2BimkyFC7EM1BT4WvZo8WwgXVyt9TV/vMteqh6eL0lvPqDN/9Jf9LzCpBdd5cAyrLHxTNyPjKjvXzW4Xw80oh5nNzPf6CYyL7SIrUOBFfNf52ZqA",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026_EA15_00002788__21009820\\documentos\\03_ANEXO_13_Memoria_Economica.pdf",
+      "error": null
+    }
+  ]
+}

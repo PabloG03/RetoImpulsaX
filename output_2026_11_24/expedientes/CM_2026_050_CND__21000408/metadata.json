@@ -1,0 +1,38 @@
+{
+  "expediente": "CM/2026/050/CND",
+  "organo_contratacion": "Gerencia del Centro Nacional de Dosimetría del Instituto Nacional de Gestión Sanitaria",
+  "titulo": "Suministro de 4 licencias Plan Team Premium Claude para asistir al equipo de desarrollo del Centro Nacional de Dosimetría",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 5154.56,
+  "importe_con_iva": 6236.98,
+  "valor_estimado": 5154.53,
+  "importe_filtrado": 5154.56,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:33:47",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UCLbLY7S1x65HQrHoP3G5A%3D%3D",
+  "terminos_coincidentes": [
+    "licencias"
+  ],
+  "confianza": "baja",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21000408",
+  "carpeta": "expedientes\\CM_2026_050_CND__21000408",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "licencias": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: CM/2026/050/CND; Órgano de Contratación: Gerencia del Centro Nacional de Dosimetría del Instituto Nacional de Gestión Sanitaria; Importe: 5154.56 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T13:33:47.889000+01:00",
+  "documentos": []
+}

@@ -1,0 +1,80 @@
+{
+  "expediente": "2026-02",
+  "organo_contratacion": "Fundación Vitoria-Gasteiz Araba Mobility Lab-Director Gerente",
+  "titulo": "Contratación del servicio integral de comunicación, difusión y gestión del entorno digital de Mobility Lab Vitoria-Gasteiz, incluyendo la comunicación y diseminación de los proyectos del Programa del Espacio de Datos.",
+  "estado": "PUB",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 42000.0,
+  "importe_con_iva": null,
+  "valor_estimado": 42000.0,
+  "importe_filtrado": 42000.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:27:36",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso744343/es_doc/index.html",
+  "terminos_coincidentes": [
+    "datos",
+    "digital"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "79340000"
+  ],
+  "feed": "agregadas",
+  "id_interno": "20997692",
+  "carpeta": "expedientes\\2026-02__20997692",
+  "num_documentos": 4,
+  "documentos_descargados": 4,
+  "coincidencias_detalle": {
+    "datos": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026-02; Órgano de Contratación: Fundación Vitoria-Gasteiz Araba Mobility Lab-Director Gerente; Importe: 42000EUR; Estado: PUB",
+  "ultima_actualizacion_feed": "2026-11-24T13:27:36.929000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "PCAP_Comunicacion.pdf",
+      "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13996675&R01HNoPortal=true",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026-02__20997692\\documentos\\01_PCAP_PCAP_Comunicacion.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "PPTP_Comunicación.pdf",
+      "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13996677&R01HNoPortal=true",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026-02__20997692\\documentos\\02_PPT_PPTP_Comunicacion.pdf",
+      "error": null
+    },
+    {
+      "tipo": "FICHA_ANUNCIO",
+      "nombre": "Imprimir",
+      "url": "https://www.contratacion.euskadi.eus/contenidos/anuncio_contratacion/expjaso744343/es_doc/adjuntos/fichaExpediente.pdf",
+      "origen": "ficha",
+      "ruta_local": "expedientes\\2026-02__20997692\\documentos\\03_FICHA_ANUNCIO_Imprimir.pdf",
+      "error": null
+    },
+    {
+      "tipo": "FICHA_PPT",
+      "nombre": "DEUC instrucciones",
+      "url": "https://www.contratacion.euskadi.eus/repositorio/webkpe00-kpesimpc/es/contenidos/recurso_tecnico/repository/es_def/adjuntos/Manual-de-ayuda-DEUC-Empresas.pdf",
+      "origen": "ficha",
+      "ruta_local": "expedientes\\2026-02__20997692\\documentos\\04_FICHA_PPT_DEUC_instrucciones.pdf",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "expediente": "CONMIX-0310/2026",
+  "organo_contratacion": "Ajuntament de Reus",
+  "titulo": "L’objecte del contracte és el subministrament d’un sistema de digitalització i classificació automàtica de documents de l’arxiu en paper de recursos humans (RRHH) i d’un xatbot per l’espai laboral.\n L’objecte del contracte inclou el següent:\n - Subministrament d’un sistema de digitalització i classificació automatitzat de documents en format paper de l’arxiu de RRHH usant IA i garantir el seu funcionament i suport tècnic al núvol durant 1 any fins que finalitzi el procés de digitalització que farà el personal de RRHH.\n - Subministrament d’un Assistent Virtual web o Xatbot conversacional integrat a l’espai laboral de la intranet municipal per realitzar consultes sobre la normativa, instruccions i conveni laboral, explotant de forma intel·ligent la documentació prèviament carregada usant IA Generativa.",
+  "estado": "PUB",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 28181.76,
+  "importe_con_iva": null,
+  "valor_estimado": 33818.11,
+  "importe_filtrado": 28181.76,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:03:29",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contractaciopublica.cat/ca/detall-publicacio/d1a0b606-81fb-462d-b1c7-4766eb3b33f6/300948441",
+  "terminos_coincidentes": [
+    "IA generativa",
+    "web",
+    "intranet",
+    "IA",
+    "CPV:72212220",
+    "CPV:48983000",
+    "CPV:72420000",
+    "CPV:72200000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72212220",
+    "48983000",
+    "72420000",
+    "72200000"
+  ],
+  "feed": "agregadas",
+  "id_interno": "20997668",
+  "carpeta": "expedientes\\CONMIX-0310_2026__20997668",
+  "num_documentos": 2,
+  "documentos_descargados": 2,
+  "coincidencias_detalle": {
+    "IA generativa": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "web": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "intranet": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "IA": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:72212220": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    },
+    "CPV:48983000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    },
+    "CPV:72420000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    },
+    "CPV:72200000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: CONMIX-0310/2026; Órgano de Contratación: Ajuntament de Reus; Importe: 28181.76 EUR; Estado: EN PLAZO",
+  "ultima_actualizacion_feed": "2026-11-24T14:03:29.549000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "PCAP dilignciat.pdf",
+      "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831738/E999FA2A65356B7BF6DAA741DECA3B64",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CONMIX-0310_2026__20997668\\documentos\\01_PCAP_PCAP_dilignciat.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "Plec prescripcions tècniques dilig.pdf",
+      "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831740/26E0714757E8ACC66A0232185C227FD5",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CONMIX-0310_2026__20997668\\documentos\\02_PPT_Plec_prescripcions_tecniques_dilig.pdf",
+      "error": null
+    }
+  ]
+}

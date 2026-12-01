@@ -1,0 +1,49 @@
+{
+  "expediente": "2026/AR45U/00002346E",
+  "organo_contratacion": "Intendente de las Palmas",
+  "titulo": "Contrato Derivado AM Lote 2 Suministro pinturas para retoques, plataformas de buques de guerra",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 10000.0,
+  "importe_con_iva": 10000.0,
+  "valor_estimado": 10000.0,
+  "importe_filtrado": 10000.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kOmThFXlOwk3vLk2DU2Ddg%3D%3D",
+  "terminos_coincidentes": [
+    "plataforma"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "44810000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21008359",
+  "carpeta": "expedientes\\2026_AR45U_00002346E__21008359",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026/AR45U/00002346E; Órgano de Contratación: Intendente de las Palmas; Importe: 10000 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-26T11:02:17.552000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=bz/2vT6Lcop8sf9ND8G6UGoYlNUnOw/vhIL%2BESqkJEH1p9w1zOjIn%2BJKWG3lvAinz3f39vCu0EJuJIuq46IFD9YP91rkjKphphjWB9vvOi6Cx2e6p7hqtlp2aFupgHMr",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026_AR45U_00002346E__21008359\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

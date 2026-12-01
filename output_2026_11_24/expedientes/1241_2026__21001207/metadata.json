@@ -1,0 +1,38 @@
+{
+  "expediente": "1241/2026",
+  "organo_contratacion": "Dirección del Consorcio para el Diseño, la Construcción, el Equipamiento y la Explotación de la Plataforma Oceánica de Canarias",
+  "titulo": "Servicio de abastecimiento de agua de abasto y servicio de alcantarillado",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 14000.0,
+  "importe_con_iva": 14980.0,
+  "valor_estimado": 14000.0,
+  "importe_filtrado": 14000.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:34:48",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0N%2BUn03iK4F6nTs9LZ9RhQ%3D%3D",
+  "terminos_coincidentes": [
+    "plataforma"
+  ],
+  "confianza": "baja",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21001207",
+  "carpeta": "expedientes\\1241_2026__21001207",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 1241/2026; Órgano de Contratación: Dirección del Consorcio para el Diseño, la Construcción, el Equipamiento y la Explotación de la Plataforma Oceánica de Canarias; Importe: 14000 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:34:48.569000+01:00",
+  "documentos": []
+}

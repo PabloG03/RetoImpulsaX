@@ -1,0 +1,95 @@
+{
+  "expediente": "0098-26",
+  "organo_contratacion": "Dirección General de la Ciudad de las Artes y de las Ciencias S.A.",
+  "titulo": "Contratación de las licencias de software de servidor para el backup y explotación de la plataforma de virtualización de CACSA en 2027",
+  "estado": "EV",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 8420.5,
+  "importe_con_iva": 10188.81,
+  "valor_estimado": 8420.5,
+  "importe_filtrado": 8420.5,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:41:28",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pxmLNYJ%2FKRZ70UvEyYJSGw%3D%3D",
+  "terminos_coincidentes": [
+    "software",
+    "plataforma",
+    "licencias",
+    "CPV:48000000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "30200000",
+    "48000000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009502",
+  "carpeta": "expedientes\\0098-26__21009502",
+  "num_documentos": 4,
+  "documentos_descargados": 4,
+  "coincidencias_detalle": {
+    "software": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "licencias": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:48000000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 0098-26; Órgano de Contratación: Dirección General de la Ciudad de las Artes y de las Ciencias S.A.; Importe: 8420.5 EUR; Estado: EV",
+  "ultima_actualizacion_feed": "2026-11-24T13:41:28.734000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "CC 0098 -26 invitacion VEAM_firmado.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=mijoR6FJT0PwkPQO3eY6d%2B9Jsp3iOIsG2YJgVUZZURc8XYgp4QAj81rTwW0sUm3LT7r84C6N2eP/t2MApQcIcqNBIzbp7os0zsYy8NE/bJYZyAJWGsSt0OzTSTyw9JAs",
+      "origen": "feed",
+      "ruta_local": "expedientes\\0098-26__21009502\\documentos\\01_PCAP_CC_0098_-26_invitacion_VEAM_firmado.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "CC 0098 -26 invitacion VEAM_firmado.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=mwEwjpzAqO/wkHc%2BB/eTCyEd5KgGApYbdaC/zPkof/vWg8rsLymQZSct6DzspXXd1WHbCUE1HVuqAwUfEqWKQ1v8PpnVZmMhCJWyQW839q3fdyQgZAdTm3EfcUAC7CJ6",
+      "origen": "feed",
+      "ruta_local": "expedientes\\0098-26__21009502\\documentos\\02_PPT_CC_0098_-26_invitacion_VEAM_firmado.pdf",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-889d2816-4c9a-4d1d-9d75-0f411a7612ad",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-889d2816-4c9a-4d1d-9d75-0f411a7612ad",
+      "origen": "feed",
+      "ruta_local": "expedientes\\0098-26__21009502\\documentos\\03_GENERAL_2026-889d2816-4c9a-4d1d-9d75-0f411a7612ad.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-4242b8f2-3672-4aa5-8a11-012ca4259a0b",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-4242b8f2-3672-4aa5-8a11-012ca4259a0b",
+      "origen": "feed",
+      "ruta_local": "expedientes\\0098-26__21009502\\documentos\\04_GENERAL_2026-4242b8f2-3672-4aa5-8a11-012ca4259a0b.html",
+      "error": null
+    }
+  ]
+}

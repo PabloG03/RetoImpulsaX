@@ -1,0 +1,56 @@
+{
+  "expediente": "PRM/2026/0000132853",
+  "organo_contratacion": "Consejería de Economía, Empleo y Transformación Digital",
+  "titulo": "Contrato menor destinado a la adquisición de sillería operativa para la Secretaría General",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 5529.6,
+  "importe_con_iva": 6690.82,
+  "valor_estimado": null,
+  "importe_filtrado": 5529.6,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:07:46",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EyJDwl2Jt5cQyBAnWzHfCg%3D%3D",
+  "terminos_coincidentes": [
+    "transformacion digital",
+    "digital"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "39130000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000223",
+  "carpeta": "expedientes\\PRM_2026_0000132853__21000223",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "transformacion digital": {
+      "peso": 3,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: PRM/2026/0000132853; Órgano de Contratación: Consejería de Economía, Empleo y Transformación Digital; Importe: 5529.6 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T14:07:46.722000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=UsIjNinYKdQ9pI2rgZfBthjcvWeNb0ae0NWpJkGi04WjiqgmXE1QGZPymsQMjtK1ZEA9%2BL6rKByCjqbdoLBM1ddVHgITIq/xx4SCrDjGvmFt/o8fNevwsujgRzaBbugn",
+      "origen": "feed",
+      "ruta_local": "expedientes\\PRM_2026_0000132853__21000223\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

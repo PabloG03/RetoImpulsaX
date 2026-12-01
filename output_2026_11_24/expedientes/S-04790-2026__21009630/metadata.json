@@ -1,0 +1,65 @@
+{
+  "expediente": "S-04790-2026",
+  "organo_contratacion": "Compras de la Corporación de Radio y Televisión Española S.A.",
+  "titulo": "Londres - Linea Internet Fibra y Firewall Protección de Red",
+  "estado": "PUB",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 2434.3,
+  "importe_con_iva": 2434.3,
+  "valor_estimado": 2434.3,
+  "importe_filtrado": 2434.3,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "12:15:58",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=q7FNF4boseO7JOCXkOhcDg%3D%3D",
+  "terminos_coincidentes": [
+    "CPV:72411000",
+    "CPV:48732000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72411000",
+    "48732000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009630",
+  "carpeta": "expedientes\\S-04790-2026__21009630",
+  "num_documentos": 2,
+  "documentos_descargados": 2,
+  "coincidencias_detalle": {
+    "CPV:72411000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    },
+    "CPV:48732000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: S-04790-2026; Órgano de Contratación: Compras de la Corporación de Radio y Televisión Española S.A.; Importe: 2434.3 EUR; Estado: PUB",
+  "ultima_actualizacion_feed": "2026-11-24T12:15:58.620000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "PLIEGOCONDGENERALES.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=aKOU3WH6VbDOtXftsSSqXJp/mPeDrk1TYPF5QWxXCy5gXdBYIrzOW7yIsICsYkwg5tHt13oZz08HGw0vNBR%2BS0/bCTSaJbSfRfqMRngB5SLDdQD9RyhUmzT4jZ2In4zL",
+      "origen": "feed",
+      "ruta_local": "expedientes\\S-04790-2026__21009630\\documentos\\01_PCAP_PLIEGOCONDGENERALES.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "PLIEGOTECNICO.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=REzdDAHhlvzeKZliL4xk4YOa2oJnRRZdtMQIZvQlLx09FeLBZ9f4H2i6Lcv81oMmYHauD9RikSIS6EIucJL7eKFCqt1F/4oUnfyJ3S0zz1qHAj0WEJrB5sP7amrh2jBD",
+      "origen": "feed",
+      "ruta_local": "expedientes\\S-04790-2026__21009630\\documentos\\02_PPT_PLIEGOTECNICO.pdf",
+      "error": null
+    }
+  ]
+}

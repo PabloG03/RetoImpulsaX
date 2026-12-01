@@ -1,0 +1,73 @@
+{
+  "expediente": "CM-FEI26 010",
+  "organo_contratacion": "Consejería Delegada de Fomento Extremeño de Infraestructuras Industriales, S.A.U",
+  "titulo": "Contratación de Estudio, Proyecto, Dirección y Coordinación de S.S. para demolición de muro existente y ejecución de nuevo muro de contención en hormigón armado en plataforma de acceso a CITYLOGIN, C/ Pamplona, 73 en Mérida",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 8215.17,
+  "importe_con_iva": 9940.36,
+  "valor_estimado": 8215.17,
+  "importe_filtrado": 8215.17,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "15:06:22",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=a0twwDAOszuP66GS%2BONYvQ%3D%3D",
+  "terminos_coincidentes": [
+    "plataforma"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "71240000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000002",
+  "carpeta": "expedientes\\CM-FEI26_010__21000002",
+  "num_documentos": 4,
+  "documentos_descargados": 4,
+  "coincidencias_detalle": {
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: CM-FEI26 010; Órgano de Contratación: Consejería Delegada de Fomento Extremeño de Infraestructuras Industriales, S.A.U; Importe: 8215.17 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T15:06:22.503000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=k3oY4MhEk5QRiv6mbjsh3gTJMluomSis6toTP/ySUx2dpzv/ePOeQ0d5AIpG2FiA/UkMG3vuiGTotFC0BRuWc1%2B/cjVVL8HpTblIqvtuI1X6CYyL7SIrUOBFfNf52ZqA",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CM-FEI26_010__21000002\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PCAP",
+      "nombre": "CM-FEI26 010 Anexo II DR.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=vJ%2B0aT6Vpj5YO4Z9ORS%2BC5QEeMJrgtm6GyF/KSAXCSbyZa113X06v36/AmGu0kYPJ5W4qszGM68FwZhnBgjL7mWB%2BLxVQiYHkrRJ9dTkJfyB0nvVKRzfe4rpHcnlPhSZ",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CM-FEI26_010__21000002\\documentos\\02_PCAP_CM-FEI26_010_Anexo_II_DR.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "CM-FEI26 010 ANEXO I.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=rX3/rJPkEBeUdeMMcMI8eOle6ZVTaqwVcMJiz6vFPDKp/bZF5o4kdUJxQmI9%2BdwXkND9wO/Yk44NmjUeT/9ZLFDlRpUFBvrqVr177YLzcvJ7QB3HKyQaFUExmUVQCerk",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CM-FEI26_010__21000002\\documentos\\03_PPT_CM-FEI26_010_ANEXO_I.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "CM-FEI26 010 Anexo II DR.docx",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=aiewMmHu2BcnoDqkS9YAxX0YLDKi0rcJFo9VZxIVdUfD58MP0DLYQEFNCVOjqcmes3Id2T7nByGWNF88hi47IjeFCkcA%2BtcSPOAdopZV6F%2BHAj0WEJrB5sP7amrh2jBD",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CM-FEI26_010__21000002\\documentos\\04_ANEXO_CM-FEI26_010_Anexo_II_DR.docx",
+      "error": null
+    }
+  ]
+}

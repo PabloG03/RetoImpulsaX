@@ -1,0 +1,56 @@
+{
+  "expediente": "2024.10.SDA.037",
+  "organo_contratacion": "Grupo Euskal Irrati Telebista-Director/a Gerente EITB",
+  "titulo": "Suministro Licencias Backup Exec",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 5500.0,
+  "importe_con_iva": null,
+  "valor_estimado": 5500.0,
+  "importe_filtrado": 5500.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:27:30",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso752952/es_doc/index.html",
+  "terminos_coincidentes": [
+    "licencias",
+    "CPV:48000000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "48000000"
+  ],
+  "feed": "agregadas",
+  "id_interno": "20997698",
+  "carpeta": "expedientes\\2024.10.SDA.037__20997698",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "licencias": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:48000000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2024.10.SDA.037; Órgano de Contratación: Grupo Euskal Irrati Telebista-Director/a Gerente EITB ; Importe: 5500EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T13:27:30.115000+01:00",
+  "documentos": [
+    {
+      "tipo": "FICHA_ANUNCIO",
+      "nombre": "Imprimir",
+      "url": "https://www.contratacion.euskadi.eus/contenidos/anuncio_contratacion/expjaso752952/es_doc/adjuntos/fichaExpediente.pdf",
+      "origen": "ficha",
+      "ruta_local": "expedientes\\2024.10.SDA.037__20997698\\documentos\\01_FICHA_ANUNCIO_Imprimir.pdf",
+      "error": null
+    }
+  ]
+}

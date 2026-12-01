@@ -1,0 +1,40 @@
+{
+  "expediente": "CM 2644/2026",
+  "organo_contratacion": "Concejal Responsable del Área de Cultura y Patrimonio Arqueológico del Ayuntamiento de Huelva",
+  "titulo": "Servicio de actuación de Claudia Muñoz dentro de la programación Festival de Jazz 2026",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 2500.0,
+  "importe_con_iva": 3025.0,
+  "valor_estimado": null,
+  "importe_filtrado": 2500.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:08:36",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JhN5P8i8OD5LAIVZdUs8KA%3D%3D",
+  "terminos_coincidentes": [
+    "programacion"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "92312000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001325",
+  "carpeta": "expedientes\\CM_2644_2026__21001325",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "programacion": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: CM 2644/2026; Órgano de Contratación: Concejal Responsable del Área de Cultura y Patrimonio Arqueológico del Ayuntamiento de Huelva; Importe: 2500 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:08:36.693000+01:00",
+  "documentos": []
+}

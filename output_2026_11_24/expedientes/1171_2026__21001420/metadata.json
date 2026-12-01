@@ -1,0 +1,38 @@
+{
+  "expediente": "1171/2026",
+  "organo_contratacion": "Dirección del Consorcio para el Diseño, la Construcción, el Equipamiento y la Explotación de la Plataforma Oceánica de Canarias",
+  "titulo": "Servicio externo de asesoramiento y consultoría jurídica especializada en materia de contratación pública para PLOCAN, que comprenda la asistencia jurídica continuada en la tramitación de expedientes de contratación, revisión y elaboración de pliegos, resolución de consultas, elaboración de informes y apoyo en las distintas fases de los procedimientos de licitación y ejecución contractual.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 13640.0,
+  "importe_con_iva": 13640.0,
+  "valor_estimado": 13640.0,
+  "importe_filtrado": 13640.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "09:46:16",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9B9T9nJjfFfyoM4us5k4vw%3D%3D",
+  "terminos_coincidentes": [
+    "plataforma"
+  ],
+  "confianza": "baja",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21001420",
+  "carpeta": "expedientes\\1171_2026__21001420",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 1171/2026; Órgano de Contratación: Dirección del Consorcio para el Diseño, la Construcción, el Equipamiento y la Explotación de la Plataforma Oceánica de Canarias; Importe: 13640 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T09:46:16.414000+01:00",
+  "documentos": []
+}

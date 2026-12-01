@@ -1,0 +1,57 @@
+{
+  "expediente": "CMENOR/2026/CONSE/024",
+  "organo_contratacion": "Presidencia del Consell de l'Audiovisual de la Comunitat Valenciana",
+  "titulo": "Servicio de comunicación corporativa mediante la web del Consell de l'Audiovisual de la Comunitat Valenciana (CACV) y la red social X",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 8388.43,
+  "importe_con_iva": 10150.0,
+  "valor_estimado": 8388.43,
+  "importe_filtrado": 8388.43,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:02:08",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UxrTkkicklnN3k3tjedSGw%3D%3D",
+  "terminos_coincidentes": [
+    "web"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "79340000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000568",
+  "carpeta": "expedientes\\CMENOR_2026_CONSE_024__21000568",
+  "num_documentos": 2,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "web": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: CMENOR/2026/CONSE/024; Órgano de Contratación: Presidencia del Consell de l'Audiovisual de la Comunitat Valenciana; Importe: 8388.43 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T13:02:08.601000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=KbEB4q2rCoxVY53nDRg3EWGECKcC4BkDT1kgjZpYgkCy0FFHPdXosjaS/8SUPglWEcC3L5p/FwLd%2BwsFwVEKQFuxY0Ok/ttD8PFhMX%2B3nWWB0nvVKRzfe4rpHcnlPhSZ",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CMENOR_2026_CONSE_024__21000568\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "INFORME NECESIDAD CMENOR 2026-CONSE-024.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ZQ/VHP7Tptmpc2My/UY41ATqjVP%2BDh%2BHJCKPa2NvayG4zD8k7uXv9FBjx%2Brg7pGp4%2BOVLvlp5FTy5HjYnxG30sIyuM9Vvla6v3BGB8VeRV6Cx2e6p7hqtlp2aFupgHMr",
+      "origen": "feed",
+      "ruta_local": null,
+      "error": "descarga https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ZQ/VHP7Tptmpc2My/UY41ATqjVP%2BDh%2BHJCKPa2NvayG4zD8k7uXv9FBjx%2Brg7pGp4%2BOVLvlp5FTy5HjYnxG30sIyuM9Vvla6v3BGB8VeRV6Cx2e6p7hqtlp2aFupgHMr: agotados 5 intentos (HTTP 500)"
+    }
+  ]
+}

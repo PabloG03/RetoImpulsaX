@@ -1,0 +1,49 @@
+{
+  "expediente": "B2026/018374",
+  "organo_contratacion": "Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental de la Junta de Castilla y León",
+  "titulo": "Suministro de Altavoces, Maxhub, Soporte Orientable y Pendrive, con destino a reposición en el Servicio de Informática de la Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental.",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 4900.0,
+  "importe_con_iva": 5929.0,
+  "valor_estimado": 4900.0,
+  "importe_filtrado": 4900.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:42:21",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=avNHQXT8ubecTfjQf3USOg%3D%3D",
+  "terminos_coincidentes": [
+    "informatica"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "30237200"
+  ],
+  "feed": "menores",
+  "id_interno": "21000076",
+  "carpeta": "expedientes\\B2026_018374__21000076",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "informatica": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: B2026/018374; Órgano de Contratación: Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental de la Junta de Castilla y León; Importe: 4900 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T14:42:21.766000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=GOWrtF7xlHWbyHnQxeHFTOkyUw5rSPUppyx5dBq6arNjpAwh3IguAzadZPBlF/xloYxgc4Ea3BW6mbirPMko1znW6%2Bl%2BO1p8VKLEPLEhQOt7QB3HKyQaFUExmUVQCerk",
+      "origen": "feed",
+      "ruta_local": "expedientes\\B2026_018374__21000076\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ca" dir="ltr" data-critters-container>
+	<head>
+		<meta charset="utf-8">
+		<title>Plataforma de serveis de contractació pública</title>
+		<base href="/ca/">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="description" content="La Plataforma de serveis de contractació pública (PSCP) és l'eina d'informació i prestació de serveis relacionats amb la contractació pública.">
+		<meta name="image" content="/favicon.ico">
+		<link rel="icon" type="image/x-icon" href="favicon.ico">
+		<script type="text/javascript">
+			(function (window, document, dataLayerName, id) {
+				(window[dataLayerName] = window[dataLayerName] || []),
+					window[dataLayerName].push({start: new Date().getTime(), event: 'stg.start'});
+				var scripts = document.getElementsByTagName('script')[0],
+					tags = document.createElement('script');
+				function stgCreateCookie(a, b, c) {
+					var d = '';
+					if (c) {
+						var e = new Date();
+						e.setTime(e.getTime() + 24 * c * 60 * 60 * 1e3), (d = '; expires=' + e.toUTCString());
+						var f = '; SameSite=Strict';
+					}
+					document.cookie = a + '=' + b + d + f + '; path=/';
+				}
+				var isStgDebug =
+					(window.location.href.match('stg_debug') || document.cookie.match('stg_debug')) &&
+					!window.location.href.match('stg_disable_debug');
+				stgCreateCookie('stg_debug', isStgDebug ? 1 : '', isStgDebug ? 14 : -1);
+				var qP = [];
+				dataLayerName !== 'dataLayer' && qP.push('data_layer_name=' + dataLayerName), isStgDebug && qP.push('stg_debug');
+				var qPString = qP.length > 0 ? '?' + qP.join('&') : '';
+				(tags.async = !0),
+					(tags.src = 'https://gencat.containers.piwik.pro/' + id + '.js' + qPString),
+					scripts.parentNode.insertBefore(tags, scripts);
+				!(function (a, n, i) {
+					a[n] = a[n] || {};
+					for (var c = 0; c < i.length; c++)
+						!(function (i) {
+							(a[n][i] = a[n][i] || {}),
+								(a[n][i].api =
+									a[n][i].api ||
+									function () {
+										var a = [].slice.call(arguments, 0);
+										'string' == typeof a[0] &&
+											window[dataLayerName].push({event: n + '.' + i + ':' + a[0], parameters: [].slice.call(arguments, 1)});
+									});
+						})(i[c]);
+				})(window, 'ppms', ['tm', 'cm']);
+			})(window, document, 'dataLayer', 'eb50131d-1482-4c39-a0fa-835d5e4dacd6');
+		</script>
+	<style>@charset "UTF-8";@font-face{font-family:Open Sans;font-style:normal;font-weight:400;src:url("./media/opensans-regular-QT5VVKHI.woff") format("woff")}@font-face{font-family:Open Sans;font-style:normal;font-weight:600;src:url("./media/opensans-semibold-ZL3P4FX7.woff") format("woff")}@font-face{font-family:Open Sans;font-style:normal;font-weight:800;src:url("./media/opensans-bold-4G7IAJNN.woff") format("woff")}:root{--bs-black:#000;--bs-white:#fff;--bs-gray:#6c757d;--bs-gray-dark:#343a40;--bs-gray-100:#f8f9fa;--bs-gray-200:#e9ecef;--bs-gray-300:#dee2e6;--bs-gray-400:#ced4da;--bs-gray-500:#adb5bd;--bs-gray-600:#6c757d;--bs-gray-700:#495057;--bs-gray-800:#343a40;--bs-gray-900:#212529;--bs-primary:#337ab7;--bs-secondary:#4a4a4a;--bs-success:#198754;--bs-info:#0dcaf0;--bs-warning:#ffc107;--bs-danger:#dc3545;--bs-light:#f8f9fa;--bs-dark:#3e3e3e;--bs-blue:#0d6efd;--bs-indigo:#6610f2;--bs-purple:#6f42c1;--bs-pink:#d63384;--bs-red:#dc3545;--bs-orange:#fd7e14;--bs-yellow:#ffc107;--bs-green:#198754;--bs-teal:#20c997;--bs-cyan:#0dcaf0;--bs-grey:#6c757d;--bs-primary-rgb:51, 122, 183;--bs-secondary-rgb:74, 74, 74;--bs-success-rgb:25, 135, 84;--bs-info-rgb:13, 202, 240;--bs-warning-rgb:255, 193, 7;--bs-danger-rgb:220, 53, 69;--bs-light-rgb:248, 249, 250;--bs-dark-rgb:62, 62, 62;--bs-blue-rgb:13, 110, 253;--bs-indigo-rgb:102, 16, 242;--bs-purple-rgb:111, 66, 193;--bs-pink-rgb:214, 51, 132;--bs-red-rgb:220, 53, 69;--bs-orange-rgb:253, 126, 20;--bs-yellow-rgb:255, 193, 7;--bs-green-rgb:25, 135, 84;--bs-teal-rgb:32, 201, 151;--bs-cyan-rgb:13, 202, 240;--bs-grey-rgb:108, 117, 125;--bs-primary-text-emphasis:#143149;--bs-secondary-text-emphasis:#1e1e1e;--bs-success-text-emphasis:#0a3622;--bs-info-text-emphasis:#055160;--bs-warning-text-emphasis:#664d03;--bs-danger-text-emphasis:#58151c;--bs-light-text-emphasis:#495057;--bs-dark-text-emphasis:#495057;--bs-primary-bg-subtle:#d6e4f1;--bs-secondary-bg-subtle:#dbdbdb;--bs-success-bg-subtle:#d1e7dd;--bs-info-bg-subtle:#cff4fc;--bs-warning-bg-subtle:#fff3cd;--bs-danger-bg-subtle:#f8d7da;--bs-light-bg-subtle:#fcfcfd;--bs-dark-bg-subtle:#ced4da;--bs-primary-border-subtle:#adcae2;--bs-secondary-border-subtle:#b7b7b7;--bs-success-border-subtle:#a3cfbb;--bs-info-border-subtle:#9eeaf9;--bs-warning-border-subtle:#ffe69c;--bs-danger-border-subtle:#f1aeb5;--bs-light-border-subtle:#e9ecef;--bs-dark-border-subtle:#adb5bd;--bs-white-rgb:255, 255, 255;--bs-black-rgb:0, 0, 0;--bs-font-sans-serif:"Open Sans", "Roboto", "Trebuchet MS", Arial, Helvetica, sans-serif;--bs-font-monospace:SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;--bs-gradient:linear-gradient(180deg, rgba(255, 255, 255, .15), rgba(255, 255, 255, 0));--bs-body-font-family:var(--bs-font-sans-serif);--bs-body-font-size:1rem;--bs-body-font-weight:400;--bs-body-line-height:1.5;--bs-body-color:#212529;--bs-body-color-rgb:33, 37, 41;--bs-body-bg:#fff;--bs-body-bg-rgb:255, 255, 255;--bs-emphasis-color:#000;--bs-emphasis-color-rgb:0, 0, 0;--bs-secondary-color:rgba(33, 37, 41, .75);--bs-secondary-color-rgb:33, 37, 41;--bs-secondary-bg:#e9ecef;--bs-secondary-bg-rgb:233, 236, 239;--bs-tertiary-color:rgba(33, 37, 41, .5);--bs-tertiary-color-rgb:33, 37, 41;--bs-tertiary-bg:#f8f9fa;--bs-tertiary-bg-rgb:248, 249, 250;--bs-heading-color:inherit;--bs-link-color:#0071c7;--bs-link-color-rgb:0, 113, 199;--bs-link-decoration:none;--bs-link-hover-color:#005a9f;--bs-link-hover-color-rgb:0, 90, 159;--bs-link-hover-decoration:underline;--bs-code-color:#d63384;--bs-highlight-color:#212529;--bs-highlight-bg:#fff3cd;--bs-border-width:1px;--bs-border-style:solid;--bs-border-color:#dee2e6;--bs-border-color-translucent:rgba(0, 0, 0, .175);--bs-border-radius:.375rem;--bs-border-radius-sm:.25rem;--bs-border-radius-lg:.5rem;--bs-border-radius-xl:1rem;--bs-border-radius-xxl:2rem;--bs-border-radius-2xl:var(--bs-border-radius-xxl);--bs-border-radius-pill:50rem;--bs-box-shadow:0 .5rem 1rem rgba(0, 0, 0, .15);--bs-box-shadow-sm:0 .125rem .25rem rgba(0, 0, 0, .075);--bs-box-shadow-lg:0 1rem 3rem rgba(0, 0, 0, .175);--bs-box-shadow-inset:inset 0 1px 2px rgba(0, 0, 0, .075);--bs-focus-ring-width:.25rem;--bs-focus-ring-opacity:.25;--bs-focus-ring-color:rgba(51, 122, 183, .25);--bs-form-valid-color:#198754;--bs-form-valid-border-color:#198754;--bs-form-invalid-color:#dc3545;--bs-form-invalid-border-color:#dc3545}*,*:before,*:after{box-sizing:border-box}@media (prefers-reduced-motion: no-preference){:root{scroll-behavior:smooth}}body{margin:0;font-family:var(--bs-body-font-family);font-size:var(--bs-body-font-size);font-weight:var(--bs-body-font-weight);line-height:var(--bs-body-line-height);color:var(--bs-body-color);text-align:var(--bs-body-text-align);background-color:var(--bs-body-bg);-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:rgba(0,0,0,0)}:root{--bs-breakpoint-xs:0;--bs-breakpoint-sm:576px;--bs-breakpoint-md:768px;--bs-breakpoint-lg:992px;--bs-breakpoint-xl:1200px;--bs-breakpoint-xxl:1400px}.d-flex{display:flex!important}.d-none{display:none!important}.min-vh-100{min-height:100vh!important}.flex-column{flex-direction:column!important}:root{--font-size-sm:$font-size-sm;--capcalera-bg:#235886;--navegacio-fase-activa-bg:#45749a;--navegacio-fase-visitada-bg:#d0dce6;--navegacio-fase-bg:var(--bs-gray-100)}body{position:relative;overflow-wrap:break-word}</style><link rel="stylesheet" href="styles-GRULPTBE.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="styles-GRULPTBE.css"></noscript></head>
+	<body>
+		<noscript>El vostre navegador no suporta Javascript.</noscript>
+		<div id="appBootstrapError" class="d-none" style="padding: 1rem"></div>
+		<app-root class="d-flex flex-column min-vh-100"></app-root>
+	<link rel="modulepreload" href="chunk-7WPCJJAQ.js"><link rel="modulepreload" href="chunk-USFD2W45.js"><link rel="modulepreload" href="chunk-77NEHHUO.js"><link rel="modulepreload" href="chunk-TBE7YMB6.js"><link rel="modulepreload" href="chunk-MOBQD5KS.js"><link rel="modulepreload" href="chunk-OGJLZEWQ.js"><link rel="modulepreload" href="chunk-JQMYD5LA.js"><link rel="modulepreload" href="chunk-K35733DW.js"><link rel="modulepreload" href="chunk-BUNQUUUY.js"><link rel="modulepreload" href="chunk-BO4J2XGU.js"><script src="polyfills-7LEQV4E4.js" type="module"></script><script src="main-NSXSGG3S.js" type="module"></script></body>
+</html>

@@ -1,0 +1,119 @@
+{
+  "expediente": "2026-065",
+  "organo_contratacion": "Gerencia Calviá 2000",
+  "titulo": "Contrato mixto de suministro en modalidad SAAS de la aplicación de gestión de recursos humanos y nóminas A3NNUVA y servicio de mantenimiento",
+  "estado": "PUB",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 60450.0,
+  "importe_con_iva": 73144.5,
+  "valor_estimado": 60450.0,
+  "importe_filtrado": 60450.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:44:59",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OBl0NRQx0YEmMOlAXxDEjw%3D%3D",
+  "terminos_coincidentes": [
+    "saas",
+    "aplicacion",
+    "CPV:48450000",
+    "CPV:48900000",
+    "CPV:48000000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "48450000",
+    "48900000",
+    "48000000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009401",
+  "carpeta": "expedientes\\2026-065__21009401",
+  "num_documentos": 6,
+  "documentos_descargados": 6,
+  "coincidencias_detalle": {
+    "saas": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "aplicacion": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:48450000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    },
+    "CPV:48900000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    },
+    "CPV:48000000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026-065; Órgano de Contratación: Gerencia Calviá 2000; Importe: 60450 EUR; Estado: PUB",
+  "ultima_actualizacion_feed": "2026-11-24T14:44:59.449000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "2026-065-PCAP.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=nWdW7Kt%2BHT689y5Sv19ngQd4cJSVgTFM%2BUQDlIKd2pv4i44G8ND1niUhLR74AzGxHcaDFyqhRPosHytfqAYm8pmAnMW5iY%2B%2B0yxb%2Bfp6fFrVTD3T98KC0nSgQFM0q%2B5s",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026-065__21009401\\documentos\\01_PCAP_2026-065-PCAP.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "2026-065---PPT.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=NHKfhEI5KjlupDxKl4Fq2v7sqU2D%2BVaRBity6c3eNeb2FtGrLAtEJ9RtzbLK2bNH/6iYkFMKfkmfsDI%2BH8SJz1FDAPiH11DPqMvnKpvYE6Bt/o8fNevwsujgRzaBbugn",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026-065__21009401\\documentos\\02_PPT_2026-065---PPT.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "20260331_DECLARACION RESPONSABLE.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=s%2BaI/xjvXTSHzlxLJgVnk/Tyvcs8DgIisDf1BN7QHar4Nzi5VQf8PAqXrp524kNqpXAOX8gDRD0T0lbELy%2BedBwYnr7qLCtPuWpgfAj/IN61aXEvq3KHa/AEHgtDrQw0",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026-065__21009401\\documentos\\03_ANEXO_20260331_DECLARACION_RESPONSABLE.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "MODELO OFERTA.xlsx",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=RhcrdWB5rBNPafZUJSxsN3mWqTbiu3xgXXhUQXivCVzSNKhYZdasqqhFa7qVYvHs%2BcNIyuuZFQxwwRc24C2bFl2wufxQlF9ugrShMC180b145ClyWkoJ44mKM70IFcOu",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026-065__21009401\\documentos\\04_ANEXO_MODELO_OFERTA.xlsx",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-a5cba5aa-bd19-44b0-9292-d41cf5462cc1",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-a5cba5aa-bd19-44b0-9292-d41cf5462cc1",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026-065__21009401\\documentos\\05_GENERAL_2026-a5cba5aa-bd19-44b0-9292-d41cf5462cc1.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-b9559233-0c00-4ce1-bf45-7de4c5d5cbac",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-b9559233-0c00-4ce1-bf45-7de4c5d5cbac",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026-065__21009401\\documentos\\06_GENERAL_2026-b9559233-0c00-4ce1-bf45-7de4c5d5cbac.html",
+      "error": null
+    }
+  ]
+}

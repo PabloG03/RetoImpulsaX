@@ -1,0 +1,72 @@
+{
+  "expediente": "300/2026/03189",
+  "organo_contratacion": "Área de Gobierno de Urbanismo, Medio Ambiente y Movilidad del Ayuntamiento de Madrid",
+  "titulo": "Contrato menor de servicios para la utilización de inteligencia artificial en el Registro de entrada de la Subdirección General de Gestión de Aparcamientos",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 14850.0,
+  "importe_con_iva": 17968.5,
+  "valor_estimado": 14850.0,
+  "importe_filtrado": 14850.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "09:40:18",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fsfdNuYuR5a2gkLQ8TeYKA%3D%3D",
+  "terminos_coincidentes": [
+    "inteligencia artificial",
+    "CPV:72240000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72240000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001449",
+  "carpeta": "expedientes\\300_2026_03189__21001449",
+  "num_documentos": 3,
+  "documentos_descargados": 3,
+  "coincidencias_detalle": {
+    "inteligencia artificial": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:72240000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 300/2026/03189; Órgano de Contratación: Área de Gobierno de Urbanismo, Medio Ambiente y Movilidad del Ayuntamiento de Madrid; Importe: 14850 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T09:40:18.424000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/UenCrt1%2BgxIeomHUgwLAMNho3%2Bz3o%2B%2BoEHBTr4jSFFA7WSdun71lbJxn9Z7gFG6G7tMuMWQJjdvrhk4tHqLcZQA6RDWKKc9t%2BSHFEVpdNQ//q7NB2iMZvNyf0xrJmjt",
+      "origen": "feed",
+      "ruta_local": "expedientes\\300_2026_03189__21001449\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PCAP",
+      "nombre": "Memoria Justificativa.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=H4hqx%2B02RZKOWpqz7QK9tChs6FcxFQ1sAohqxY4KWDM83rBPsnQPOBEdUNvPR/4nmMcm0Avp12OpsgBkx4ODUjer98SpCFXVhp9BtDdz473DdQD9RyhUmzT4jZ2In4zL",
+      "origen": "feed",
+      "ruta_local": "expedientes\\300_2026_03189__21001449\\documentos\\02_PCAP_Memoria_Justificativa.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "Especificaciones Tecnicas.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=9Wgeqly04WfAR43iJwA7fR6Me%2BMXBXUzqbf5rEJMcAiWHlkJbrcaug2inmBZ9NQyBfopUSs10M1W5l4421eRqQR5D2MSQlsnPYEmRlE3pPRJOVDbGCDM%2BMigrvuVS7Rv",
+      "origen": "feed",
+      "ruta_local": "expedientes\\300_2026_03189__21001449\\documentos\\03_PPT_Especificaciones_Tecnicas.pdf",
+      "error": null
+    }
+  ]
+}

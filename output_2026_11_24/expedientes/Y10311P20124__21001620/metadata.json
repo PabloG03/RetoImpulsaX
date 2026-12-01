@@ -1,0 +1,47 @@
+{
+  "expediente": "Y10311P20124",
+  "organo_contratacion": "Consejería de Salud de la Comunidad Autónoma de Cantabria",
+  "titulo": "Contrato de servicios para soporte y mantenimiento de la Aplicación CABARGA para gestión y envío de encuestas del Servicio de Atención al usuario y Humanización de la Comunidad Autónoma de Cantabria",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 7933.88,
+  "importe_con_iva": 9600.0,
+  "valor_estimado": 7933.89,
+  "importe_filtrado": 7933.88,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "08:55:54",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kpCE5CoVktvyoM4us5k4vw%3D%3D",
+  "terminos_coincidentes": [
+    "aplicacion",
+    "CPV:72267000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72267000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001620",
+  "carpeta": "expedientes\\Y10311P20124__21001620",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "aplicacion": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:72267000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: Y10311P20124; Órgano de Contratación: Consejería de Salud de la Comunidad Autónoma de Cantabria; Importe: 7933.88 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T08:55:54.375000+01:00",
+  "documentos": []
+}

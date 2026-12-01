@@ -1,0 +1,59 @@
+{
+  "expediente": "B2026/019136",
+  "organo_contratacion": "Servicio Territorial de Movilidad y Transformación Digital de Salamanca",
+  "titulo": "Montaje cerramiento terraza vivienda C/ Río 3, Bloque 1, 2ºC (Fuenteguinaldo) 37 00815 0024.",
+  "estado": "RES",
+  "tipo_contrato": "Obras",
+  "importe_sin_iva": 5130.0,
+  "importe_con_iva": 6207.3,
+  "valor_estimado": 5130.0,
+  "importe_filtrado": 5130.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:41:41",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lqIBTAOAi1nE6P%2FuLemXRw%3D%3D",
+  "terminos_coincidentes": [
+    "transformacion digital",
+    "digital"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "45000000",
+    "45260000",
+    "45261000",
+    "45200000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000083",
+  "carpeta": "expedientes\\B2026_019136__21000083",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "transformacion digital": {
+      "peso": 3,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: B2026/019136; Órgano de Contratación: Servicio Territorial de Movilidad y Transformación Digital de Salamanca; Importe: 5130 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T14:41:41.793000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Q2ZlZAZEKB7yHojk7ivHpB9Vxv/QSSpXyupsTdYTkxQuJFlgIf1pNUwQWkwafIyeYYeAHEwXg6j7N2qLt42KtrZ/%2B0BjqtIxHR7ZCddnvVp7QB3HKyQaFUExmUVQCerk",
+      "origen": "feed",
+      "ruta_local": "expedientes\\B2026_019136__21000083\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

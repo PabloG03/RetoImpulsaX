@@ -1,0 +1,105 @@
+{
+  "expediente": "2026080SUMASA",
+  "organo_contratacion": "Rectorado de la Universidad Rey Juan Carlos",
+  "titulo": "Suministro, transporte, instalación y montaje del mobiliario específico de quirófanos y laboratorios de la ampliación del animalario de la unidad veterinaria del Centro de Apoyo Tecnológico de la Universidad Rey Juan Carlos",
+  "estado": "PUB",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 55600.0,
+  "importe_con_iva": 67276.0,
+  "valor_estimado": 55600.0,
+  "importe_filtrado": 55600.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:09:31",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fDlCGiD8oQ6ExvMJXBMHHQ%3D%3D",
+  "terminos_coincidentes": [
+    "tecnologico"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "39180000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009813",
+  "carpeta": "expedientes\\2026080SUMASA__21009813",
+  "num_documentos": 8,
+  "documentos_descargados": 8,
+  "coincidencias_detalle": {
+    "tecnologico": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026080SUMASA; Órgano de Contratación: Rectorado de la Universidad Rey Juan Carlos; Importe: 55600 EUR; Estado: PUB",
+  "ultima_actualizacion_feed": "2026-11-30T08:39:17.357000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "1142634-PliegodeClusulasAdmin-001002PCA_STD_CA.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Af%2B//b7qpOQSWNpghubC2BKtDLQik3iYX/ufwzhAqL4t/ZAQqfcBdtwsyROQMQuCPBmR4jodkvEuZeVZcyM7atJDqN/OtSm0GCdok5wSAYDDdQD9RyhUmzT4jZ2In4zL",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026080SUMASA__21009813\\documentos\\01_PCAP_1142634-PliegodeClusulasAdmin-001002PCA_STD_CA.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "1142635-PliegodePrescripcione-001002PPT_STD_CA.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4A1AVF6sBM/bgwRIDcw4wn4G%2Bl1g3kS7icyGAKd03TuUeZ6ox3mEd%2BZqHfH%2Byp/%2BNbmGIkirV0/9EpjmYtWQrNMD8cTocykYMQPY0K7Cnd5t/o8fNevwsujgRzaBbugn",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026080SUMASA__21009813\\documentos\\02_PPT_1142635-PliegodePrescripcione-001002PPT_STD_CA.pdf",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-850cf6f2-0ab1-428c-9d6d-4a8d54d4f979",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-850cf6f2-0ab1-428c-9d6d-4a8d54d4f979",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026080SUMASA__21009813\\documentos\\03_GENERAL_2026-850cf6f2-0ab1-428c-9d6d-4a8d54d4f979.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-928277e7-bf4c-4506-aa19-437122ea6a63",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-928277e7-bf4c-4506-aa19-437122ea6a63",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026080SUMASA__21009813\\documentos\\04_GENERAL_2026-928277e7-bf4c-4506-aa19-437122ea6a63.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-dfec9b06-698f-4f18-b387-a770302a0287",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-dfec9b06-698f-4f18-b387-a770302a0287",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026080SUMASA__21009813\\documentos\\05_GENERAL_2026-dfec9b06-698f-4f18-b387-a770302a0287.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-43902277-7f53-45d1-a6a8-540139524997",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-43902277-7f53-45d1-a6a8-540139524997",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026080SUMASA__21009813\\documentos\\06_GENERAL_2026-43902277-7f53-45d1-a6a8-540139524997.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-595631a8-eb68-4198-956b-8f259af81992",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-595631a8-eb68-4198-956b-8f259af81992",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026080SUMASA__21009813\\documentos\\07_GENERAL_2026-595631a8-eb68-4198-956b-8f259af81992.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-53bf3c79-7f39-45a7-a1df-d6244fd419a3",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-53bf3c79-7f39-45a7-a1df-d6244fd419a3",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026080SUMASA__21009813\\documentos\\08_GENERAL_2026-53bf3c79-7f39-45a7-a1df-d6244fd419a3.html",
+      "error": null
+    }
+  ]
+}

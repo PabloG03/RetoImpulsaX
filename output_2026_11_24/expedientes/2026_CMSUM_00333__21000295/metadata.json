@@ -1,0 +1,40 @@
+{
+  "expediente": "2026_CMSUM_00333",
+  "organo_contratacion": "Presidencia del Instituto de Empleo y Desarrollo Socioeconómico y Tecnológico de la Diputación Provincial de Cádiz",
+  "titulo": "Suministro de balizas inteligentes. camino",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 15500.1,
+  "importe_con_iva": 18190.2,
+  "valor_estimado": 15500.1,
+  "importe_filtrado": 15500.1,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:53:57",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=B0PKBLNElyvIGlsa0Wad%2Bw%3D%3D",
+  "terminos_coincidentes": [
+    "tecnologico"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "34928470"
+  ],
+  "feed": "menores",
+  "id_interno": "21000295",
+  "carpeta": "expedientes\\2026_CMSUM_00333__21000295",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "tecnologico": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026_CMSUM_00333; Órgano de Contratación: Presidencia del Instituto de Empleo y Desarrollo Socioeconómico y Tecnológico de la Diputación Provincial de Cádiz; Importe: 15500.1 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T13:53:57.864000+01:00",
+  "documentos": []
+}

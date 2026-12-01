@@ -1,0 +1,49 @@
+{
+  "expediente": "MEN/SERV/A09/2026000901",
+  "organo_contratacion": "Xunta de Goberno da cidade de Santiago de Compostela (CONTRATOS MENORES)",
+  "titulo": "Subscrición ás bases de datos xuídicas Aranzadi Infinita e outras",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 2536.0,
+  "importe_con_iva": 3068.56,
+  "valor_estimado": 2536.0,
+  "importe_filtrado": 2536.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:13:32",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KxyInV02%2FYtWhbmkna2nXQ%3D%3D",
+  "terminos_coincidentes": [
+    "datos"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "79980000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000194",
+  "carpeta": "expedientes\\MEN_SERV_A09_2026000901__21000194",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "datos": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: MEN/SERV/A09/2026000901; Órgano de Contratación: Xunta de Goberno da cidade de Santiago de Compostela (CONTRATOS MENORES); Importe: 2536 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T14:13:32.149000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=KxU%2BoPyWhjGjShcKzNqhmQUm8zLGBLqKYkl9/cGatbc3eqDOmWNA71936SHwDL/SoGxKKOTfHosuc/AESsQoD3n%2BYQ/kZYrMhulbrqSB6TZ7QB3HKyQaFUExmUVQCerk",
+      "origen": "feed",
+      "ruta_local": "expedientes\\MEN_SERV_A09_2026000901__21000194\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

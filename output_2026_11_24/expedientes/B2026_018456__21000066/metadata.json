@@ -1,0 +1,49 @@
+{
+  "expediente": "B2026/018456",
+  "organo_contratacion": "Instituto Tecnológico Agrario de Castilla y León",
+  "titulo": "Suministro e instalación de 1 equipo de aire acondicionado modelo Split 3x1  con potencia de refrigeración de 8,0 kW y potencia de calentamiento de 9,5 kW, para dar servicio a 3 despachos en Estación Tecnológica de la Leche de Palencia",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 2967.63,
+  "importe_con_iva": 3590.83,
+  "valor_estimado": 2967.63,
+  "importe_filtrado": 2967.63,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:43:08",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=miAyS6ccW%2F4wYTJJ03sHog%3D%3D",
+  "terminos_coincidentes": [
+    "tecnologico"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "42512300"
+  ],
+  "feed": "menores",
+  "id_interno": "21000066",
+  "carpeta": "expedientes\\B2026_018456__21000066",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "tecnologico": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: B2026/018456; Órgano de Contratación: Instituto Tecnológico Agrario de Castilla y León; Importe: 2967.63 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T14:43:08.451000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=zc3/RNaJQYTioqzNGN211Yc7iNgb1/prqMO10IXMPBjqOvgatexZlLevml4prqqV8l2jGcQUldPiaHft7nWk%2BSOfa7A%2BoOMLSVczx4/n0lxJOVDbGCDM%2BMigrvuVS7Rv",
+      "origen": "feed",
+      "ruta_local": "expedientes\\B2026_018456__21000066\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "expediente": "2026/CO_SSUM/0046",
+  "organo_contratacion": "Ayuntamiento de Vitoria-Gasteiz-Concejala Delegada del Departamento de Modernización de la Administración",
+  "titulo": "Renovación soporte y mantenimiento de 10 licencias perpetuas CA-PLEX",
+  "estado": "PUB",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 44628.09,
+  "importe_con_iva": null,
+  "valor_estimado": 44628.09,
+  "importe_filtrado": 44628.09,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "15:11:50",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766529/es_doc/index.html",
+  "terminos_coincidentes": [
+    "licencias",
+    "CPV:48218000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "48218000"
+  ],
+  "feed": "agregadas",
+  "id_interno": "20997613",
+  "carpeta": "expedientes\\2026_CO_SSUM_0046__20997613",
+  "num_documentos": 3,
+  "documentos_descargados": 3,
+  "coincidencias_detalle": {
+    "licencias": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:48218000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026/CO_SSUM/0046; Órgano de Contratación: Ayuntamiento de Vitoria-Gasteiz-Concejala Delegada del Departamento de Modernización de la Administración; Importe: 44628.09EUR; Estado: PUB",
+  "ultima_actualizacion_feed": "2026-11-24T15:11:50.668000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf",
+      "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999434&R01HNoPortal=true",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026_CO_SSUM_0046__20997613\\documentos\\01_PCAP_5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "5994839_CO_Pliego_Prescripciones_Tecnicas_Particulares.pdf",
+      "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999435&R01HNoPortal=true",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026_CO_SSUM_0046__20997613\\documentos\\02_PPT_5994839_CO_Pliego_Prescripciones_Tecnicas_Particulares.pdf",
+      "error": null
+    },
+    {
+      "tipo": "FICHA_ANUNCIO",
+      "nombre": "Imprimir",
+      "url": "https://www.contratacion.euskadi.eus/contenidos/anuncio_contratacion/expjaso766529/es_doc/adjuntos/fichaExpediente.pdf",
+      "origen": "ficha",
+      "ruta_local": "expedientes\\2026_CO_SSUM_0046__20997613\\documentos\\03_FICHA_ANUNCIO_Imprimir.pdf",
+      "error": null
+    }
+  ]
+}

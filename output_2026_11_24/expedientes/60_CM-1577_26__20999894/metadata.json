@@ -1,0 +1,40 @@
+{
+  "expediente": "60/CM-1577/26",
+  "organo_contratacion": "INSS-Servicios Centrales-Subdirección General de Gestion Económico - Presupuestaria y Estudios Económicos",
+  "titulo": "Suscripciones a revistas, bases de datos y otras publicaciones periódicas para los Servicios Centrales del Instituto Nacional de la Seguridad Social para el año 2027. Lote 1.",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 11457.11,
+  "importe_con_iva": 13316.88,
+  "valor_estimado": null,
+  "importe_filtrado": 11457.11,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "17:38:59",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zlbGKgG4ea7VGIpKDxgsAQ%3D%3D",
+  "terminos_coincidentes": [
+    "datos"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "22200000"
+  ],
+  "feed": "menores",
+  "id_interno": "20999894",
+  "carpeta": "expedientes\\60_CM-1577_26__20999894",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "datos": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 60/CM-1577/26; Órgano de Contratación: INSS-Servicios Centrales-Subdirección General de Gestion Económico - Presupuestaria y Estudios Económicos; Importe: 11457.11 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T17:38:59.637000+01:00",
+  "documentos": []
+}

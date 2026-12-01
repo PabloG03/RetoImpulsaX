@@ -1,0 +1,56 @@
+{
+  "expediente": "PRM/2026/0000136672",
+  "organo_contratacion": "Consejería de Economía, Empleo y Transformación Digital",
+  "titulo": "El objeto del contrato es el servicio de planificación y compra de espacios publicitarios para ejecutar la campaña de publicidad institucional, promoción de la RSE y seguridad laboral y competitividad en el tejido empresarial extremeño.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 14040.0,
+  "importe_con_iva": 16988.4,
+  "valor_estimado": null,
+  "importe_filtrado": 14040.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:18:02",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RdrngN0cHUdt5r0ngvMetA%3D%3D",
+  "terminos_coincidentes": [
+    "transformacion digital",
+    "digital"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "79341400"
+  ],
+  "feed": "menores",
+  "id_interno": "21000171",
+  "carpeta": "expedientes\\PRM_2026_0000136672__21000171",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "transformacion digital": {
+      "peso": 3,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: PRM/2026/0000136672; Órgano de Contratación: Consejería de Economía, Empleo y Transformación Digital; Importe: 14040 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T14:18:02.060000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=7VUbZ2Q0YMnugkHmnTbY1/MkjfM4jqIgdaSSCeW8yw%2BovyPgT5y1DOowPk0DmRbekI6tjA48tTQi0JDj3XpvYX/JbBuCmJohYiHY8T6A9pZJOVDbGCDM%2BMigrvuVS7Rv",
+      "origen": "feed",
+      "ruta_local": "expedientes\\PRM_2026_0000136672__21000171\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

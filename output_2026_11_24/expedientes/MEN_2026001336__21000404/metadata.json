@@ -1,0 +1,40 @@
+{
+  "expediente": "MEN/2026001336",
+  "organo_contratacion": "Alcaldía del Ayuntamiento de Dénia",
+  "titulo": "Impresion Digital sobre Lona para Roll-Up",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 385.0,
+  "importe_con_iva": 465.85,
+  "valor_estimado": 385.0,
+  "importe_filtrado": 385.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:34:27",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KDca8%2BM9z6KLAncw3qdZkA%3D%3D",
+  "terminos_coincidentes": [
+    "digital"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "22900000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000404",
+  "carpeta": "expedientes\\MEN_2026001336__21000404",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: MEN/2026001336; Órgano de Contratación: Alcaldía del Ayuntamiento de Dénia; Importe: 385 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T13:34:27.953000+01:00",
+  "documentos": []
+}

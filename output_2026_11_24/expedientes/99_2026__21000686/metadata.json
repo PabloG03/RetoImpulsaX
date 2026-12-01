@@ -1,0 +1,40 @@
+{
+  "expediente": "99/2026",
+  "organo_contratacion": "Pleno del Ayuntamiento de Lobras",
+  "titulo": "Contrato menor Servicios de Edición Material Promocional 2802",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 2480.0,
+  "importe_con_iva": 3000.8,
+  "valor_estimado": null,
+  "importe_filtrado": 2480.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "12:39:18",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1Eshky3iUIRLAIVZdUs8KA%3D%3D",
+  "terminos_coincidentes": [
+    "CPV:72413000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72413000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000686",
+  "carpeta": "expedientes\\99_2026__21000686",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "CPV:72413000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 99/2026; Órgano de Contratación: Pleno del Ayuntamiento de Lobras; Importe: 2480 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T12:39:18.774000+01:00",
+  "documentos": []
+}

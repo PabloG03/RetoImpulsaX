@@ -1,0 +1,57 @@
+{
+  "expediente": "511/2026/86629",
+  "organo_contratacion": "Área de Gobierno de Cultura, Turismo y Deporte",
+  "titulo": "Contrato menor privado de suscripción a la publicación en papel y en digital del periódico La Vanguardia durante el año 2027 para las Bibliotecas Públicas del Ayuntamiento de Madrid y la Hemeroteca municipal, todas ellas dependientes de la Dirección General de Bibliotecas, Archivos y Museos.",
+  "estado": "RES",
+  "tipo_contrato": "Privado",
+  "importe_sin_iva": 24797.12,
+  "importe_con_iva": 25789.0,
+  "valor_estimado": 24797.12,
+  "importe_filtrado": 24797.12,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:06:04",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rGchw5TLRsEmMOlAXxDEjw%3D%3D",
+  "terminos_coincidentes": [
+    "digital"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "22210000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001334",
+  "carpeta": "expedientes\\511_2026_86629__21001334",
+  "num_documentos": 2,
+  "documentos_descargados": 2,
+  "coincidencias_detalle": {
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 511/2026/86629; Órgano de Contratación: Área de Gobierno de Cultura, Turismo y Deporte; Importe: 24797.12 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:06:04.361000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=L426wQGABFiCiobiAO5tmwWNJHR75rLNOczOE/V7PDw4ArvT6cIjvhjE1E5BSqWvxi6B3Zij0mnmkNBE7IcTiddjY2eiT%2BAK88TqEbjFGiCCx2e6p7hqtlp2aFupgHMr",
+      "origen": "feed",
+      "ruta_local": "expedientes\\511_2026_86629__21001334\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PCAP",
+      "nombre": "01 86629 Memoria justificativa firmada.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=mXy1q4Uo/XWi5tg%2BgVHhHJaVkpITmNWBJ9zlDmW8dQq9FqpFa4fOVKkbFpGqZgh2nKnBKr/TZV0gdtPXYHzZ47oACG/z2e6lx7SF2QNI//EZyAJWGsSt0OzTSTyw9JAs",
+      "origen": "feed",
+      "ruta_local": "expedientes\\511_2026_86629__21001334\\documentos\\02_PCAP_01_86629_Memoria_justificativa_firmada.pdf",
+      "error": null
+    }
+  ]
+}

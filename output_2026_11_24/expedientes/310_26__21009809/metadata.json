@@ -1,0 +1,87 @@
+{
+  "expediente": "310/26",
+  "organo_contratacion": "Junta de Gobierno del Ayuntamiento de Santander",
+  "titulo": "Suministro de Licencias DocuWare y bolsa de horas para actuaciones técnicas de la plataforma.",
+  "estado": "PUB",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 23170.0,
+  "importe_con_iva": 28035.7,
+  "valor_estimado": 23170.0,
+  "importe_filtrado": 23170.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:12:08",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3eYPthX%2B0J4ZDGvgaZEVxQ%3D%3D",
+  "terminos_coincidentes": [
+    "plataforma",
+    "licencias",
+    "CPV:48218000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "48218000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009809",
+  "carpeta": "expedientes\\310_26__21009809",
+  "num_documentos": 4,
+  "documentos_descargados": 4,
+  "coincidencias_detalle": {
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "licencias": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:48218000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 310/26; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Santander; Importe: 23170 EUR; Estado: PUB",
+  "ultima_actualizacion_feed": "2026-11-24T10:12:08.764000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "Pliego de clausulas administrativas particulares.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=fK0uhojQdzpHk8Vw2lCmQOSiuWym3wTLoRJeFxHmrAWmYTqv%2BXpcdB%2B8g3Au7JHDcje16/RuggqotHDsiWeR921ji6hT9b%2BY5C4Yc/ciL1ht/o8fNevwsujgRzaBbugn",
+      "origen": "feed",
+      "ruta_local": "expedientes\\310_26__21009809\\documentos\\01_PCAP_Pliego_de_clausulas_administrativas_particulares.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "Pliego de prescripciones tecnicas.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4gMYFPFbisNH4/nvIJkihwSxBInHFPpFnHGSIzKk4j2azHt1spXCJeG4aCng7VxebkClBoLJ6Mhz6oTt/Oroh69VwHQOHGvSz0uCcW0zvnmB0nvVKRzfe4rpHcnlPhSZ",
+      "origen": "feed",
+      "ruta_local": "expedientes\\310_26__21009809\\documentos\\02_PPT_Pliego_de_prescripciones_tecnicas.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "Cuadro de caracteristicas.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4NOq0sGdPZyckAU0h2gir3YP5pCpa6cQG8W252vOBsOHYUBQUPJbXIPU7oHDXjrvzkPKtiij7jQXQ/QN6uEI14CT0UpNA35RUjiSu%2Bb4xzi1aXEvq3KHa/AEHgtDrQw0",
+      "origen": "feed",
+      "ruta_local": "expedientes\\310_26__21009809\\documentos\\03_ANEXO_Cuadro_de_caracteristicas.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "Anexos.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Ni8vmjYGnY7TfhTmvCJxkJ1/hkVI1hxfUJlqfIu3oKVU/eyp%2BjN70DX7XR7x02Q38bJajAr3gaWgGEz8nOAqLXDQuhGXQZRR12JyDauA6EP3GVhXrFFqN7yFncy7YfRK",
+      "origen": "feed",
+      "ruta_local": "expedientes\\310_26__21009809\\documentos\\04_ANEXO_Anexos.pdf",
+      "error": null
+    }
+  ]
+}

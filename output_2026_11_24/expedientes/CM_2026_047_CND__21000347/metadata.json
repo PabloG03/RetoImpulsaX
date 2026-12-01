@@ -1,0 +1,38 @@
+{
+  "expediente": "CM/2026/047/CND",
+  "organo_contratacion": "Gerencia del Centro Nacional de Dosimetría del Instituto Nacional de Gestión Sanitaria",
+  "titulo": "Suministro de 2 licencias adicionales de uso de sistema de gestión, registro y seguimiento de dosis de radiación de DoseWatch (DW) para el Centro Nacional de Dosimetría",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 1828.6,
+  "importe_con_iva": 2212.61,
+  "valor_estimado": 1828.6,
+  "importe_filtrado": 1828.6,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:44:32",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ebYs%2F74aqE4eIBJRHQiPkQ%3D%3D",
+  "terminos_coincidentes": [
+    "licencias"
+  ],
+  "confianza": "baja",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21000347",
+  "carpeta": "expedientes\\CM_2026_047_CND__21000347",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "licencias": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: CM/2026/047/CND; Órgano de Contratación: Gerencia del Centro Nacional de Dosimetría del Instituto Nacional de Gestión Sanitaria; Importe: 1828.6 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T13:44:32.632000+01:00",
+  "documentos": []
+}

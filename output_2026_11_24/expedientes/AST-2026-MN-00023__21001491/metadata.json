@@ -1,0 +1,88 @@
+{
+  "expediente": "AST-2026-MN-00023",
+  "organo_contratacion": "Entidad Pública Aragonesa de Servicios Telemáticos",
+  "titulo": "Suscripción y acceso a una plataforma especializada de información y documentación sobre contratación pública, con funcionalidades avanzadas de búsqueda, análisis y asistencia mediante inteligencia artificial",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 20000.0,
+  "importe_con_iva": 24200.0,
+  "valor_estimado": 20000.0,
+  "importe_filtrado": 20000.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "09:29:25",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=bfJibJzYcPd70UvEyYJSGw%3D%3D",
+  "terminos_coincidentes": [
+    "inteligencia artificial",
+    "plataforma"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "79980000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001491",
+  "carpeta": "expedientes\\AST-2026-MN-00023__21001491",
+  "num_documentos": 5,
+  "documentos_descargados": 5,
+  "coincidencias_detalle": {
+    "inteligencia artificial": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: AST-2026-MN-00023; Órgano de Contratación: Entidad Pública Aragonesa de Servicios Telemáticos; Importe: 20000 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-26T08:24:59.134000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=SyipqmHIUQ7yikzfc4RDFJAKDn5clIK2XnvpghAA4ch//zHlFTzxxqMOMdD1D5%2BPlusRAoUjVqrSH%2Bk%2BQmqN85Iku2xG%2BmQhHRNE6hBRdP%2BB0nvVKRzfe4rpHcnlPhSZ",
+      "origen": "feed",
+      "ruta_local": "expedientes\\AST-2026-MN-00023__21001491\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_FORM_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=9DXnsToCcctkIMfHlZpeAFRGKfQL/cgm8%2BeyMGqhnLwRgpod1vC%2BmYkxh1IAOVNxpXk7Dq9rLKBNVNf01O6qulqPyr5guJG0V2LJIfbgD1yB0nvVKRzfe4rpHcnlPhSZ",
+      "origen": "feed",
+      "ruta_local": "expedientes\\AST-2026-MN-00023__21001491\\documentos\\02_ANUNCIO_DOC_FORM_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PCAP",
+      "nombre": "AST_2026_MN_Pliego_IA_Contratacion_Publica_v2.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=v/H9887eUaLw7JOa47G0SkwCio3Czv/6Ko1Bzj9n/0noZtBOlLRJk%2BaFAKyUNwbUSBgb9nF3/WFlNogr/QAuMi9NA6fqZ/3eaqdMlx1ONTJt/o8fNevwsujgRzaBbugn",
+      "origen": "feed",
+      "ruta_local": "expedientes\\AST-2026-MN-00023__21001491\\documentos\\03_PCAP_AST_2026_MN_Pliego_IA_Contratacion_Publica_v2.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "AST_2026_MN_Pliego_IA_Contratacion_Publica_v2.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1VR3hOvsmzk2BkeZftdMtGW4auSpoBpy3vZ0A3gJRRaTpgWMaq7q8iGS0aNAG8MKQPZoAmh1qRCYEWBhBEvT2mPpSzlowE2aglUEuPHDdW%2BB0nvVKRzfe4rpHcnlPhSZ",
+      "origen": "feed",
+      "ruta_local": "expedientes\\AST-2026-MN-00023__21001491\\documentos\\04_PPT_AST_2026_MN_Pliego_IA_Contratacion_Publica_v2.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "Anexo I.docx",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=9ETPlYBON0QDBMg/Qhi65OuxPlLj%2B9wp2VjWgZf0Nb/aA7aHm%2Bbm%2BhldiF1CBZbDE8QpUdqdUyf/IdayLXHpHQmh2n3VymyUHE5l0lgFFLR7QB3HKyQaFUExmUVQCerk",
+      "origen": "feed",
+      "ruta_local": "expedientes\\AST-2026-MN-00023__21001491\\documentos\\05_ANEXO_Anexo_I.docx",
+      "error": null
+    }
+  ]
+}

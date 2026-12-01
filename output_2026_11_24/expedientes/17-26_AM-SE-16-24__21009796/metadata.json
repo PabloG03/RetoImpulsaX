@@ -1,0 +1,58 @@
+{
+  "expediente": "17-26/AM-SE-16-24",
+  "organo_contratacion": "Rectorado de la Universidad de Huelva",
+  "titulo": "Maquetación y composición de la edición digital del original Educación Física y Aprendizaje en la Escuela del Siglo XXI en la colección En Movimiento",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 1500.0,
+  "importe_con_iva": 1560.0,
+  "valor_estimado": 1500.0,
+  "importe_filtrado": 1500.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:22:21",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0Bgj9jwcD0Q%2B1TMyIiZmzw%3D%3D",
+  "terminos_coincidentes": [
+    "digital"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "79970000",
+    "79800000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009796",
+  "carpeta": "expedientes\\17-26_AM-SE-16-24__21009796",
+  "num_documentos": 2,
+  "documentos_descargados": 2,
+  "coincidencias_detalle": {
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 17-26/AM-SE-16-24; Órgano de Contratación: Rectorado de la Universidad de Huelva; Importe: 1500 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:22:21.243000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=3TtpgjirGTl8M7YRbFGJ4LWtCKXBL2ROijU0eRfQmhnvXYeQYzwTZesA9u4leLK%2BFfpMxXOBGBbh7e1TFatrU5EKhNhnqDoeLkmVawhzTQiHAj0WEJrB5sP7amrh2jBD",
+      "origen": "feed",
+      "ruta_local": "expedientes\\17-26_AM-SE-16-24__21009796\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-224606c9-cc1a-4372-86c3-4c1843ee684a",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-224606c9-cc1a-4372-86c3-4c1843ee684a",
+      "origen": "feed",
+      "ruta_local": "expedientes\\17-26_AM-SE-16-24__21009796\\documentos\\02_GENERAL_2026-224606c9-cc1a-4372-86c3-4c1843ee684a.html",
+      "error": null
+    }
+  ]
+}

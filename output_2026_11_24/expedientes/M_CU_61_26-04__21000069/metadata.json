@@ -1,0 +1,47 @@
+{
+  "expediente": "M CU 61/26-04",
+  "organo_contratacion": "Junta de Gobierno Local del Ayuntamiento de Alicante",
+  "titulo": "Charlas sobre la Inteligencia Artificial, uso bien de la IA y cómo hacer un proyecto con ella, dentro del programa Alicante Cultura ¿ 2026 - 2027. Actividades Complementarias. Meses de  Octubre - Diciembre 26.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 300.0,
+  "importe_con_iva": 363.0,
+  "valor_estimado": 300.0,
+  "importe_filtrado": 300.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:43:01",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SzmZS49F2nZ4zIRvjBVCSw%3D%3D",
+  "terminos_coincidentes": [
+    "inteligencia artificial",
+    "IA"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "92000000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000069",
+  "carpeta": "expedientes\\M_CU_61_26-04__21000069",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "inteligencia artificial": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "IA": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: M CU 61/26-04; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Alicante; Importe: 300 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T14:43:01.408000+01:00",
+  "documentos": []
+}

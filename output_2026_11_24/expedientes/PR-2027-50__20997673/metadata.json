@@ -1,0 +1,64 @@
+{
+  "expediente": "PR-2027-50",
+  "organo_contratacion": "Departament de la Presidència",
+  "titulo": "Servei de prestació de treballs tècnics de gestió documental especialitzat per anonimitzar dades personals i/o identificatives de documents (resolucions i comunicacions substitutives en matèria de dret d'accés) que s'han de publicar al Portal de la transparència de la Generalitat de Catalunya",
+  "estado": "PUB",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 14235.8,
+  "importe_con_iva": null,
+  "valor_estimado": 51248.88,
+  "importe_filtrado": 14235.8,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:03:06",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contractaciopublica.cat/ca/detall-publicacio/c95c7518-40bc-4aed-bf2d-e391ddb591e5/300948211",
+  "terminos_coincidentes": [
+    "portal",
+    "CPV:72512000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72512000"
+  ],
+  "feed": "agregadas",
+  "id_interno": "20997673",
+  "carpeta": "expedientes\\PR-2027-50__20997673",
+  "num_documentos": 2,
+  "documentos_descargados": 2,
+  "coincidencias_detalle": {
+    "portal": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:72512000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: PR-2027-50; Órgano de Contratación: Departament de la Presidència; Importe: 14235.80 EUR; Estado: EN PLAZO",
+  "ultima_actualizacion_feed": "2026-11-24T14:03:06.175000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "50_PCAP_S.pdf",
+      "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830660/6B2C90BA15F109504C0E200EBCD0DB33",
+      "origen": "feed",
+      "ruta_local": "expedientes\\PR-2027-50__20997673\\documentos\\01_PCAP_50_PCAP_S.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "50_PPT_S.pdf",
+      "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830661/57A93D3C8158601B092856C472D42A09",
+      "origen": "feed",
+      "ruta_local": "expedientes\\PR-2027-50__20997673\\documentos\\02_PPT_50_PPT_S.pdf",
+      "error": null
+    }
+  ]
+}

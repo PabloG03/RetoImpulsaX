@@ -1,0 +1,45 @@
+{
+  "expediente": "E2026026141",
+  "organo_contratacion": "Consejería Insular de Movilidad del Cabildo Insular de Tenerife",
+  "titulo": "Mantenimiento Apartado Ten+ TAD en página web Ten+ (tenmas.es)",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 500.0,
+  "importe_con_iva": 535.0,
+  "valor_estimado": 0.0,
+  "importe_filtrado": 500.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "12:19:16",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mQfy8irwxgiopEMYCmrbmw%3D%3D",
+  "terminos_coincidentes": [
+    "pagina web",
+    "web"
+  ],
+  "confianza": "alta",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21000785",
+  "carpeta": "expedientes\\E2026026141__21000785",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "pagina web": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "web": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: E2026026141; Órgano de Contratación: Consejería Insular de Movilidad del Cabildo Insular de Tenerife; Importe: 500 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T12:19:16.005000+01:00",
+  "documentos": []
+}

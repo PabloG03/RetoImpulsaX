@@ -1,0 +1,47 @@
+{
+  "expediente": "12251/2026",
+  "organo_contratacion": "Alcaldía del Ayuntamiento de L'Alcora",
+  "titulo": "Contrato menor de suministros - de 5 licencias de autocad LT",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 8000.0,
+  "importe_con_iva": 9680.0,
+  "valor_estimado": 8000.0,
+  "importe_filtrado": 8000.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:34:21",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3JHPbA3TgUzgL1BHd3qjQA%3D%3D",
+  "terminos_coincidentes": [
+    "licencias",
+    "CPV:48321000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "48321000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001209",
+  "carpeta": "expedientes\\12251_2026__21001209",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "licencias": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:48321000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 12251/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de L'Alcora; Importe: 8000 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:34:21.828000+01:00",
+  "documentos": []
+}

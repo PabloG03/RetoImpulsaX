@@ -1,0 +1,56 @@
+{
+  "expediente": "PcPG/2026/829652",
+  "organo_contratacion": "Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA)",
+  "titulo": "AMT-2027-0009: Contratación del suministro de las suscripciones del software comercial para la textualización y el dictado Invox en el Instituto de Medicina Legal de Galicia",
+  "estado": "PUB",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 29040.0,
+  "importe_con_iva": null,
+  "valor_estimado": 24000.0,
+  "importe_filtrado": 29040.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:11:27",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://www.contratosdegalicia.gal/licitacion?N=829652",
+  "terminos_coincidentes": [
+    "software",
+    "CPV:48000000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "48000000"
+  ],
+  "feed": "agregadas",
+  "id_interno": "20997632",
+  "carpeta": "expedientes\\PcPG_2026_829652__20997632",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "software": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:48000000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id Licitación: PcPG/2026/829652, Órgano de Contratación: Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA), Importe: 29040.00, Estado: En prazo",
+  "ultima_actualizacion_feed": "2026-11-24T14:11:27.543000+01:00",
+  "documentos": [
+    {
+      "tipo": "FICHA_DOC",
+      "nombre": "Gu�a de contrataci�n p�blica para PEMES",
+      "url": "http://ficheiros-web.xunta.gal/transparencia/documentos/guia_contratacion_pemes.pdf",
+      "origen": "ficha",
+      "ruta_local": "expedientes\\PcPG_2026_829652__20997632\\documentos\\01_FICHA_DOC_Gua_de_contratacin_pblica_para_PEMES.pdf",
+      "error": null
+    }
+  ]
+}

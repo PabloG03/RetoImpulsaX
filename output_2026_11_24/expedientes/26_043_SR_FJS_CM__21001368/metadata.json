@@ -1,0 +1,49 @@
+{
+  "expediente": "26 043 SR FJS CM",
+  "organo_contratacion": "Dirección General de Transformación Digital de los Servicios Públicos",
+  "titulo": "Diseño de la Marca Canariasidentifica para la Dirección General de Transformación Digital de los Servicios Públicos",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 13677.1,
+  "importe_con_iva": 14634.5,
+  "valor_estimado": 13677.1,
+  "importe_filtrado": 13677.1,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "09:58:19",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BR93cUu6GPM4NavIWzMcHA%3D%3D",
+  "terminos_coincidentes": [
+    "transformacion digital",
+    "digital"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "79822500"
+  ],
+  "feed": "menores",
+  "id_interno": "21001368",
+  "carpeta": "expedientes\\26_043_SR_FJS_CM__21001368",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "transformacion digital": {
+      "peso": 3,
+      "campos": [
+        "titulo",
+        "resumen"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo",
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 26 043 SR FJS CM; Órgano de Contratación: Dirección General de Transformación Digital de los Servicios Públicos; Importe: 13677.1 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T09:58:19.326000+01:00",
+  "documentos": []
+}

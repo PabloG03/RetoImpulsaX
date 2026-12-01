@@ -1,0 +1,48 @@
+{
+  "expediente": "090311/CM 26-431",
+  "organo_contratacion": "Gerencias de los Institutos de la Agencia Estatal Consejo Superior de Investigaciones Científicas",
+  "titulo": "CM 26-431 servicio de digitalización y fenotipado masivo de ensayos de mejora genética forestal",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 20991.74,
+  "importe_con_iva": 25400.01,
+  "valor_estimado": null,
+  "importe_filtrado": 20991.74,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "09:30:28",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JqyuJLLRlX170UvEyYJSGw%3D%3D",
+  "terminos_coincidentes": [
+    "digitalizacion",
+    "CPV:72310000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "71900000",
+    "72310000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001489",
+  "carpeta": "expedientes\\090311_CM_26-431__21001489",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "digitalizacion": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:72310000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 090311/CM 26-431; Órgano de Contratación: Gerencias de los Institutos de la Agencia Estatal Consejo Superior de Investigaciones Científicas; Importe: 20991.74 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T09:30:28.864000+01:00",
+  "documentos": []
+}

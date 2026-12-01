@@ -1,0 +1,59 @@
+{
+  "expediente": "B2026/019120",
+  "organo_contratacion": "Servicio Territorial de Movilidad y Transformación Digital de Salamanca",
+  "titulo": "Sustitución caldera gas vivienda C/ Pico Aneto 1, 2ºC (Salamanca) 37 60500 0002.",
+  "estado": "RES",
+  "tipo_contrato": "Obras",
+  "importe_sin_iva": 1446.28,
+  "importe_con_iva": 1750.0,
+  "valor_estimado": 1446.28,
+  "importe_filtrado": 1446.28,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:42:18",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kRPRIw9Cj9OOUi78BmzhOQ%3D%3D",
+  "terminos_coincidentes": [
+    "transformacion digital",
+    "digital"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "45300000",
+    "45331110",
+    "45331000",
+    "45330000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000077",
+  "carpeta": "expedientes\\B2026_019120__21000077",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "transformacion digital": {
+      "peso": 3,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: B2026/019120; Órgano de Contratación: Servicio Territorial de Movilidad y Transformación Digital de Salamanca; Importe: 1446.28 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T14:42:18.583000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kX5zsXbE3h3fO4ENTJIj3zkm/bMaIjPznn3IOkT3aY9aqYoaPCgR3kd/vtwoqsWNJQoIUgmQLQdNvOHK%2BZYgzzTXNDOPvqFgbAp8%2B63HJ217QB3HKyQaFUExmUVQCerk",
+      "origen": "feed",
+      "ruta_local": "expedientes\\B2026_019120__21000077\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

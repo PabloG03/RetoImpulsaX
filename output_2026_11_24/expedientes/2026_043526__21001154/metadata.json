@@ -1,0 +1,40 @@
+{
+  "expediente": "2026/043526",
+  "organo_contratacion": "Presidencia de Gestión de Infraestructuras de Castilla-La Mancha, S.A.U.",
+  "titulo": "Implantación del módulo laboral en el programa de Sage 200C",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 5240.0,
+  "importe_con_iva": 6340.4,
+  "valor_estimado": 5240.0,
+  "importe_filtrado": 5240.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:47:00",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Wm5%2BXgddxjDI8aL3PRS10Q%3D%3D",
+  "terminos_coincidentes": [
+    "CPV:72265000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72265000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001154",
+  "carpeta": "expedientes\\2026_043526__21001154",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "CPV:72265000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026/043526; Órgano de Contratación: Presidencia de Gestión de Infraestructuras de Castilla-La Mancha, S.A.U.; Importe: 5240 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:47:00.290000+01:00",
+  "documentos": []
+}

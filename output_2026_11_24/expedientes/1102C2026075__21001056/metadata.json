@@ -1,0 +1,52 @@
+{
+  "expediente": "1102C2026075",
+  "organo_contratacion": "Oficina de Informática Presupuestaria",
+  "titulo": "Actualización de licencias del software IDEA con destino a la Intervención General de la Administración del Estado",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 14952.0,
+  "importe_con_iva": 18091.92,
+  "valor_estimado": null,
+  "importe_filtrado": 14952.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "11:11:54",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QCOqZXMNbgzgL1BHd3qjQA%3D%3D",
+  "terminos_coincidentes": [
+    "software",
+    "informatica",
+    "licencias"
+  ],
+  "confianza": "alta",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21001056",
+  "carpeta": "expedientes\\1102C2026075__21001056",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "software": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "informatica": {
+      "peso": 2,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "licencias": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 1102C2026075; Órgano de Contratación: Oficina de Informática Presupuestaria; Importe: 14952 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T11:11:54.807000+01:00",
+  "documentos": []
+}

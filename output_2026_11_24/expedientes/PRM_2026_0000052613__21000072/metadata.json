@@ -1,0 +1,40 @@
+{
+  "expediente": "PRM/2026/0000052613",
+  "organo_contratacion": "Servicio Extremeño Público de Empleo (SEXPE)",
+  "titulo": "servicio de publicidad institucional para la difusión de las ayudas destinadas a fomentar el empleo estable a través de la producción, edición y publicación de contenidos en la edición papel, digital y redes sociales de la prensa regional.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 7567.5,
+  "importe_con_iva": 9156.68,
+  "valor_estimado": null,
+  "importe_filtrado": 7567.5,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:42:36",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OIAv7sDwIH0eIBJRHQiPkQ%3D%3D",
+  "terminos_coincidentes": [
+    "digital"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "79341000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000072",
+  "carpeta": "expedientes\\PRM_2026_0000052613__21000072",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: PRM/2026/0000052613; Órgano de Contratación: Servicio Extremeño Público de Empleo (SEXPE); Importe: 7567.5 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T14:42:36.309000+01:00",
+  "documentos": []
+}

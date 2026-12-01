@@ -1,0 +1,40 @@
+{
+  "expediente": "26_11_L1_34",
+  "organo_contratacion": "Fundación Pública Andaluza Progreso y Salud",
+  "titulo": "2023/140 - ugc análisis clínicos y microbiología. hospital infanta elena",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 554.0,
+  "importe_con_iva": null,
+  "valor_estimado": 554.0,
+  "importe_filtrado": 554.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "09:42:04",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014571",
+  "terminos_coincidentes": [
+    "CPV:72225000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72225000"
+  ],
+  "feed": "agregadas",
+  "id_interno": "20997788",
+  "carpeta": "expedientes\\26_11_L1_34__20997788",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "CPV:72225000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 26_11_L1_34; Órgano de contratación: Fundación Pública Andaluza Progreso y Salud ; Importe: 554,00 €;",
+  "ultima_actualizacion_feed": "2026-11-24T09:42:04.451000+01:00",
+  "documentos": []
+}

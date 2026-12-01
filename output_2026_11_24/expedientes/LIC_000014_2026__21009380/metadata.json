@@ -1,0 +1,111 @@
+{
+  "expediente": "LIC_000014/2026",
+  "organo_contratacion": "Consejería Delegada de Servicios Informáticos Local de Menorca, S.A.",
+  "titulo": "Subministrament d´equipament informàtic i llicència d´Autocad LT.",
+  "estado": "PUB",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 15185.56,
+  "importe_con_iva": 18374.53,
+  "valor_estimado": 15185.56,
+  "importe_filtrado": 15185.56,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "15:17:32",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xpSApMdhJMvN3k3tjedSGw%3D%3D",
+  "terminos_coincidentes": [
+    "informatico",
+    "CPV:72268000",
+    "CPV:48000000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "30200000",
+    "32420000",
+    "30230000",
+    "32522000",
+    "30213300",
+    "30237400",
+    "72268000",
+    "48000000",
+    "30213100"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009380",
+  "carpeta": "expedientes\\LIC_000014_2026__21009380",
+  "num_documentos": 6,
+  "documentos_descargados": 6,
+  "coincidencias_detalle": {
+    "informatico": {
+      "peso": 2,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "CPV:72268000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    },
+    "CPV:48000000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: LIC_000014/2026; Órgano de Contratación: Consejería Delegada de Servicios Informáticos Local de Menorca, S.A.; Importe: 15185.56 EUR; Estado: PUB",
+  "ultima_actualizacion_feed": "2026-11-24T15:17:32.250000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "PCAP.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=P58Z26Ns4HsL8qFLSC2g8Tfjm9X025Fx4TfEbAX%2BNiPdQ0i1/ECO5mNfcdDglem81YN3WeXxCeE86rCBPGfKG/R0VOfjzFKMUMXt/8pxRk0ZyAJWGsSt0OzTSTyw9JAs",
+      "origen": "feed",
+      "ruta_local": "expedientes\\LIC_000014_2026__21009380\\documentos\\01_PCAP_PCAP.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "PPT.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1JNPi5gbZ6xxK/LDHEBZuG0Ga0g7CZW83ySH9Ao2YAstSegQTE2ilAcKrUjnMPXFr/zTTVPVZ5OkxM1q6wDJYYEpqYIqvwH9ESAUIh/JxpaB0nvVKRzfe4rpHcnlPhSZ",
+      "origen": "feed",
+      "ruta_local": "expedientes\\LIC_000014_2026__21009380\\documentos\\02_PPT_PPT.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "LIC_000014_2026.xml",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=J8D7qk5zynL%2BvMCkO0E/f07CaYErTFvcTDmIgiN/HOzK7AV%2BntFYce8vw0QQW6B/GdmVmQeRd2ZFu4cJZI8k0ZzDR91FR2fMtsIi7Jo/u0EC1/zDIE0Kw/PWNnLS0Z0z",
+      "origen": "feed",
+      "ruta_local": "expedientes\\LIC_000014_2026__21009380\\documentos\\03_ANEXO_LIC_000014_2026.xml",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "ANNEXOS EDITABLES.docx",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=F1/IifTYmuJbAxqccFu5sbEiMuVOLWDVWhJePRvQ/8an4tRxfQqse0yuMqUYYy49kXfpWWD4DaFKXvAqKKiki8s4uNLptkhGxes0UtTQ8qgZyAJWGsSt0OzTSTyw9JAs",
+      "origen": "feed",
+      "ruta_local": "expedientes\\LIC_000014_2026__21009380\\documentos\\04_ANEXO_ANNEXOS_EDITABLES.docx",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-0193fc3a-cd37-4797-be7c-69b21b80d1ac",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-0193fc3a-cd37-4797-be7c-69b21b80d1ac",
+      "origen": "feed",
+      "ruta_local": "expedientes\\LIC_000014_2026__21009380\\documentos\\05_GENERAL_2026-0193fc3a-cd37-4797-be7c-69b21b80d1ac.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-ae574434-8130-4694-bf78-24ed22ec4436",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-ae574434-8130-4694-bf78-24ed22ec4436",
+      "origen": "feed",
+      "ruta_local": "expedientes\\LIC_000014_2026__21009380\\documentos\\06_GENERAL_2026-ae574434-8130-4694-bf78-24ed22ec4436.html",
+      "error": null
+    }
+  ]
+}

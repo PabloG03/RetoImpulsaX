@@ -1,0 +1,128 @@
+{
+  "expediente": "2026000129/SERV/HAC",
+  "organo_contratacion": "Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos",
+  "titulo": "Servicio de mantenimiento del sistema de control de presencia y de las tabletas de firma electrónica biométrica",
+  "estado": "PUB",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 25200.0,
+  "importe_con_iva": 30492.0,
+  "valor_estimado": 42000.0,
+  "importe_filtrado": 25200.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O9%2BDVW%2BvRuY4NavIWzMcHA%3D%3D",
+  "terminos_coincidentes": [
+    "digitalizacion",
+    "CPV:72500000",
+    "CPV:72267000",
+    "CPV:72200000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72500000",
+    "72267000",
+    "72200000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21008927",
+  "carpeta": "expedientes\\2026000129_SERV_HAC__21008927",
+  "num_documentos": 8,
+  "documentos_descargados": 8,
+  "coincidencias_detalle": {
+    "digitalizacion": {
+      "peso": 2,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "CPV:72500000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    },
+    "CPV:72267000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    },
+    "CPV:72200000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026000129/SERV/HAC; Órgano de Contratación: Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos; Importe: 25200 EUR; Estado: PUB",
+  "ultima_actualizacion_feed": "2026-11-25T12:40:21.357000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "PCAP.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2BMSrXeo9FCIJhH6IctqxW3TyQovt6xMBIk9B5YS7JYAUQV0suLumzgCFNxLMoWXqJrLlt1oQC%2BtUn3EcIyyIkb1qw/DRV%2Bt%2BLPANm%2BPVCbn3GVhXrFFqN7yFncy7YfRK",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026000129_SERV_HAC__21008927\\documentos\\01_PCAP_PCAP.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "PPT.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=8yDzkIgCD1zxpnb53qIszWxydg1XyYSqCerj1OdqslZPZ66gOw%2B798pFBRYcZqp941l92h4XYb8DS7PMw5doA5zasE8DXFjLn17kOkTX7Dxt/o8fNevwsujgRzaBbugn",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026000129_SERV_HAC__21008927\\documentos\\02_PPT_PPT.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "Dec Responsable.doc",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=qfAhUXdnZmfU3kX3pFmG/G2nU0ueqbdZQH921qoB5zmKiK5/f3p5klxJQpUBr4h%2BLW6S8zHx5LBTYEWioO/06ZTDQ%2BRzhIftlBY4IFtNEpXfdyQgZAdTm3EfcUAC7CJ6",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026000129_SERV_HAC__21008927\\documentos\\03_ANEXO_Dec_Responsable.doc",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "Anexo II.doc",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=VQCBwUsben/Sh0D28rh/f%2BvYJKr10Ac0I0n9cfJe4OBVVjHZhPKi3raep3l1tYgispf06XL5CGL44%2BQ7fyMCWryLCeYxh2DvQg7UxQhPj%2Bd45ClyWkoJ44mKM70IFcOu",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026000129_SERV_HAC__21008927\\documentos\\04_ANEXO_Anexo_II.doc",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "Mod Proposicion.doc",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/XH%2BSt%2BQ%2BC5f%2BzSqLsdAr0QR3sJna0OdwTAAEHoiqxAESZHa82R5erDsRZIPFG1ezQNLJEdZmnHNHfKlPOGC3bj%2BqrmB0DzW%2B5p4tJyhObjfdyQgZAdTm3EfcUAC7CJ6",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026000129_SERV_HAC__21008927\\documentos\\05_ANEXO_Mod_Proposicion.doc",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-a520eea5-62ab-495b-ab04-38494de8ca4b",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-a520eea5-62ab-495b-ab04-38494de8ca4b",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026000129_SERV_HAC__21008927\\documentos\\06_GENERAL_2026-a520eea5-62ab-495b-ab04-38494de8ca4b.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-ebcae157-91b7-4b95-8dc5-9c8b93407cd7",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-ebcae157-91b7-4b95-8dc5-9c8b93407cd7",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026000129_SERV_HAC__21008927\\documentos\\07_GENERAL_2026-ebcae157-91b7-4b95-8dc5-9c8b93407cd7.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-6249ad38-243a-4f25-aeb1-0cddb054c0fa",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-6249ad38-243a-4f25-aeb1-0cddb054c0fa",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026000129_SERV_HAC__21008927\\documentos\\08_GENERAL_2026-6249ad38-243a-4f25-aeb1-0cddb054c0fa.html",
+      "error": null
+    }
+  ]
+}

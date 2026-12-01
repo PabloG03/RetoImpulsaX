@@ -1,0 +1,85 @@
+{
+  "expediente": "B2026/018475",
+  "organo_contratacion": "Consejería de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León",
+  "titulo": "El suministro al Centro de Información Territorial de una licencia flotante adicional de usuario concurrente del software FME Form y un año de soporte asociado.",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 13500.0,
+  "importe_con_iva": 16335.0,
+  "valor_estimado": 13500.0,
+  "importe_filtrado": 13500.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "11:08:49",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=F6lM%2FCBFW57zAq95uGTrDQ%3D%3D",
+  "terminos_coincidentes": [
+    "software",
+    "inteligencia artificial",
+    "transformacion digital",
+    "digital",
+    "CPV:48000000",
+    "CPV:48461000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "48000000",
+    "48461000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001068",
+  "carpeta": "expedientes\\B2026_018475__21001068",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "software": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "inteligencia artificial": {
+      "peso": 3,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "transformacion digital": {
+      "peso": 3,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "CPV:48000000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    },
+    "CPV:48461000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: B2026/018475; Órgano de Contratación: Consejería de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León; Importe: 13500 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T11:08:49.789000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Ik9pfQfUZ9uvcyJvkwb6kqzEz5UI%2BsYJD/3ozaGbECVR8IjLpRHhSMuwoEgWbC6891d2ADpadddfMxnRRONQWFBo1wvaJWF9NtIfhXW2fGn3GVhXrFFqN7yFncy7YfRK",
+      "origen": "feed",
+      "ruta_local": "expedientes\\B2026_018475__21001068\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

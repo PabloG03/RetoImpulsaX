@@ -1,0 +1,63 @@
+{
+  "expediente": "00301-2026/434",
+  "organo_contratacion": "Comisión Delegada de la Fundación para la Investigación Biomédica del Hospital Universitario Puerta de Hierro - Majadahonda",
+  "titulo": "Diseño y puesta en marcha de base de datos longitudinal e integración con datos previos",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 3700.0,
+  "importe_con_iva": 4477.0,
+  "valor_estimado": 3700.0,
+  "importe_filtrado": 3700.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pRk93XVJX%2FfCfVQHDepjGQ%3D%3D",
+  "terminos_coincidentes": [
+    "base de datos",
+    "datos",
+    "CPV:72320000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72320000"
+  ],
+  "feed": "menores",
+  "id_interno": "21031722",
+  "carpeta": "expedientes\\00301-2026_434__21031722",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "base de datos": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "datos": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:72320000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 00301-2026/434; Órgano de Contratación: Comisión Delegada de la Fundación para la Investigación Biomédica del Hospital Universitario Puerta de Hierro - Majadahonda; Importe: 3700 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-30T12:32:54.438000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=5E5YzDK0ufkVHsEX1navCahERFHgupViyIMPmW0UupyRPI5E53z7mq%2BRrnYpKl47aUNxZGaHjJr5bnyLmqbCeAiS9HVe/RhyCwa1do9h6EeCx2e6p7hqtlp2aFupgHMr",
+      "origen": "feed",
+      "ruta_local": "expedientes\\00301-2026_434__21031722\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

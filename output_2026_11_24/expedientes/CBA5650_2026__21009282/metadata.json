@@ -1,0 +1,82 @@
+{
+  "expediente": "CBA5650/2026",
+  "organo_contratacion": "Dirección General de Racionalización y Centralización de la Contratación-Junta de Contratación Centralizada",
+  "titulo": "Contratación Del Suministro De 40 Equipos Informáticos De Altas Prestaciones Para Puestos Especializados En El Ministerio Para La Transición Ecológica Y El Reto Demográfico (Ministerio Para La Transición Ecológica Y El Reto Demográfico-Dirección General De Servicios)",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 64000.0,
+  "importe_con_iva": 77440.0,
+  "valor_estimado": 64000.0,
+  "importe_filtrado": 64000.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "21:31:26",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3rUIsoIwak%2F5Rey58Yagpg%3D%3D",
+  "terminos_coincidentes": [
+    "informatico"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "30213000",
+    "30214000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009282",
+  "carpeta": "expedientes\\CBA5650_2026__21009282",
+  "num_documentos": 5,
+  "documentos_descargados": 5,
+  "coincidencias_detalle": {
+    "informatico": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: CBA5650/2026; Órgano de Contratación: Dirección General de Racionalización y Centralización de la Contratación-Junta de Contratación Centralizada; Importe: 64000 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T21:31:26.487000+01:00",
+  "documentos": [
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-1def89ee-de80-4a76-a847-51f9730189cf",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-1def89ee-de80-4a76-a847-51f9730189cf",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CBA5650_2026__21009282\\documentos\\01_GENERAL_2026-1def89ee-de80-4a76-a847-51f9730189cf.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-e3ff0020-3460-4814-b678-df1a8b37fdc9",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-e3ff0020-3460-4814-b678-df1a8b37fdc9",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CBA5650_2026__21009282\\documentos\\02_GENERAL_2026-e3ff0020-3460-4814-b678-df1a8b37fdc9.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-a2d28132-aa28-4f45-bcc1-39587f1cc093",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-a2d28132-aa28-4f45-bcc1-39587f1cc093",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CBA5650_2026__21009282\\documentos\\03_GENERAL_2026-a2d28132-aa28-4f45-bcc1-39587f1cc093.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-45184d22-2f0c-4ff3-b827-3ea79826a23b",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-45184d22-2f0c-4ff3-b827-3ea79826a23b",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CBA5650_2026__21009282\\documentos\\04_GENERAL_2026-45184d22-2f0c-4ff3-b827-3ea79826a23b.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-ea72a4c4-a208-4472-8b90-6b082d68bd74",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-ea72a4c4-a208-4472-8b90-6b082d68bd74",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CBA5650_2026__21009282\\documentos\\05_GENERAL_2026-ea72a4c4-a208-4472-8b90-6b082d68bd74.html",
+      "error": null
+    }
+  ]
+}

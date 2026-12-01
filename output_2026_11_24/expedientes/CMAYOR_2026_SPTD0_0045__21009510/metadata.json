@@ -1,0 +1,107 @@
+{
+  "expediente": "CMAYOR/2026/SPTD0/0045",
+  "organo_contratacion": "Dirección General de la Sociedad de Proyectos para la Transformación Digital, SAU",
+  "titulo": "contratación del servicio de organización de talleres educativos de sensibilización científico-ambiental para la celebración de Alicante Puerto de Salida de la Vuelta al Mundo a Vela 2027. The Ocean Race",
+  "estado": "PUB",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 59500.0,
+  "importe_con_iva": 71995.0,
+  "valor_estimado": 59500.0,
+  "importe_filtrado": 59500.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:37:40",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fl8S%2FdQ6X21eKgd8LfVV9g%3D%3D",
+  "terminos_coincidentes": [
+    "transformacion digital",
+    "digital"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "92000000",
+    "79950000",
+    "79952000",
+    "80000000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009510",
+  "carpeta": "expedientes\\CMAYOR_2026_SPTD0_0045__21009510",
+  "num_documentos": 7,
+  "documentos_descargados": 7,
+  "coincidencias_detalle": {
+    "transformacion digital": {
+      "peso": 3,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: CMAYOR/2026/SPTD0/0045; Órgano de Contratación: Dirección General de la Sociedad de Proyectos para la Transformación Digital, SAU; Importe: 59500 EUR; Estado: PUB",
+  "ultima_actualizacion_feed": "2026-11-24T13:37:40.723000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "8 PCA signed.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=yh3yDuIAniutON0tvfKI44IoObPbepFRTIb6jcy%2BT0BistDR/Za/ab6qNjhF6IHSp9%2Bon5pxj634xSdBVPFzlXdRxrRvrlnZjRg%2Bk31gglKCx2e6p7hqtlp2aFupgHMr",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CMAYOR_2026_SPTD0_0045__21009510\\documentos\\01_PCAP_8_PCA_signed.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "3 PPT talleres educativos v9 JdD.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=OUhPjG7cITf4N%2BdfTfk4rMebKeJQk9Asu6mVcJZhtT6Nqkb6uPeDfdcnBcGucMHsn3Lv9kvwLvwyFVb76yiFPfoBY%2BHNIPsMgiM0V5TkwZDVTD3T98KC0nSgQFM0q%2B5s",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CMAYOR_2026_SPTD0_0045__21009510\\documentos\\02_PPT_3_PPT_talleres_educativos_v9_JdD.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "ANEXO_III_Oferta_Declaracion_Talleres_Educativos_OLP_2027 1.docx",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=iBDKUxWq4c/9jKlEJNBQOryGINOROvcwHAYcVvf1jt5nysYHcDGHxxGHg23yfaVinZ5ewCRwUZseaC1b5ZKGyrB3zbo%2B1N3pkZjijlbGLG97QB3HKyQaFUExmUVQCerk",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CMAYOR_2026_SPTD0_0045__21009510\\documentos\\03_ANEXO_ANEXO_III_Oferta_Declaracion_Talleres_Educativos_OLP_2027_1.docx",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "anexos word.docx",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4LNw9X8Oth%2BSn9NbTkZ4FQQ00aB8AEiMGJ9IstVql7HKjIL%2BUsjsWwtzL2EVQ9bV1MNF979YBdvw1eLRYuWFfp18zEWCJ4OZZbXFTP2LDp6Cx2e6p7hqtlp2aFupgHMr",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CMAYOR_2026_SPTD0_0045__21009510\\documentos\\04_ANEXO_anexos_word.docx",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-d3e86e20-0b05-43ce-b83c-bb7123b4b421",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-d3e86e20-0b05-43ce-b83c-bb7123b4b421",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CMAYOR_2026_SPTD0_0045__21009510\\documentos\\05_GENERAL_2026-d3e86e20-0b05-43ce-b83c-bb7123b4b421.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-95dcf42b-38d2-4a43-8816-fd5295b8fe56",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-95dcf42b-38d2-4a43-8816-fd5295b8fe56",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CMAYOR_2026_SPTD0_0045__21009510\\documentos\\06_GENERAL_2026-95dcf42b-38d2-4a43-8816-fd5295b8fe56.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-199e58c6-f43b-45a3-aced-b44da7e7a34a",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-199e58c6-f43b-45a3-aced-b44da7e7a34a",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CMAYOR_2026_SPTD0_0045__21009510\\documentos\\07_GENERAL_2026-199e58c6-f43b-45a3-aced-b44da7e7a34a.html",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "expediente": "P 302-26",
+  "organo_contratacion": "Gerencia de la Empresa de Limpiezas Municipales y Parque del Oeste, S.A.M.",
+  "titulo": "Certificado seguridad nueva plataforma gestión",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 120.0,
+  "importe_con_iva": 145.2,
+  "valor_estimado": 120.0,
+  "importe_filtrado": 120.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "07:41:50",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ANHst%2BF1pGsZDGvgaZEVxQ%3D%3D",
+  "terminos_coincidentes": [
+    "plataforma"
+  ],
+  "confianza": "baja",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21001756",
+  "carpeta": "expedientes\\P_302-26__21001756",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: P 302-26; Órgano de Contratación: Gerencia de la Empresa de Limpiezas Municipales y Parque del Oeste, S.A.M.; Importe: 120 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T07:41:50.466000+01:00",
+  "documentos": []
+}

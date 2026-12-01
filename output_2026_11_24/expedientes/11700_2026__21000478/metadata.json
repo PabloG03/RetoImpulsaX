@@ -1,0 +1,38 @@
+{
+  "expediente": "11700/2026",
+  "organo_contratacion": "Alcaldía del Ayuntamiento de Illescas",
+  "titulo": "Impresión y reparto de revistas de programación de cultura",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 2420.0,
+  "importe_con_iva": 2928.2,
+  "valor_estimado": 2420.0,
+  "importe_filtrado": 2420.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:19:32",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LSyqwVoKf%2FSopEMYCmrbmw%3D%3D",
+  "terminos_coincidentes": [
+    "programacion"
+  ],
+  "confianza": "media",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21000478",
+  "carpeta": "expedientes\\11700_2026__21000478",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "programacion": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 11700/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Illescas; Importe: 2420 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T13:19:32.601000+01:00",
+  "documentos": []
+}

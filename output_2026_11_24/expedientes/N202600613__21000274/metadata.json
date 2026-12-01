@@ -1,0 +1,56 @@
+{
+  "expediente": "N202600613",
+  "organo_contratacion": "Dirección General de la Mutual Midat Cyclops, Mutua Colaboradora con la Seguridad Social, nº 1",
+  "titulo": "Base de datos Aranzadi Allegra",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 5578.65,
+  "importe_con_iva": 6750.17,
+  "valor_estimado": 5578.65,
+  "importe_filtrado": 5578.65,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:58:13",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=x84KdbTzBE9J8Trn0ZPzLw%3D%3D",
+  "terminos_coincidentes": [
+    "base de datos",
+    "datos"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "79980000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000274",
+  "carpeta": "expedientes\\N202600613__21000274",
+  "num_documentos": 1,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "base de datos": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "datos": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: N202600613; Órgano de Contratación: Dirección General de la Mutual Midat Cyclops, Mutua Colaboradora con la Seguridad Social, nº 1; Importe: 5578.65 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-27T08:59:21.628000+01:00",
+  "documentos": [
+    {
+      "tipo": "PPT",
+      "nombre": "Factura Proforma RNx5 Allegra2027.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=z3SQY6CD9NlovCDkpJAAG5ftcGlQRk91FuY4gPFSUy7pO5t4IXPGmOZmFK6kXn9aWBRN92AEJUHwq8bETKA8yFZxU8hc1pOVvzPIFnEN0gB7QB3HKyQaFUExmUVQCerk",
+      "origen": "feed",
+      "ruta_local": null,
+      "error": "descarga https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=z3SQY6CD9NlovCDkpJAAG5ftcGlQRk91FuY4gPFSUy7pO5t4IXPGmOZmFK6kXn9aWBRN92AEJUHwq8bETKA8yFZxU8hc1pOVvzPIFnEN0gB7QB3HKyQaFUExmUVQCerk: agotados 5 intentos (HTTP 500)"
+    }
+  ]
+}

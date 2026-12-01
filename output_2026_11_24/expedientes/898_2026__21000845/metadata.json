@@ -1,0 +1,56 @@
+{
+  "expediente": "898/2026",
+  "organo_contratacion": "Presidencia del Consorcio Provincial para la Gestión de los Residuos Sólidos Urbanos de Málaga",
+  "titulo": "Suministro licencia software control surtidores y llaves de acceso a repostajes de diesel en dependencias del Consorcio Provincial de Residuos Sólidos Urbanos de Málaga",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 1956.0,
+  "importe_con_iva": 2366.76,
+  "valor_estimado": 1956.0,
+  "importe_filtrado": 1956.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "12:03:06",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4WfL8bkDfZa9Hd5zqvq9cg%3D%3D",
+  "terminos_coincidentes": [
+    "software",
+    "CPV:48151000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "48151000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000845",
+  "carpeta": "expedientes\\898_2026__21000845",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "software": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:48151000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 898/2026; Órgano de Contratación: Presidencia del Consorcio Provincial para la Gestión de los Residuos Sólidos Urbanos de Málaga ; Importe: 1956 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T12:03:06.152000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=pjmPeZ%2BXjNYXCBPE/JWg%2BoiSPWA5ju2n24HtD4YjodztEezqXCWG13mImyKdNdIah7D25854MtwnBfnb6Twzx%2BIkLmUMLXcNaqcKNFpe5ovDdQD9RyhUmzT4jZ2In4zL",
+      "origen": "feed",
+      "ruta_local": "expedientes\\898_2026__21000845\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

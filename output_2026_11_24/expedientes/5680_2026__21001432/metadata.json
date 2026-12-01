@@ -1,0 +1,38 @@
+{
+  "expediente": "5680/2026",
+  "organo_contratacion": "Alcaldía del Ayuntamiento de Huércal de Almería",
+  "titulo": "Contratación de tres actuaciones de humor para la programación cultural municipal de 2027",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 7500.0,
+  "importe_con_iva": 9075.0,
+  "valor_estimado": 7500.0,
+  "importe_filtrado": 7500.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "09:43:25",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jBd%2B8wltMjb%2Fa9DgO%2BoYKQ%3D%3D",
+  "terminos_coincidentes": [
+    "programacion"
+  ],
+  "confianza": "media",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21001432",
+  "carpeta": "expedientes\\5680_2026__21001432",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "programacion": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 5680/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Huércal de Almería; Importe: 7500 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T09:43:25.192000+01:00",
+  "documentos": []
+}

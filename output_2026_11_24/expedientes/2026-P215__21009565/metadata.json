@@ -1,0 +1,80 @@
+{
+  "expediente": "2026-P215",
+  "organo_contratacion": "Consejo de Administración de la Sociedad de Gestión de Activos procedentes de la Reestructuración Bancaria, S.A",
+  "titulo": "Suministro de software para la de Gestión de Identidades",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 25000.0,
+  "importe_con_iva": 30250.0,
+  "valor_estimado": 75000.0,
+  "importe_filtrado": 25000.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:00:38",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MjpAtMXGuZl9PLkba5eRog%3D%3D",
+  "terminos_coincidentes": [
+    "software",
+    "CPV:48218000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "48218000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009565",
+  "carpeta": "expedientes\\2026-P215__21009565",
+  "num_documentos": 4,
+  "documentos_descargados": 4,
+  "coincidencias_detalle": {
+    "software": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:48218000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026-P215; Órgano de Contratación: Consejo de Administración de la Sociedad de Gestión de Activos procedentes de la Reestructuración Bancaria, S.A; Importe: 25000 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T13:00:38.413000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=a/uXnmVcrLgn9g1Rdea5srMg5K01%2Bd7kV2a19C4809chccVD8B6%2ByhU8hndCEBdShJI7I/tk6iFmzIS04BIjIRzefLFZ0lEcB3hZmaX4Qi76CYyL7SIrUOBFfNf52ZqA",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026-P215__21009565\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PCAP",
+      "nombre": "PCAP Negociado.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=KVJrbK/kWcXilh88xkjyEfD3qwn/k9s1zCNGWakWgyzbOBo6%2B0AVVa3G5RecIrkhZzEdaZAGOBmQ/hWhxi5Qx7mUCCEvDV6vsuQDnbN644uCx2e6p7hqtlp2aFupgHMr",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026-P215__21009565\\documentos\\02_PCAP_PCAP_Negociado.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "PPT.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=xFga8Kn209j2iNiHHbVhh5Hah/o37XD2RHr7qe5KZq3g2TE2xtpJQRWPUN9mtETGmmJ0jMwSw1/bHA4NcwwFUiW60VfBM1sgkJCeANG6YZqB0nvVKRzfe4rpHcnlPhSZ",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026-P215__21009565\\documentos\\03_PPT_PPT.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "2026-P215 DEUC.zip",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4Sdv2V5c3/wRiYzIrFykKuJxXl4k5TIgpUu3xhUB5jmwFz4u7JtrkrjGsQnKjq0fe6wEKwD3Y1OrO2YP7u3V1sy%2BoXKCaKQzY2htvS25U321aXEvq3KHa/AEHgtDrQw0",
+      "origen": "feed",
+      "ruta_local": "expedientes\\2026-P215__21009565\\documentos\\04_ANEXO_2026-P215_DEUC.zip",
+      "error": null
+    }
+  ]
+}

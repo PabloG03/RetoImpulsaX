@@ -1,0 +1,60 @@
+{
+  "expediente": "300/2026/03665",
+  "organo_contratacion": "Coordinación General de la Alcaldía",
+  "titulo": "Adquisición de tóner y consumibles informáticos para la SGT  de la Coordinación General.",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 2995.0,
+  "importe_con_iva": 3623.95,
+  "valor_estimado": 2995.0,
+  "importe_filtrado": 2995.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "15:31:20",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2nOp3LQyLOusNfRW6APEDw%3D%3D",
+  "terminos_coincidentes": [
+    "informatico"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "30125110",
+    "31430000",
+    "31158100",
+    "30233140"
+  ],
+  "feed": "menores",
+  "id_interno": "20999982",
+  "carpeta": "expedientes\\300_2026_03665__20999982",
+  "num_documentos": 2,
+  "documentos_descargados": 2,
+  "coincidencias_detalle": {
+    "informatico": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 300/2026/03665; Órgano de Contratación: Coordinación General de la Alcaldía; Importe: 2995 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T15:31:20.240000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Ya3KTQYjVjPKglA50W1H/MLynsWN817WCdmfmQ7EvDjjg8eC7UekcZn1j0L4mbRfGm4%2B/gWexX9F9UgnO4lcMTVtz6qe/NnwoJPX%2BngKJ3aB0nvVKRzfe4rpHcnlPhSZ",
+      "origen": "feed",
+      "ruta_local": "expedientes\\300_2026_03665__20999982\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PCAP",
+      "nombre": "29498288-MemoriaJustificativadel-001001MJCM_OE.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=IiFahnPSChD4O1W5rFN%2BhiMTt0jj4QDxFQUQbBbDiSUVOB7UEqe8SyvviH%2B/soVmyjhGZvS3q7spm2NGhCgQwUiI5RzPZIPTQaCbnhm5Iyx45ClyWkoJ44mKM70IFcOu",
+      "origen": "feed",
+      "ruta_local": "expedientes\\300_2026_03665__20999982\\documentos\\02_PCAP_29498288-MemoriaJustificativadel-001001MJCM_OE.pdf",
+      "error": null
+    }
+  ]
+}

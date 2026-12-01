@@ -1,0 +1,65 @@
+{
+  "expediente": "18-26/AM-SE-16-24",
+  "organo_contratacion": "Rectorado de la Universidad de Huelva",
+  "titulo": "Composición de la edición digital del original Enseñia: Inteligencia Artificial Generativa en La Universidad En La Colección Manuel Siurot",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 800.0,
+  "importe_con_iva": 832.0,
+  "valor_estimado": 800.0,
+  "importe_filtrado": 800.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:20:43",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=V%2BSwyCTOFTsXhk1FZxEyvw%3D%3D",
+  "terminos_coincidentes": [
+    "inteligencia artificial",
+    "digital"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "79970000",
+    "79800000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009797",
+  "carpeta": "expedientes\\18-26_AM-SE-16-24__21009797",
+  "num_documentos": 2,
+  "documentos_descargados": 2,
+  "coincidencias_detalle": {
+    "inteligencia artificial": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 18-26/AM-SE-16-24; Órgano de Contratación: Rectorado de la Universidad de Huelva; Importe: 800 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:20:43.863000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=gX8EJkHAhJyYy0O8O/WtpuSaY6niIjS62aDjvsfce7Vi0OFI9bOsKrsrWax7fX9O/usgvfZSVlJ4%2BIwFqCpZBvwx0hHCHUfMXY7hK1nNcvU//q7NB2iMZvNyf0xrJmjt",
+      "origen": "feed",
+      "ruta_local": "expedientes\\18-26_AM-SE-16-24__21009797\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-5c69b18e-d149-470d-aa8d-3230df6cc6e6",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-5c69b18e-d149-470d-aa8d-3230df6cc6e6",
+      "origen": "feed",
+      "ruta_local": "expedientes\\18-26_AM-SE-16-24__21009797\\documentos\\02_GENERAL_2026-5c69b18e-d149-470d-aa8d-3230df6cc6e6.html",
+      "error": null
+    }
+  ]
+}

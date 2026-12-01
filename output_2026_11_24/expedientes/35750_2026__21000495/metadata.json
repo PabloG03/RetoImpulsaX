@@ -1,0 +1,47 @@
+{
+  "expediente": "35750/2026",
+  "organo_contratacion": "Alcaldía del Ayuntamiento de Arrecife",
+  "titulo": "Suministro de licencias de suite ofimática Microsoft 365",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 13720.14,
+  "importe_con_iva": 14680.55,
+  "valor_estimado": 13720.14,
+  "importe_filtrado": 13720.14,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:17:13",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jbWaa0DAe9MQyBAnWzHfCg%3D%3D",
+  "terminos_coincidentes": [
+    "licencias"
+  ],
+  "confianza": "baja",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21000495",
+  "carpeta": "expedientes\\35750_2026__21000495",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "licencias": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 35750/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Arrecife; Importe: 13720.14 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T13:17:13.103000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=RgnzEtpHGfOiFnViirRUFgkr0y9OLFGr3NaBPgsMP3YFNIX90WbI2lHh8oxGH4qV0OToBBlDEKRJ%2Bm7w2S7Y2%2Bx/wHjyBu8Rc3D45Gf4r5eCx2e6p7hqtlp2aFupgHMr",
+      "origen": "feed",
+      "ruta_local": "expedientes\\35750_2026__21000495\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

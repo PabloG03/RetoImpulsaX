@@ -1,0 +1,40 @@
+{
+  "expediente": "2.26/20830.5011/01",
+  "organo_contratacion": "ADIF Alta Velocidad - Presidencia",
+  "titulo": "Servicio de mejora de gestión de proyectos en Clarity PPM",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 14500.0,
+  "importe_con_iva": 17545.0,
+  "valor_estimado": 14500.0,
+  "importe_filtrado": 14500.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "16:30:34",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mWwtUGIaLGI7%2B9FIQYNjeQ%3D%3D",
+  "terminos_coincidentes": [
+    "CPV:72600000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72600000"
+  ],
+  "feed": "menores",
+  "id_interno": "20999935",
+  "carpeta": "expedientes\\2.26_20830.5011_01__20999935",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "CPV:72600000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2.26/20830.5011/01; Órgano de Contratación: ADIF Alta Velocidad - Presidencia; Importe: 14500 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T16:30:34.074000+01:00",
+  "documentos": []
+}

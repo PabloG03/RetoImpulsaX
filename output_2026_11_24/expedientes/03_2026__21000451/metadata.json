@@ -1,0 +1,45 @@
+{
+  "expediente": "03/2026",
+  "organo_contratacion": "Dirección del Organismo Estatal Inspección de Trabajo y Seguridad Social",
+  "titulo": "Formación en informática: curso aplicaciones openshift, formación power bi nivel 1 y 2 y formación redacción de prompts y usos prácticos para ia",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 12400.0,
+  "importe_con_iva": 12400.0,
+  "valor_estimado": null,
+  "importe_filtrado": 12400.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:24:58",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0uj356gAO85Whbmkna2nXQ%3D%3D",
+  "terminos_coincidentes": [
+    "informatica",
+    "aplicacion"
+  ],
+  "confianza": "media",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21000451",
+  "carpeta": "expedientes\\03_2026__21000451",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "informatica": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "aplicacion": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 03/2026; Órgano de Contratación: Dirección del Organismo Estatal Inspección de Trabajo y Seguridad Social; Importe: 12400 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T13:24:58.356000+01:00",
+  "documentos": []
+}

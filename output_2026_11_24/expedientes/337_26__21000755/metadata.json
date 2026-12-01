@@ -1,0 +1,47 @@
+{
+  "expediente": "337/26",
+  "organo_contratacion": "Junta de Gobierno del Ayuntamiento de Santander",
+  "titulo": "Digitalización de obras que forman parte del Fondo de la Biblioteca Menéndez Pelayo",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 14950.0,
+  "importe_con_iva": 18089.5,
+  "valor_estimado": 14950.0,
+  "importe_filtrado": 14950.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "12:25:38",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=x1rQEgxv7pE36J9Lctlsuw%3D%3D",
+  "terminos_coincidentes": [
+    "digitalizacion"
+  ],
+  "confianza": "media",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21000755",
+  "carpeta": "expedientes\\337_26__21000755",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "digitalizacion": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 337/26; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Santander; Importe: 14950 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T12:25:38.076000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=iTeFYAycSP9PuBR9mxaEKCVFRBpndYV5TE1Na1FWRZVkn5jSW/YITZrzbxQIySPQY8fMbezXW2MrYf5wPqio8XzdYswst2G4iMq6Hrf%2BdxZt/o8fNevwsujgRzaBbugn",
+      "origen": "feed",
+      "ruta_local": "expedientes\\337_26__21000755\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

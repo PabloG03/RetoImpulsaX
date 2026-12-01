@@ -1,0 +1,40 @@
+{
+  "expediente": "CONTM/2026/0000222413",
+  "organo_contratacion": "Viceconsejería de Cultura y Patrimonio Cultural del Gobierno de Canarias",
+  "titulo": "Suministro de un equipo informatico con las siguientes caracteristicas CPU Intel Core i9-14900K LGA1700 3,2GHz/6GHz 36Mb 5.65memoria Modulo Kingston DDR5 96Gb 6000MHz, tarjeta grafica GIGABYTE RTX5080  16Gb GDDR7 SSD Kingston FURY Renegade G5 2Tb M,2NVMe Window 11 microsoft office 2021 para la Oficina Provincial de Deposito Legal y Registro de la Propiedad Intelectual de SantaCruz de Tenerife.",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 5650.0,
+  "importe_con_iva": 6045.5,
+  "valor_estimado": null,
+  "importe_filtrado": 5650.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "12:14:45",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ixyScZD%2BWviIzo3LHNPGcQ%3D%3D",
+  "terminos_coincidentes": [
+    "informatico"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "30200000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000805",
+  "carpeta": "expedientes\\CONTM_2026_0000222413__21000805",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "informatico": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: CONTM/2026/0000222413; Órgano de Contratación: Viceconsejería de Cultura y Patrimonio Cultural del Gobierno de Canarias; Importe: 5650 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T12:14:45.098000+01:00",
+  "documentos": []
+}

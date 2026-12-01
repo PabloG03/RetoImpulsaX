@@ -1,0 +1,40 @@
+{
+  "expediente": "SA-2027-104",
+  "organo_contratacion": "Departament de Salut",
+  "titulo": "Subscripció del programa de control estadístic Celus per a la gestió automatitzada de les estadístiques d'ús dels recurs bibliogràfics contractats per la Biblioteca",
+  "estado": "ADJ",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 2000.0,
+  "importe_con_iva": null,
+  "valor_estimado": 2000.0,
+  "importe_filtrado": 2000.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "18:00:47",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contractaciopublica.cat/ca/detall-publicacio/2c4eabd4-7692-4c64-bc94-5d3390adf794/300949488",
+  "terminos_coincidentes": [
+    "CPV:48610000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "48610000"
+  ],
+  "feed": "agregadas",
+  "id_interno": "20997574",
+  "carpeta": "expedientes\\SA-2027-104__20997574",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "CPV:48610000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: SA-2027-104; Órgano de Contratación: Departament de Salut; Importe: 2000.00 EUR; Estado: Adjudicada",
+  "ultima_actualizacion_feed": "2026-11-24T18:00:47.845000+01:00",
+  "documentos": []
+}

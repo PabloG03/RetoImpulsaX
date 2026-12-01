@@ -1,0 +1,2051 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+    
+        
+<!DOCTYPE html>
+<html lang="gl">
+    <head>
+        <!--Server:server-dae-pcg-1a-->
+        <title>Detalle procedemento:&nbsp;829652 - Contratos P&uacute;blicos de Galicia</title>
+        <meta http-equiv="Content-Type" content="text/html;charset=ISO-8859-1"> 
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">        
+        <meta name="author" content="Xunta de Galicia">
+        <meta name="keywords" content="contratacion,p&uacute;blica,xunta,galicia,procedemento"/>
+        <meta name="description" content="Detalle do procedemento &nbsp;829652 do portal Contratos P&uacute;blicos de Galicia"/>
+        <meta name="apple-itunes-app" content="app-id=940006581"/>
+        <meta name="google-play-app" content="app-id=es.xunta.pcgmobil"/>        
+        <link rel="icon" href="img/iconos/ico.ico"> 
+        <meta name="theme-color" content="#0371B3"/>
+        
+        <!-- Bootstrap core JavaScript -->
+        <script type="text/javascript" src="js/jquery.min.js?v=20261027165040769"></script>
+        <script type="text/javascript" src="js/bootstrap.min.js?v=20261027165040769"></script>
+        <script type="text/javascript" src="js/js-spc/acciones.min.js?v=20261027165040769"></script>
+        <script type="text/javascript" src="js/js-spc/consultaConcurso.js?v=20261027165040769"></script>        
+        <script type="text/javascript" src="js/js-comun/xUtiles.min.js?v=20261027165040769"></script>
+        <script type="text/javascript" src="js/js-comun/Base64.js?v=20261027165040769"></script>
+
+        <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
+        <script type="text/javascript" src="js/ie10-viewport-bug-workaround.js?v=20261027165040769"></script>
+
+        <!-- Bootstrap core CSS -->
+        <link href="css/bootstrap.min.css?v=20261027165040769" rel="stylesheet">
+
+        <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
+        <link href="css/ie10-viewport-bug-workaround.css?v=20261027165040769" rel="stylesheet">
+
+        <!-- CSS Maqueta -->
+        <link href="css/estilo.min.css?v=20261027165040769" rel="stylesheet">
+        <link href="css/consulta.css?v=20261027165040769" rel="stylesheet">
+                
+        
+        <script type="text/javascript">
+
+            var il8n_inscripcion_correcta1   = 'Vostede inscribiuse no día';
+            var il8n_inscripcion_correcta2   = 'co enderezo';
+            var il8n_inscripcion_correcta3   = 'correctamente para a asistencia á mesa';
+            var il8n_inscripcion_correcta4   = 'do procedemento';
+            var il8n_inscripcion_correcta5   = 'Por favor, revise o correo electrónico, incluída a bandexa de spam e se non recibe confirmación volva a inscribirse por si algún dato non é correcto.';
+
+
+        </script>
+            
+            <!-- Google Tag Manager -->
+            <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+            new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+            })(window,document,'script','dataLayer','GTM-57WH892');</script>
+            <!-- End Google Tag Manager -->
+           
+         
+                                  
+                                            
+        <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+        <!--[if lt IE 9]>
+          <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+          <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+        <![endif]-->
+        
+        <!-- RECAPTCHA-->    
+        
+        
+        
+            <script src='https://www.google.com/recaptcha/api.js?render=6LdnJXwUAAAAAN78mPUQ3i6nwmvbHh0WPR9mcPGW'></script>
+            <script type="text/javascript" src="js/recaptchav3.js?v=20261027165040769"></script>        
+            <script>verify_dummy_action('6LdnJXwUAAAAAN78mPUQ3i6nwmvbHh0WPR9mcPGW', 'concurso');</script> 
+        
+    </head>
+    <body onload="loading()">
+         
+        <!-- Google Tag Manager (noscript) -->
+        <noscript><iframe title="Google TagManager" src="https://www.googletagmanager.com/ns.html?id=GTM-57WH892" 
+        height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+        <!-- End Google Tag Manager (noscript) -->
+
+        <script>
+            
+            $(document).ready(function(){
+                var inscripcionMesaVirtual = '';
+                
+                if(inscripcionMesaVirtual == 'true'){
+
+                    var errorInscripcion = '';
+                    var existeInscripcion = '';
+                    
+                    if(existeInscripcion == 'true'){
+                        cargaPestañaMesas();
+                    }                    
+                    if(errorInscripcion == 'true'){
+                        mesaVirtualERROR();
+                        console.log("error");
+                    }else{
+                        mesaVirtualOK("");
+                        console.log("ok");
+                    }
+                }
+            });
+            
+            var vload;
+            
+            function loading() {
+                vload = setTimeout(showPage, 100);
+            }
+
+            function showPage() {
+                $("#loader").addClass("hidden");
+                $("#wrapper").removeClass("hidden");
+            }
+            
+            
+            
+            function cargaPestañaMesas(){
+                // Declare all variables
+                 var i, tablinks;
+                 
+                 
+                tablinks = document.getElementsByClassName("titulo");
+                for (i = 0; i < tablinks.length; i++) {
+                  tablinks[i].className = tablinks[i].className.replace("active", "");
+                }
+                
+                tablinks = document.getElementsByClassName("tab-pane ");
+                for (i = 0; i < tablinks.length; i++) {
+                  tablinks[i].className = tablinks[i].className.replace("in active", "");
+                }
+                
+                document.getElementById("apertura-concurso").className += " active";  
+                document.getElementById("consulta-mesas").className += " in active";
+                
+            }
+        </script>
+        
+        <div id="loader"></div> 
+        
+        <div id="wrapper" class="animate-consulta hidden">            
+            
+            <main>
+                
+                <div>
+                    <form id="formDescargaG" name="formulario" action="./descargaG" method="post">
+                        <input type="hidden" name="T"  id="T"  value=""/>
+                        <input type="hidden" name="F"  id="F"  value=""/>
+                        <input type="hidden" name="V"  id="V"  value=""/>
+                        <input type="hidden" name="J"  id="J"  value=""/>
+                        <input type="hidden" name="L"  id="L"  value=""/>
+                        <input type="hidden" name="D"  id="D"  value=""/>
+                        <input type="hidden" name="K2" id="K2"  value=""/>
+                        <input type="hidden" name="DC" id="DC"  value=""/>
+                        <input type="hidden" name="DE" id="DE"  value=""/>
+                        <input type="hidden" name="DH" id="DH"  value=""/>
+                        <input type="hidden" name="ID" id="IDcontentG" value=""/>
+                        <input type="hidden" name="N"  id="NcontentG"  value=""/>
+                        <input type="hidden" name="M"  id="M" value=""/>        
+                        
+                        <input type="hidden" id="recaptchav3active" name="recaptchav3active" 
+                                       value="true" 
+                                       data-publickey="6LdnJXwUAAAAAN78mPUQ3i6nwmvbHh0WPR9mcPGW" 
+                                       data-action="concursofichero" />
+                        
+                        
+                            <input type="hidden" id="g-recaptcha-response" name="g-recaptcha-response" />
+                        
+                    </form>                
+                </div>
+            
+                
+
+
+
+
+
+
+
+
+<header class="main-header no-padding no-margin container-fluid">
+    <div class="hidden-xs">
+        <!-- hidden-xs: para monitores -->
+        <div class="page-max-width">
+            <div class="row no-gutter no-margin ">	      
+                <div class="col-sm-12 no-padding">
+                    <div id="selector-idiomas" class="inline">
+                        
+                        <span class="activo">Galego</span>	
+                        <span>|</span>	
+                        <a href="?lang=es&amp;cambioIdioma=true&amp;N=829652" lang='es'>Castellano</a>	
+                        
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div id="logos-cabeceira" class="row">	
+                <div class="col-sm-12 no-padding">
+                    <div id="logo-pcpg" class="inline">
+                        <h1>
+                            <a class="inline" href="portada.jsp?lang=gl">	            	            	
+                                <img  alt="Contratos P&uacute;blicos de Galicia" src="img/logos/logo_cpg.svg?v=20261027165040769" width="auto" height="auto" />	                                            
+                            </a>
+                        </h1>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div id="menu-main" class="row no-padding no-margin">
+            <div id="navegacion-principal" class="page-max-width">
+                <div class="collapse navbar-collapse no-padding">
+                    <nav class="navbar navbar-default no-padding no-margin">
+                        <ul class="nav-menu nav navbar-nav ">
+                            <li class="nav-item">	
+                                <a href="inicio.jsp?lang=gl" class="tooltip-cpg" data-toggle="tooltip" data-placement="bottom" title="Presentación do portal ">Presentación</a>
+                            </li>
+                            <li class="nav-item">	
+                                <a href="portada.jsp?lang=gl" class="tooltip-cpg" data-toggle="tooltip" data-placement="bottom" title="Consulta das publicacións">Publicacións</a>	                                                
+                            </li>
+                            <li class="nav-item">	
+                                <a href="consultaPerfil.jsp?lang=gl" class="tooltip-cpg" data-toggle="tooltip" data-placement="bottom" title="Perfil do contratante">Perfil do contratante</a>	                                                
+                            </li>
+                            <li class="dropdown nav-item">	
+                                <a aria-expanded="false" role="button" data-placement="top" title="Consulte a documentación asociada" class="doc-tooltip doc-dropdown tooltip-cpg" data-toggle="dropdown" href="#" onkeydown="if(event.key === 'Enter' || event.key === ' ') { this.click(); }">Documentación</a>	
+                                <ul role="menu" class="dropdown-menu">	
+                                    <li>	
+                                        <a role="menuitem" href="http://manual-licitacions.xunta.gal/" target="_blank" rel="noopener noreferrer">
+                                            Manual de licitacións
+                                        </a>	
+                                    </li>
+                                    <li>	
+                                        <a role="menuitem" href="http://ficheiros-web.xunta.gal/transparencia/documentos/guia_contratacion_pemes.pdf" target="_blank" rel="noopener noreferrer">	
+                                            Guía de contratación pública para PEMES
+                                        </a>	
+                                    </li>
+                                </ul>
+                            </li>
+                            <li id="menu-acceder" class="dropdown nav-item">
+                                <a aria-expanded="false" role="button" data-toggle="dropdown" class="dropdown-toggle" href="#" onkeydown="if(event.key === 'Enter' || event.key === ' ') { this.click(); }">Acceder</a>
+                                <ul role="menu" class="dropdown-menu dropdown-menu-right">	
+                                    <li>	
+                                        <a role="menuitem" class="tooltip-cpg" data-placement="left" data-toggle="tooltip" title="Servizo destinado ao sector público autonómico de Galicia" href="acceso.jsp?lang=gl">
+                                            Acceso de organismos (só sector público)
+                                        </a>	
+                                    </li>
+                                    <li>	
+                                        <a role="menuitem" class="tooltip-cpg" data-placement="left" data-toggle="tooltip" title="Servizo destinado ás persoas licitadoras" href="https://www.conselleriadefacenda.es/sicon">	
+                                            Servizo para persoas licitadoras
+                                        </a>	
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="navegacion-cabeceira" class="visible-xs">
+        <!-- visible-xs: para moviles -->
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#nav-principal">	
+                <span class="sr-only">Toggle navigation</span>	
+            </button>   
+            <div id="logo-pcpg-mv">
+                <h1>
+                    <a class="inline" href="portada.jsp?lang=gl">	            	            	
+                        <img alt="Contratos P&uacute;blicos de Galicia" src="img/logos/logo_cpg.svg?v=20261027165040769"  width="auto" height="auto">	            
+                    </a>
+                </h1>
+            </div>
+        </div>
+        <div id="nav-principal" class="collapse navbar-collapse">
+            <div class="idiomas row">
+                
+                <div class="col-xs-6 activo" >Galego</div>	
+                <div class="col-xs-6">
+                    <a href="?lang=es&amp;cambioIdioma=true&amp;N=829652" lang='es'>Castellano</a>
+                </div>
+                
+                
+            </div>
+            <ul class="nav navbar-nav utilidades">                                                
+                <li class="nav-item ">	
+                    <a href="inicio.jsp?lang=gl">Presentación</a>
+                </li>
+                <li class="nav-item ">	
+                    <a  href="portada.jsp?lang=gl">Publicacións</a>
+                </li>
+                <li class="nav-item ">	
+                    <a  href="consultaPerfil.jsp?lang=gl">Perfil do contratante</a>
+                </li>
+                <li class="nav-item dropdown">	
+                    <a class="dropdown-toggle" aria-expanded="false" role="button" data-toggle="dropdown" href="#" onkeydown="if(event.key === 'Enter' || event.key === ' ') { this.click(); }">Documentación</a>
+                    <ul role="menu" class="dropdown-menu">	
+                        <li>	
+                            <a role="menuitem" href="http://manual-licitacions.xunta.gal/" target="_blank" rel="noopener noreferrer">
+                                Manual de licitacións
+                            </a>	
+                        </li>
+                        <li>	
+                            <a role="menuitem" href="http://ficheiros-web.xunta.gal/transparencia/documentos/guia_contratacion_pemes.pdf" target="_blank" rel="noopener noreferrer">	
+                                Guía de contratación pública para PEMES
+                            </a>	
+                        </li>
+                    </ul>
+                </li>
+                <li id="menu-acceder-movil" class="nav-item dropdown"> 
+                    <a aria-expanded="false" role="button" data-toggle="dropdown" class="dropdown-toggle" href="#" onkeydown="if(event.key === 'Enter' || event.key === ' ') { this.click(); }">Acceder</a>
+                    <ul role="menu" class="dropdown-menu">	
+                        <li>	
+                            <a role="menuitem" href="acceso.jsp?lang=gl">
+                                Acceso de organismos (só sector público)
+                            </a>	
+                        </li>
+                        <li>	
+                            <a role="menuitem" href="instrucciones.jsp?lang=gl">	
+                                Servizo para persoas licitadoras
+                            </a>	
+                        </li>
+                    </ul>
+                </li>                                                
+            </ul>   
+
+        </div>
+    </div>
+    <div id="header-overflow" class="visible-xs"></div> 
+</header>
+              
+
+<div class="alert alert-danger text-center" style="margin:0;background-color: #a00;border-color:#700;border-radius:0">
+    <a data-toggle="collapse" href="#superaviso" style="color:#fff">
+        <em class="glyphicon glyphicon-bullhorn"></em>
+        &nbsp;
+        
+        AVISO IMPORTANTE: SUPLANTACIÓN DE PERSONALIDADE NA XESTIÓN DAS GARANTÍAS DEFINITIVAS
+        
+        
+    </a>
+    <div class="page-max-width collapse row text-left" id="superaviso" style="color:#fff">
+        <hr />
+        <div class="col-xs-1">&nbsp;</div>
+        <div class="col-xs-9">
+            
+        <div style="text-align: justify;">  Foron detectados intentos de suplantación de identidade dos poderes adxudicadores usuarios da Plataforma de contratación do sector público (PLACSP,) na cal se publican, por interconexión, os contratos do sector público galego de Contratos públicos de Galicia.<br><br> O proceder dos estafadores é sempre o mesmo:<br><br> Unha vez que se publica a identidade do futuro adxudicatario da licitación, envían un correo electrónico desde unha conta simulada que se fai pasar pola Plataforma de Contratación do sector público (PLACSP) para solicitar a constitución da fianza definitiva correspondente á licitación de que se vai ser adxudicatario. Para isto sempre facilitan un número de conta dunha entidade bancaria situada no estranxeiro.<br><br>Por tanto, pídese a máxima atención aos licitadores propostos como adxudicatarios e proporciónanse as seguintes recomendacións:<br><br><div style="margin-left:40px;">1- Desconfíen de toda comunicación recibida polas canles non habituais de comunicación.</div><br><div style="margin-left:40px;">2- Comproben os dominios (xxxxxx@domino) desde os cales reciben os correos electrónicos e que estes corresponden cos dos poderes adxudicadores con que se licitou.</div><br><div style="margin-left:40px;">3- En caso de recibir documentos electrónicos (formato PDF) pode verificar a autenticidade dos mesmos, mediante o código de verificación electrónica do que dispoñen os documentos.</div><br><div style="margin-left:40px;">4- Eviten presentar garantías mediante transferencia bancaria, dado que é a forma que teñen os estafadores de realizar a estafa.</div><br><div style="margin-left:40px;">5- En caso de dúbida, no expediente publicado en Contratos públicos de Galicia (CPG) dispoñen dun teléfono e correo electrónico dos xestores do órgano de contratación na epígrafe CONTACTO, que encontrarán na esquina superior dereita da páxina coa información especifica do procedemento. Nese teléfono ou correo poderán verificar a autenticidade de calquera comunicación.</div><br>En caso de coñecer algunha actuación deste tipo, debe pórse en coñecemento desta plataforma (enderezo de correo:  Plataformacontrataciongalicia@xunta.gal) para a súa persecución.</div>
+        
+        
+        </div>
+        <div class="col-xs-1">
+            <button type="button" class="btn btn-link" style="color:#fff" data-toggle="collapse" data-target="#superaviso">
+                <em class="glyphicon glyphicon-remove"></em>
+            </button>
+        </div>
+    </div>
+</div>
+
+
+                <div class="page-max-width migas">
+                    <div class="row vertical-align">
+                        <div class="col-md-10 col-xs-8">
+                            <ol class="breadcrumb margin-bottom-0 padding-left-0">
+                                <li>
+                                    <a data-placement="bottom" data-toggle="tooltip" class="no-underline breadcum-home-link tooltip-cpg" title="Consulta das publicacións" href="https://www.contratosdegalicia.gal/portada.jsp?lang=gl">
+                                        Inicio
+                                    </a>
+                                </li>
+                                <li><a href="javascript:volver(700);">Resultado licitacións</a></li>
+                                  
+                                                            
+                                   <li class="active">ID publicación: 829652</li>
+                                   
+                            </ol>
+                        </div>
+                        <div class="col-md-2 col-xs-4 text-right"> 
+                            <button type="button" class="btn btn-link" onclick="javascript:volver(700);">
+                                <span class="glyphicon glyphicon-circle-arrow-left"></span>
+                                Volver
+                            </button> 
+                        </div>
+                    </div>
+                </div>
+
+                <section id="consulta" class="page-max-width consulta">
+                    
+                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<form name='formOculto' id='formOculto' method='post' action="#">
+    <input type="hidden" id="OR"        name="OR"        value='215'/> 
+    <input type="hidden" id="lang"      name="lang"      value='gl'/>  
+    <input type="hidden" id="N"         name="N"         value=''/>  
+    <input type="hidden" id="ID"        name="ID"        value='700'/>  
+    <input type="hidden" id="S"         name="S"         value='C'/>  
+</form>
+
+<div id="consulta-datos-xerais">
+    <div class="container-fluid">
+        <div class="box-pcpg" >
+            <div class="row" >
+                <div class="titulo" id="objeto">        
+                    <div class="col-md-6 texto-masLargoQuelaCaja">
+                        <h2>
+                            Información do procedemento
+                        </h2>   
+                    </div>
+                    <div class="col-md-6 text-right">
+                        <p>
+                            Estado do procedemento:
+                            
+                                <em>En curso </em>
+                            
+                            
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <script type="text/javascript">
+
+                // Constantes de aplicación
+                var mantoUrlContratacion = 'https://www.contratosdegalicia.gal/';
+                
+            </script> 
+            <div class="row">            
+                <div class="col-md-8 col-sm-7 organismo">
+                    <div class="logo-texto">
+                        
+                            <a data-toggle="tooltip" data-placement="right" title="Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA)" class="banner tooltip-cpg" href="javascript:consultaOrganismo()" ><img alt="Logo" class="logoOrganismo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAA3CAYAAADjepTHAAAAxXpUWHRSYXcgcHJvZmlsZSB0eXBlIGV4aWYAAHjabVBbDsMgDPvnFDtCXoVwHLp20m6w489AKpVplnBCDCYknZ/3Kz06hC3ZVjzXnAmwalUaEqeJNpjJBl/g4KWetIQsKCmizq3nuHXVebEhbsi2m5E/Q9hXoVr4+49RPKS9I0FyhFENI5UpcBi0+S3K1cv9C/tJK3yu1Mnr6KWbTe1nbwXTOza8oyKnshJYporYFydtEASMZnGQVUelgFU9OsFA/s3pQvoC7rdZKakRYI8AAAGEaUNDUElDQyBwcm9maWxlAAB4nH2RO0jDUBSG/6ZKRSsOdhBxyFCdLIqKOJYqFsFCaSu06mBy0xc0aUhSXBwF14KDj8Wqg4uzrg6ugiD4AHFzc1J0kRLPTQotYjxwuB//Pf/h3HMBoVFhqtk1CaiaZaTiMTGbWxUDrwjCR9mHCYmZeiK9mIFnfN1TLcVdhPfyrvsz+pW8yQCfSBxlumERbxDPblo6533iECtJCvE58bhBAxI/cl12+Y1z0WGB9wwZmdQ8cYhYLHaw3MGsZKjEM8RhRdWov5B1WeG8xVmt1FhrTv7CYF5bSXOdcgRxLCGBJETIqKGMCixE6NRIMZGi+5iHf9jxJ8klk6sMRo4FVKFCcvzgf/B7t2ZhesrtFIwB3S+2/TEKBHaBZt22v49tu3kC+J+BK63trzaAuU/S620tfAQMbAMX121N3gMud4ChJ10yJEfyUwqFAvB+Rt+UAwZvgd41d2+te5w+ABna1fINcHAIjBWp97rHu3s69/ZvTWt/P1vqcp6q98mDAAAPnGlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNC40LjAtRXhpdjIiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6aXB0Y0V4dD0iaHR0cDovL2lwdGMub3JnL3N0ZC9JcHRjNHhtcEV4dC8yMDA4LTAyLTI5LyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgIHhtbG5zOnBsdXM9Imh0dHA6Ly9ucy51c2VwbHVzLm9yZy9sZGYveG1wLzEuMC8iCiAgICB4bWxuczpHSU1QPSJodHRwOi8vd3d3LmdpbXAub3JnL3htcC8iCiAgICB4bWxuczpkYz0iaHR0cDovL3B1cmwub3JnL2RjL2VsZW1lbnRzLzEuMS8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgeG1wTU06RG9jdW1lbnRJRD0iZ2ltcDpkb2NpZDpnaW1wOmM0N2FhODFjLWIzMmUtNGEwNC1iYmJjLTkyYzk1ODZlOWFlNiIKICAgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDoxNGMyMDFjMS1kZDBkLTQ5ZTYtYjYwMS0xZjY3YzdhMzUyNWEiCiAgIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDpkOTljMGEwZi1lNzFhLTRiZDAtYWNiZS0wZjg3ZjQ5ZDA0ODAiCiAgIEdJTVA6QVBJPSIyLjAiCiAgIEdJTVA6UGxhdGZvcm09IldpbmRvd3MiCiAgIEdJTVA6VGltZVN0YW1wPSIxNjM4MzYxMDYxNzM0Mzg5IgogICBHSU1QOlZlcnNpb249IjIuMTAuMjIiCiAgIGRjOkZvcm1hdD0iaW1hZ2UvcG5nIgogICB0aWZmOk9yaWVudGF0aW9uPSIxIgogICB4bXA6Q3JlYXRvclRvb2w9IkdJTVAgMi4xMCI+CiAgIDxpcHRjRXh0OkxvY2F0aW9uQ3JlYXRlZD4KICAgIDxyZGY6QmFnLz4KICAgPC9pcHRjRXh0OkxvY2F0aW9uQ3JlYXRlZD4KICAgPGlwdGNFeHQ6TG9jYXRpb25TaG93bj4KICAgIDxyZGY6QmFnLz4KICAgPC9pcHRjRXh0OkxvY2F0aW9uU2hvd24+CiAgIDxpcHRjRXh0OkFydHdvcmtPck9iamVjdD4KICAgIDxyZGY6QmFnLz4KICAgPC9pcHRjRXh0OkFydHdvcmtPck9iamVjdD4KICAgPGlwdGNFeHQ6UmVnaXN0cnlJZD4KICAgIDxyZGY6QmFnLz4KICAgPC9pcHRjRXh0OlJlZ2lzdHJ5SWQ+CiAgIDx4bXBNTTpIaXN0b3J5PgogICAgPHJkZjpTZXE+CiAgICAgPHJkZjpsaQogICAgICBzdEV2dDphY3Rpb249InNhdmVkIgogICAgICBzdEV2dDpjaGFuZ2VkPSIvIgogICAgICBzdEV2dDppbnN0YW5jZUlEPSJ4bXAuaWlkOmUyNjAwMGVlLWExNmEtNGEyZS04YTg0LTRkNGMwMzQ1MjQ1OSIKICAgICAgc3RFdnQ6c29mdHdhcmVBZ2VudD0iR2ltcCAyLjEwIChXaW5kb3dzKSIKICAgICAgc3RFdnQ6d2hlbj0iMjAyMS0xMi0wMVQxMzoxNzo0MSIvPgogICAgPC9yZGY6U2VxPgogICA8L3htcE1NOkhpc3Rvcnk+CiAgIDxwbHVzOkltYWdlU3VwcGxpZXI+CiAgICA8cmRmOlNlcS8+CiAgIDwvcGx1czpJbWFnZVN1cHBsaWVyPgogICA8cGx1czpJbWFnZUNyZWF0b3I+CiAgICA8cmRmOlNlcS8+CiAgIDwvcGx1czpJbWFnZUNyZWF0b3I+CiAgIDxwbHVzOkNvcHlyaWdodE93bmVyPgogICAgPHJkZjpTZXEvPgogICA8L3BsdXM6Q29weXJpZ2h0T3duZXI+CiAgIDxwbHVzOkxpY2Vuc29yPgogICAgPHJkZjpTZXEvPgogICA8L3BsdXM6TGljZW5zb3I+CiAgPC9yZGY6RGVzY3JpcHRpb24+CiA8L3JkZjpSREY+CjwveDp4bXBtZXRhPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAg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"/></a>
+                            <a class="logo-texto-aclaracion" href="javascript:consultaOrganismo()" >Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA)</a>
+                        
+                    </div>                
+                </div>
+                <div class="col-md-4 col-sm-5 enlaces text-right">
+                    <div class="hidden-xs">
+                                                    
+                            <button type="button" data-placement="bottom" class="btn btn-popover btn-sm button_popover_tooltip tooltip-cpg" tooltip-title="Datos de contacto do procedemento" 
+                                popover-title="Datos de contacto do procedemento"  popover-content="#popover-content-contacto">
+                                <span class="glyphicon glyphicon-map-marker"></span>
+                                Contacto
+                            </button>
+                            <div id="popover-content-contacto" class="hidden">
+                                <div class="input-group">
+                                    <span class="input-group-addon">
+                                        <span class="glyphicon glyphicon-phone-alt"></span>
+                                        Teléfono
+                                    </span>
+                                    <div class="form-control">
+                                        <a href="#"> &nbsp; 981545285   </a>
+                                    </div>
+                                </div>
+
+                                <div class="input-group">
+                                    <span class="input-group-addon">
+                                        <span class="glyphicon glyphicon-envelope"></span> Correo electrónico
+                                    </span>
+                                    <div class="form-control">
+                                        <small>
+                                             &nbsp;<a href='mailto:
+consultas-licitacions.amtega@xunta.gal                                                              ?Subject=PCPG: 
+Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA) (ID: 829652)'>
+consultas-licitacions.amtega@xunta.gal                                                              </a>
+
+                                        </small>
+                                    </div>
+                                </div>
+                            </div>
+                        
+                        <button type="button" data-placement="bottom" data-placement="bottom" class="btn btn-popover btn-sm button_popover_tooltip tooltip-cpg" tooltip-title="Enderezo electrónico do procedemento" 
+                        popover-title="Enderezo electrónico do procedemento" popover-content="#popover-content-enlace">
+                            <span class=" glyphicon glyphicon-new-window"></span>
+                            Ligazón
+                        </button>
+                        <div id="popover-content-enlace" class="hidden">
+                            <div class="input-group">
+                                <span class="input-group-addon" >
+                                    <span class="glyphicon glyphicon-link"></span>
+                                </span>
+                                <div class="form-control link">
+                                    <small>
+                                        
+                                        
+                                            <a href="https://www.contratosdegalicia.gal/licitacion?N=829652">https://www.contratosdegalicia.gal/licitacion?N=829652</a>
+                                        
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                        <a data-toggle="tooltip" data-placement="bottom" title="RSS do procedemento" href="https://www.contratosdegalicia.gal/rss/concurso-829652.rss" target="_blank"  class="btn btn-popover btn-sm tooltip-cpg" role="button">
+                            <span class="glyphicon glyphicon-bullhorn"></span>
+                            RSS
+                        </a>
+                    </div>
+                    <div id="info-cotratante-collapse" class="visible-xs">
+                        <span class="panel">
+                            <button type="button" class="btn btn-popover btn-sm button_popover_tooltip tooltip-cpg"  
+                                    data-toggle="collapse" data-target="#collapse-content-contacto" data-parent="#info-cotratante-collapse" >
+                                <span class="glyphicon glyphicon-map-marker"></span>
+                                Contacto
+                            </button>
+                        </span>
+                        <span class="panel">
+                            <button type="button" class="btn btn-popover btn-sm button_popover_tooltip tooltip-cpg"
+                                    data-toggle="collapse" data-target="#collapse-content-enlace" data-parent="#info-cotratante-collapse">
+                                <span class=" glyphicon glyphicon-new-window"></span>
+                                Web
+                            </button>
+                        </span>
+                        <a data-toggle="tooltip" data-placement="bottom" title="RSS do procedemento" href="https://www.contratosdegalicia.gal/rss/concurso-829652.rss" target="_blank" class="btn btn-popover btn-sm tooltip-cpg" role="button">
+                            <span class="glyphicon glyphicon-bullhorn"></span>
+                            RSS
+                        </a> 
+                        <div class="panel">
+                            <div id="collapse-content-contacto" class="collapse">
+                                <div class="info-contratante">                                     
+                                    <div class="input-group">
+                                        <span class="input-group-addon">
+                                            <span class="glyphicon glyphicon-phone-alt"></span> Teléfono
+                                        </span>
+                                        <div class="form-control">
+                                             &nbsp; 981545285   
+                                        </div>
+                                    </div>
+                                    <div class="input-group">
+                                        <span class="input-group-addon">
+                                            <span class="glyphicon glyphicon-envelope"></span>
+                                        </span>
+                                        <div class="form-control">
+                                             &nbsp;<a href='mailto:
+consultas-licitacions.amtega@xunta.gal                                                              ?Subject=PCPG: 
+Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA) (ID: 829652)'>
+consultas-licitacions.amtega@xunta.gal                                                              </a>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="panel">
+                            <div id="collapse-content-enlace" class="collapse">
+                                <div class="info-contratante">
+                                    <div class="input-group">
+                                        <span class="input-group-addon" >
+                                            <span class="glyphicon glyphicon-link"></span>
+                                        </span>
+                                        <div class="form-control link">
+                                            <small>
+                                                <a href="https://www.contratosdegalicia.gal/licitacion?N=829652">https://www.contratosdegalicia.gal/licitacion?N=829652</a>
+                                            </small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div> 
+                        </div>
+                    </div>
+                </div>    
+            </div>                    
+            
+                <div class="col-md-12 col-sm-12 ">
+                    <div>
+                        <div class="infoReferencia">
+                            <dl>
+                                <dt>Referencia</dt>
+                                <dd style="font-family: Verdana;font-size: 12px;color: #000;">AMT-2027-0009</dd>                            
+                            </dl>
+                        </div>
+                    </div>
+                </div>
+             
+            <div class="row">
+                <div class="row infoConcurso">             
+                    
+
+                        <div class="col-md-12 col-sm-12">
+                            <dl>
+                                <dt>Obxecto</dt>
+                                <dd>AMT-2027-0009: Contratación da subministración das subscricións do software comercial para a textualización e o ditado Invox no Instituto de Medicina Legal de Galicia</dd>                            
+                            </dl>
+                        </div>
+                            
+                        <div class="col-md-3 col-sm-4">
+                            <dl>            
+                                <dt>Tipo de tramitación</dt>
+                                <dd>Ordinaria</dd>        
+                            </dl>
+                        </div>      
+
+                        <div class="col-md-3 col-sm-4">
+                            <dl>
+                                <dt>Tipo de procedemento</dt>
+                                <dd>Aberto simplificado abreviado</dd>
+                            </dl>
+                        </div>
+                            
+
+                        <div class="col-md-3 col-sm-4">
+                            <dl>
+                                <dt>Tipo de contrato</dt>
+                                <dd>Subministracións</dd>
+                            </dl>
+                        </div>
+                        
+                        <div class="col-md-3 col-sm-4">
+                            <dl>
+                                <dt>Tipo de contrato(réxime xurídico)</dt>
+                                <dd>Administrativo</dd>
+                            </dl>
+                        </div>
+                            
+                        <div class="col-md-3 col-sm-4"> 
+                            
+                                <dl>
+                                    <dt>Orzamento base de licitación</dt>
+                                    <dd>
+                                        29.040,00
+                                        
+                                        
+                                            con IVE
+                                        
+                                    </dd>
+                                </dl>
+                                        
+                        </div> 
+                                                       
+                        <div class="col-md-3 col-sm-4">
+                            <dl>
+                                <dt>Nº lotes</dt>
+                                <dd>
+                                    _
+                                    
+                                </dd>
+                            </dl>
+                        </div>   
+                       
+                        <div class="col-md-3 col-sm-4">
+                            <dl>            
+                                <dt>Valor estimado</dt>
+                                
+                                    <dd>24.000,00 sen IVE</dd>        
+                                  
+                                  
+
+                            </dl>
+                        </div>  
+                          
+                            
+                            <div class="col-md-3 col-sm-4">
+                                <dl>
+                                    <dt>Sistema de contratación</dt>
+                                        
+                                        
+                                        <dd>Non aplica                                                  </dd>
+                                                                
+                                </dl>
+                            </div>
+                        
+
+                        
+                         
+                        
+
+                          
+                    
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+                                            
+<!-- Modal -->
+<div class="modal fade" tabindex="-1" id="ventanaModalLotes" role="dialog">
+    <div class="modal-dialog modal-lg">
+        <!-- Modal content-->
+        <div class="modal-content">  
+            <div class="modal-header modal-header-primary">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true" class="white-text">x</span>
+                </button>
+                <div class="titulo-modal">Relación de lotes</div>                
+            </div>            
+            <div class="modal-body">                                                                                                                                           
+                <div class="row">
+                    <div clas="table-responsive">
+                        <table class="table table-hover" aria-describedby="titulo-modal">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Lote</th>
+                                    <th scope="col">Descrición</th>
+                                    <th scope="col">Valor estimado</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="row">   
+                    <em class="glyphicon glyphicon-menu-hamburger"></em>                         
+                    <span>ID publicación: 829652</span>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Pechar</button>
+            </div>    
+        </div>
+    </div>
+</div>     
+
+<!-- Modal -->
+<div class="modal fade" tabindex="-1" id="ventanaModalRecursos" role="dialog">
+    <div class="modal-dialog modal-lg">
+        <!-- Modal content-->
+        <div class="modal-content">  
+            <div class="modal-header modal-header-primary">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true" class="white-text">x</span>
+                </button>
+                <div class="titulo-modal">Datos dos recursos presentados</div>                
+            </div>            
+            <div class="modal-body">                                                                                                                                           
+                <div class="row">
+                    <div clas="table-responsive">
+                        <table class="table table-hover" aria-describedby="titulo-modal">
+                            <thead>
+                                <tr>
+                                    
+                                    <th scope="col">Data de presentación</th>
+                                    <th scope="col">Data de resolución do recurso</th>
+                                    <th scope="col">Observacións</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="row">   
+                    <em class="glyphicon glyphicon-menu-hamburger"></em>                         
+                    <span>ID publicación: 829652</span>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal">Pechar</button>
+            </div>    
+        </div>
+    </div>
+</div>      
+                                    
+<div class="modal fade" tabindex="-1" id="ventanaModalAcuerdo" role="dialog">
+    <div class="modal-dialog">        
+        <div class="modal-content">
+            <div class="modal-header modal-header-primary">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true" class="white-text">x</span>
+                </button>
+                <div class="titulo-modal">Datos do acordo marco</div>                
+            </div>
+            <div class="modal-body">                                                                                                                                           
+                <div class="row">
+                    <dl>
+                        <dt>Enderezo do acordo marco: </dt>
+                        <dd>
+                            
+                        </dd>
+                    </dl>
+                </div>
+                <div class="row">
+                    <dl>
+                        <dt>Obxecto</dt>
+                        <dd>
+                            
+                        </dd>
+                    </dl>
+                </div>
+                <div class="row">
+                    <dl>
+                        <dt>Operadores</dt>
+                        <dd>
+                            0
+                        </dd>
+                    </dl>
+                </div>
+                <div class="row">
+                    <dl>
+                        <dt>Máximo</dt>
+                        <dd>
+                            
+                             
+                                Non
+                            
+                        </dd>
+                    </dl>
+                </div>
+                <div class="row">
+                    <dl>
+                        <dt>Prazo execución acordo marco</dt>
+                        <dd>
+                            0
+                            Ano(s)
+                            0Meses
+                        </dd>
+                    </dl>
+                </div>
+                <div class="row">   
+                    <span class="glyphicon glyphicon-menu-hamburger"></span>                         
+                    <span>ID publicación: 829652</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>               
+                
+<div class="modal fade" tabindex="-1" id="ventanaModalDerivados" role="dialog">
+    <div class="modal-dialog">        
+        <div class="modal-content">
+            <div class="modal-header modal-header-primary">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true" class="white-text">x</span>
+                </button>
+                <div class="titulo-modal">Derivados do acordo marco</div>                
+            </div>
+            <div class="modal-body">                                                                                                                                           
+                <div class="row">
+                    <dl>
+                        <dt>Enderezo do acordo marco: </dt>
+                        <dd>
+                            <a target="_blank" href="https://www.contratosdegalicia.gal/licitacion?N=829652">
+                                https://www.contratosdegalicia.gal/licitacion?N=829652
+                            </a>
+                        </dd>
+                    </dl>
+                </div>
+                <div class="row">
+                    <dl>
+                        <dt>Enderezos dos derivados do acordo marco: </dt>
+                        <dd>
+                            
+                                Por agora, non existen derivados deste acordo marco.
+                            
+                            <ul>
+                            
+                            </ul>
+                        </dd>
+                    </dl>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>     
+                        
+<div class="modal fade" tabindex="-1" id="ventanaModalDerivadosSd" role="dialog">
+    <div class="modal-dialog">        
+        <div class="modal-content">
+            <div class="modal-header modal-header-primary">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true" class="white-text">x</span>
+                </button>
+                <div class="titulo-modal">Derivados do sistema dinámico</div>                
+            </div>
+            <div class="modal-body">                                                                                                                                           
+                <div class="row">
+                    <dl>
+                        <dt>Enderezo do sistema dinámico: </dt>
+                        <dd>
+                            <a target="_blank" href="https://www.contratosdegalicia.gal/licitacion?N=829652">
+                                https://www.contratosdegalicia.gal/licitacion?N=829652
+                            </a>
+                        </dd>
+                    </dl>
+                </div>
+                <div class="row">
+                    <dl>
+                        <dt>Enderezos dos derivados do sistema dinámico: </dt>
+                        <dd>
+                            
+                                Por agora, non existen derivados deste sistema dinámico.
+                            
+                            <ul>
+                            
+                            </ul>
+                        </dd>
+                    </dl>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>   
+                        
+                        
+<div class="modal fade" tabindex="-1" id="ventanaModalSd" role="dialog">
+    <div class="modal-dialog">        
+        <div class="modal-content">
+            <div class="modal-header modal-header-primary">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true" class="white-text">x</span>
+                </button>
+                <div class="titulo-modal">Datos do sistema dinámico</div>                
+            </div>
+            <div class="modal-body">                                                                                                                                           
+                <div class="row">
+                    <dl>
+                        <dt>Enderezo do sistema dinámico: </dt>
+                        <dd>
+                            
+                        </dd>
+                    </dl>
+                </div>
+                <div class="row">
+                    <dl>
+                        <dt>Obxecto</dt>
+                        <dd>
+                            
+                        </dd>
+                    </dl>
+                </div>
+                <div class="row">
+                    <dl>
+                        <dt>Operadores</dt>
+                        <dd>
+                            0
+                        </dd>
+                    </dl>
+                </div>
+                <div class="row">
+                    <dl>
+                        <dt>Prazo execución sistema dinámico</dt>
+                        <dd>
+                            0
+                            Ano(s)
+                            0Meses
+                        </dd>
+                    </dl>
+                </div>
+                <div class="row">   
+                    <span class="glyphicon glyphicon-menu-hamburger"></span>                         
+                    <span>ID publicación: 829652</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>        
+
+                    <div class="container-fluid">
+                        <div id="consultaTabs" class="row">
+                            <!-- Nav tabs -->
+                            <ul class="nav nav-tabs">
+                               
+                                <li class="titulo active"><a href="#consulta-datos" data-toggle="tab">Datos xerais</a></li>
+
+                                <li class="titulo"><a href="#consulta-datos-economicos" data-toggle="tab">Datos económicos</a></li>
+                                
+                                
+                                    <li class="titulo" ><a href="#consulta-documentos" data-toggle="tab">Documentos</a></li>
+                                 
+                                
+                                
+                                <input type="hidden" id="numMesas"  value='0'/> 
+                                <input type="hidden" id="hayFicherosMesaWS"  value='false'/> 
+                                <input type="hidden" id="tipoContratoEmergencia"  value='10'/> 
+                                    
+                                
+                                
+                                    <li class="titulo disabled" id="apertura-concurso"><a href="#consulta-mesas" data-toggle="tooltip" class="tooltip-cpg" title="Mesas de contratación">Mesas</a></li>
+                                
+                                    
+                                
+                                    <li class="titulo disabled"><a href="#consulta-resolucion">Resolución</a></li>
+                                
+                                    
+                                
+                                    <li class="titulo disabled"><a href="#consulta-formalizacion">Formalización</a></li>
+                                
+                                
+                                
+                                    <li class="titulo disabled"><a href="#consulta-execucion">Execución</a></li>
+                                
+
+                                <li class="titulo"><a href="#consulta-historico" data-toggle="tab">Histórico</a></li>
+                            </ul>
+
+                            <div class="tab-content">
+
+                                
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="tab-pane fade in active" id="consulta-datos">
+    <section class="info" id="panel-info">
+        
+            <div class="panel panel-pcpg">
+                <div class="panel-heading">                                        
+                    <div class="panel-title pcpg-fg-color">
+                        Información adicional 
+                    </div>                
+                </div>
+                <div class="panel-body">
+                    <div class="container-fluid">
+                        <div class="row">
+                            
+                                <div class="col-md-12 col-sm-12">
+                                    <dl class="dl-horizontal">
+                                        <dt class="detalleReestructuracion">Directivas aplicadas:</dt>
+                                        <dd>2014/24/EU Contratación</dd>
+                                    </dl>
+                                </div>
+                             
+                            
+                                <div class="col-md-6 col-sm-6">
+                                    <dl class="dl-horizontal">        
+                                        <dt class="detalleReestructuracion" data-toggle="tooltip" title="" data-original-title="Contratos Suxeitos a Regulación Armonizada">Contrato SARA:</dt>
+
+                                        
+                                         
+                                            <dd><span class="glyphicon glyphicon-unchecked" data-toggle="tooltip" title="" data-original-title="Non"></span></dd> 
+                                          
+                                         
+                                    </dl>                                  
+                                </div>
+                             
+                                    
+                                <div class="col-md-6 col-sm-6">
+                                    <dl class="dl-horizontal">                 
+                                        <dt class="detalleReestructuracion">Contratación centralizada :</dt>
+
+                                        
+                                                                           
+                                            <dd><span class="glyphicon glyphicon-unchecked" data-toggle="tooltip" title="" data-original-title="Non"></span></dd> 
+                                          
+                                          
+                                    </dl>
+                                </div>
+                            
+                             
+
+                            <div class="col-md-6 col-sm-6">
+                                <dl class="dl-horizontal">       
+                                    <dt class="detalleReestructuracion">Lei nacional de aplicación:</dt>
+                                    <dd>Lei 9/2017</dd>
+                                </dl>
+                            </div>
+
+                            <div class="col-md-6 col-sm-6">
+                                <dl class="dl-horizontal">   
+                                    <dt class="detalleReestructuracion">Contrato mixto:</dt>
+                                    
+                                                                       
+                                        <dd><span class="glyphicon glyphicon-unchecked" data-toggle="tooltip" title="" data-original-title="Non"></span></dd>
+                                      
+                                    
+                                </dl> 
+                            </div>     
+
+                            <div class="col-md-6 col-sm-6">
+                                <dl class="dl-horizontal">          
+                                    <dt class="detalleReestructuracion">Subasta electrónica:</dt>
+                                    
+                                                                       
+                                        <dd><span class="glyphicon glyphicon-unchecked" data-toggle="tooltip" title="" data-original-title="Non"></span></dd>
+                                      
+                                    
+                                </dl>
+                            </div>
+                            
+                                <div class="col-md-6 col-sm-6">
+                                    <dl class="dl-horizontal">          
+                                        
+                                        
+                                            
+                                                <dt class="detalleReestructuracion">Compra pública estratéxica:</dt>
+                                                <dd>Motívase a excepción</dd>    
+                                            
+                                            
+                                                   
+                                    </dl>
+                                </div>
+                            
+                             
+                             
+                            
+                                <div class="col-md-6 col-sm-6">
+                                    <dl class="dl-horizontal">        
+                                        <dt class="detalleReestructuracion">Nº mínimo de licitadores:</dt>
+                                        <dd>0</dd>                                  
+                                    </dl>  
+                                </div>
+                             
+                             
+                            
+                                <div class="col-md-12 col-sm-12">
+                                    <dl class="dl-horizontal">        
+                                    <dt class="detalleReestructuracion">Requisitos participación:</dt>
+                                    <dd>Non</dd>
+                                </div>
+                            
+                            
+                            
+                        </div> 
+                    </div>
+                </div>
+            </div>
+                                
+            <div class="modal fade" tabindex="-1" id="ventanaModalAnuncioPrevio" role="dialog">
+                <div class="modal-dialog">        
+                    <div class="modal-content">
+                        <div class="modal-header modal-header-primary">
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                <span aria-hidden="true" class="white-text">x</span>
+                            </button>
+                            <div class="titulo-modal">Datos do anuncio previo do que deriva</div>                
+                        </div>
+                        <div class="modal-body">                                                                                                                                           
+                            <div class="row">
+                                <dl>
+                                    <dt>Enderezo do anuncio previo: </dt>
+                                    <dd>
+                                        <a target="_blank" href="https://www.contratosdegalicia.gal/resultadoAnuncios.jsp?N=null">
+                                            https://www.contratosdegalicia.gal/resultadoAnuncios.jsp?N=null
+                                        </a>
+                                    </dd>
+                                </dl>
+                            </div>
+                            <div class="row">   
+                                <em class="glyphicon glyphicon-menu-hamburger"></em>                         
+                                <span>ID publicación: null</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>                      
+                       
+
+        <div class="panel panel-pcpg">
+            <div class="panel-heading">                                        
+                <div class="panel-title pcpg-fg-color">
+                    Medios de publicacións
+                    
+                    <div class="pull-right">
+                        <a href="http://contrataciondelestado.es/wps/portal/plataforma" title="Acceso a Plataforma de contratación do Estado">
+                            <img height="22" src="img/logos/logoPLACE.PNG" alt="PLACSP"/>
+                        </a>
+                    </div>
+                    
+                </div>                
+            </div>
+            <div class="panel-body">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-sm-7 col-xs-12 dtPcPG-large">
+                            <dl class="dl-horizontal">
+                                <dt>Data de difusión en Contratos Públicos de Galicia:</dt>
+                                <dd>24-11-2026 13:25</dd>
+                            </dl>
+                        </div>
+                            
+                            <div class="col-sm-5 col-xs-12">
+                                <dl class="dl-horizontal">
+                                    <dt>Selo:</dt>
+                                    <dd class="tooltip-cpg" data-placement="left" data-toggle="tooltip" title="Código de anotación no Rexistro Electrónico da Xunta de Galicia (REXEL) que da fe do momento no que esta operación foi publicada en Contratos Públicos de Galicia (CPG)">
+                                    
+                                        PR RWEB01 2026/2433918
+                                    
+                                    </dd>
+                                </dl>
+                            </div>
+                        
+                    </div>
+                    <div class="row">
+                        <div class="table-responsive table-condensed">
+                            <table class="table" aria-describedby="titulo-modal">
+                                <thead>
+                                    <tr>
+                                        <th scope="col" class="col-sm-2">Perfil</th>
+                                        <th scope="col" class="col-sm-2">BOP</th>
+                                        <th scope="col" class="col-sm-2">DOG</th>
+                                        <th scope="col" class="col-sm-2">BOE</th>
+                                        <th scope="col" class="col-sm-2">Data envío DOUE</th>
+                                </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            24-11-2026                                            
+                                        </td>
+                                        <td>
+                                            Non
+                                
+                                </td>
+                                <td>
+                                    Non 
+                                
+                                </td>
+                                <td>
+                                    Non 
+                                
+                                </td>
+                                <td>
+                                    Non 
+                                
+                                </td>
+                                </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+
+        	
+            <div class="panel panel-pcpg">
+                <div class="panel-heading">
+                    <div class="panel-title pcpg-fg-color">
+                        <a data-toggle="collapse" data-parent="" href="#collapseCPV">
+                            CPV - Vocabulario común de contratos públicos
+                            <span class="pull-right" data-container="body">
+                                <span class="glyphicon glyphicon-minus"></span>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+                <div id="collapseCPV" class="panel-collapse collapse in">
+                    <div class="panel-body">
+                        <div class="tabla-concurso">
+                            <div class="table-responsive">
+                                <table class="table" aria-describedby="titulo-modal">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">código CPV</th>
+                                    <th scope="col">Lote</th>
+                                    <th scope="col">Data difusión</th>
+                                    </tr>
+                                    </thead>
+                                    <tbody>
+                                    
+                                        <tr>
+                                            <td>
+                                                48000000&nbsp;Paquetes de software y sistemas de información
+                                            </td>
+                                            <td>
+                                                
+                                                _
+                                                
+                                            </td>
+                                            <td>
+                                                24-11-2026 13:25
+                                            </td>
+                                        </tr>
+                                    
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+
+        		                                    
+            <div class="panel panel-pcpg">
+                <div class="panel-heading">
+                    <div class="panel-title pcpg-fg-color">
+                        <a data-toggle="collapse" data-parent="" href="#collapseNUT">
+                            NUT - Nomenclatura das Unidades Territoriais Estatísticas
+                            <span class="pull-right" data-container="body">
+                                <span class="glyphicon glyphicon-minus"></span>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+                <div id="collapseNUT" class="panel-collapse collapse in">
+                    <div class="panel-body">
+                        <div class="tabla-concurso">
+                            <div class="table-responsive">
+                                <table class="table table-condensed" aria-describedby="titulo-modal">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">NUT</th>
+                                    <th scope="col">Lote</th>
+                                    <th scope="col">Data difusión</th>
+                                    </tr>
+                                    </thead>
+                                    <tbody>
+                                    
+                                        <tr>
+                                            <td>
+                                                ES111&nbsp;A Coruña
+                                            </td>
+                                            <td>
+                                                
+                                                _
+                                                
+                                            </td>
+                                            <td>
+                                                24-11-2026 13:25
+                                            </td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>
+                                                ES112&nbsp;Lugo
+                                            </td>
+                                            <td>
+                                                
+                                                _
+                                                
+                                            </td>
+                                            <td>
+                                                24-11-2026 13:25
+                                            </td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>
+                                                ES113&nbsp;Ourense
+                                            </td>
+                                            <td>
+                                                
+                                                _
+                                                
+                                            </td>
+                                            <td>
+                                                24-11-2026 13:25
+                                            </td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>
+                                                ES114&nbsp;Pontevedra
+                                            </td>
+                                            <td>
+                                                
+                                                _
+                                                
+                                            </td>
+                                            <td>
+                                                24-11-2026 13:25
+                                            </td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>
+                                                ES&nbsp;España
+                                            </td>
+                                            <td>
+                                                
+                                                _
+                                                
+                                            </td>
+                                            <td>
+                                                24-11-2026 13:25
+                                            </td>
+                                        </tr>
+                                    
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+
+        
+            
+                <div class="panel panel-pcpg">
+                    <div class="panel-heading">
+                        <div class="panel-title pcpg-fg-color">Datos da presentación de ofertas</div>
+                    </div>
+                    <div class="panel-body">
+
+                        
+                            <div class="panel panel-consulta">
+                                <div class="panel-heading">Presentación electrónica</div>
+                                <div class="panel-body">
+                                    <div class="col-md-12">
+                                        <dl class="dl-horizontal">                 
+                                            <dt class="detalleReestructuracion">Data e hora límite:</dt>
+                                            <dd>
+                                                11/12/2026 14:00
+                                            </dd>
+                                        </dl>      
+                                    </div>
+                                    <div class="col-md-12">
+                                        <dl class="dl-horizontal">                 
+                                            <dt class="detalleReestructuracion">Enderezo electrónico:</dt>
+                                            <dd>
+                                                <a href='https://www.conselleriadefacenda.es/silex' target="_blank">
+                                                    https://www.conselleriadefacenda.es/silex
+                                                </a>
+                                            </dd>
+                                        </dl> 
+                                    </div>             
+                                         
+                                     
+                                </div>
+                            </div>  
+                        
+
+                        
+
+                        
+                    </div>
+                </div>
+            
+        
+    </section>
+</div>
+
+                                
+                                
+
+
+
+
+
+
+
+
+
+<div class="tab-pane fade" id="consulta-datos-economicos">
+    <div class="panel-group">
+        <div class="panel panel-pcpg">
+            <div class="panel-heading">
+                <div class="panel-title pcpg-fg-color">
+                    Detalle
+                </div>
+            </div>
+            <div class="panel-body">
+                
+                 
+                    <div class="col-md-12">                     
+                        <dl class="dl-horizontal">    
+                            <dt class="detalleReestructuracion">Orzamento base de licitación:</dt>
+                            <dd>
+                                29.040,00
+                                
+                                
+                                    con IVE
+                                
+                            </dd>
+                        </dl>                                
+                    </div>
+                
+                                
+                    <div class="col-md-12">
+                        <dl class="dl-horizontal">               
+                            <dt class="detalleReestructuracion">Valor estimado:</dt>
+                            
+                                <dd>24.000,00 sen IVE</dd>        
+                              
+                              
+                        </dl>
+                    </div>
+                
+                    <div class="col-md-12">
+                        <dl class="dl-horizontal">              
+                            <dt class="detalleReestructuracion" >Tipo de financiamento:</dt>
+                            <dd>Non existe financiamento con fondos da UE</dd>
+                        </dl>
+                    </div>
+                  
+            </div>
+        </div>
+    </div>
+</div>
+
+
+                                
+                                    
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+<div class="tab-pane fade" id="consulta-documentos">
+    <div class="panel-group" id="panel-doc">
+        
+            <div class="panel panel-pcpg">
+                <div class="panel-heading">
+                    <div class="panel-title pcpg-fg-color">
+                        <a data-toggle="collapse" data-parent="" href="#collapseDocInicio">
+                            Documentación de inicio
+                            <span class="pull-right" data-container="body">
+                                <em class="glyphicon glyphicon-minus"></em>
+                            </span>
+                        </a>
+                    </div>                                        
+                </div>         
+                <div id="collapseDocInicio" class="panel-collapse collapse in">
+                    <div class="panel-body">
+                        <div class="table-responsive">
+                            <table class="table" aria-describedby="titulo-modal">
+                                <thead>
+                                    <tr>
+                                        <th scope="col"><a href='#'>Título</a></th>
+                                        <th scope="col"><a href='#' data-toggle="tooltip" class="tooltip-cpg" title="Data e hora de difusión do arquivo">Data</a></th>
+                                        <th scope="col"><a href='#'>Estado</a></th>
+                                        <th scope="col"><a href='#'>Descarga</a></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    
+                                        
+                                            
+                                                
+                                                    <tr>
+                                                
+                                                    <td>
+                                                        <a href ="javascript:mostrarTabla(206,1,1,829652)">
+                                                            <span class="glyphicon glyphicon-file"></span> Memoria xustificativa do contrato
+                                                        </a>
+                                                    </td>
+                                                    <td>24-11-2026 13:25:32</td>
+                                                    <td>Vixente</td>
+                                                    <td>
+                                                        <a href ="javascript:mostrarTabla(206,1,1,829652)">
+                                                            Formato&nbsp;.pdf&nbsp;
+                                                        </a>
+                                                        <span>(328.45 KB)</span>
+                                                    </td>
+                                                </tr> 
+                                                 
+                                        
+                                            
+                                                
+                                                    <tr>
+                                                
+                                                    <td>
+                                                        <a href ="javascript:mostrarTabla(209,1,1,829652)">
+                                                            <span class="glyphicon glyphicon-file"></span> Aprobación do expediente
+                                                        </a>
+                                                    </td>
+                                                    <td>24-11-2026 13:25:32</td>
+                                                    <td>Vixente</td>
+                                                    <td>
+                                                        <a href ="javascript:mostrarTabla(209,1,1,829652)">
+                                                            Formato&nbsp;.pdf&nbsp;
+                                                        </a>
+                                                        <span>(99.69 KB)</span>
+                                                    </td>
+                                                </tr> 
+                                                 
+                                        
+                                    
+                                    
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>          
+            </div> 
+        
+        
+            <div class="panel panel-pcpg">
+                <div class="panel-heading">
+                    <div class="panel-title pcpg-fg-color">
+                        <a data-toggle="collapse" data-parent="" href="#collapsePliegos">
+                            Pregos
+                            <span class="pull-right">
+                                <em class="glyphicon glyphicon-minus"></em>
+                            </span>
+                        </a>
+                    </div>                                        
+                </div>
+                <div id="collapsePliegos" class="panel-collapse collapse in">
+                    <div class="panel-body">
+                        <div class="table-responsive">
+                            <table class="table" aria-describedby="titulo-modal">
+                                <thead>
+                                    <tr>
+                                        <th scope="col"><a href='#'>Título</a></th>
+                                        <th scope="col"><a href='#' data-toggle="tooltip" class="tooltip-cpg" title="Data e hora de difusión do arquivo">Data</a></th>
+                                        <th scope="col"><a href='#'>Estado</a></th>
+                                        <th scope="col"><a href='#'>Descarga</a></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    
+                                        
+                                            
+                                                
+                                                    <tr>
+                                                
+                                                    <td>
+                                                        <a href ="javascript:mostrarTabla(201,1,1,829652)">
+                                                            <span class="glyphicon glyphicon-file"></span> Claúsulas administrativas - Versión en galego
+                                                        </a>
+                                                    </td>
+                                                    <td>24-11-2026 13:25:32</td>
+                                                    <td>Vixente</td>
+                                                    <td>
+                                                        <a href ="javascript:mostrarTabla(201,1,1,829652)">
+                                                            Formato&nbsp;.pdf&nbsp;
+                                                        </a>
+                                                        <span>(443.81 KB)</span>
+                                                    </td>
+                                                </tr>
+                                                                                            
+                                        
+                                            
+                                                
+                                                    <tr>
+                                                
+                                                    <td>
+                                                        <a href ="javascript:mostrarTabla(203,1,1,829652)">
+                                                            <span class="glyphicon glyphicon-file"></span> Claúsulas administrativas - Versión en castelán
+                                                        </a>
+                                                    </td>
+                                                    <td>24-11-2026 13:25:32</td>
+                                                    <td>Vixente</td>
+                                                    <td>
+                                                        <a href ="javascript:mostrarTabla(203,1,1,829652)">
+                                                            Formato&nbsp;.pdf&nbsp;
+                                                        </a>
+                                                        <span>(512.89 KB)</span>
+                                                    </td>
+                                                </tr>
+                                                                                            
+                                        
+                                            
+                                                
+                                                    <tr>
+                                                
+                                                    <td>
+                                                        <a href ="javascript:mostrarTabla(202,1,1,829652)">
+                                                            <span class="glyphicon glyphicon-file"></span> Prego de prescripcións técnicas ou documento técnico - Versión en galego
+                                                        </a>
+                                                    </td>
+                                                    <td>24-11-2026 13:25:32</td>
+                                                    <td>Vixente</td>
+                                                    <td>
+                                                        <a href ="javascript:mostrarTabla(202,1,1,829652)">
+                                                            Formato&nbsp;.pdf&nbsp;
+                                                        </a>
+                                                        <span>(159.91 KB)</span>
+                                                    </td>
+                                                </tr>
+                                                                                            
+                                        
+                                            
+                                                
+                                                    <tr>
+                                                
+                                                    <td>
+                                                        <a href ="javascript:mostrarTabla(204,1,1,829652)">
+                                                            <span class="glyphicon glyphicon-file"></span> Prego de prescripcións técnicas ou documento técnico - Versión en castelán
+                                                        </a>
+                                                    </td>
+                                                    <td>24-11-2026 13:25:32</td>
+                                                    <td>Vixente</td>
+                                                    <td>
+                                                        <a href ="javascript:mostrarTabla(204,1,1,829652)">
+                                                            Formato&nbsp;.pdf&nbsp;
+                                                        </a>
+                                                        <span>(125.54 KB)</span>
+                                                    </td>
+                                                </tr>
+                                                                                            
+                                        
+                                            
+                                                
+                                                    <tr>
+                                                
+                                                    <td>
+                                                        <a href ="javascript:mostrarTabla(205,1,1,829652)">
+                                                            <span class="glyphicon glyphicon-file"></span> Corrección de erros da Resolución de aprobación
+                                                        </a>
+                                                    </td>
+                                                    <td>24-11-2026 13:25:32</td>
+                                                    <td>Vixente</td>
+                                                    <td>
+                                                        <a href ="javascript:mostrarTabla(205,1,1,829652)">
+                                                            Formato&nbsp;.pdf&nbsp;
+                                                        </a>
+                                                        <span>(64.12 KB)</span>
+                                                    </td>
+                                                </tr>
+                                                                                            
+                                        
+                                            
+                                                
+                                                    <tr>
+                                                
+                                                    <td>
+                                                        <a href ="javascript:mostrarTabla(205,2,2,829652)">
+                                                            <span class="glyphicon glyphicon-file"></span> Anexos PCAP galego - formato editable
+                                                        </a>
+                                                    </td>
+                                                    <td>24-11-2026 13:25:32</td>
+                                                    <td>Vixente</td>
+                                                    <td>
+                                                        <a href ="javascript:mostrarTabla(205,2,2,829652)">
+                                                            Formato&nbsp;.odt&nbsp;
+                                                        </a>
+                                                        <span>(2.78 MB)</span>
+                                                    </td>
+                                                </tr>
+                                                                                            
+                                        
+                                            
+                                                
+                                                    <tr>
+                                                
+                                                    <td>
+                                                        <a href ="javascript:mostrarTabla(205,3,3,829652)">
+                                                            <span class="glyphicon glyphicon-file"></span> Anexos PCAP castelán
+                                                        </a>
+                                                    </td>
+                                                    <td>24-11-2026 13:25:32</td>
+                                                    <td>Vixente</td>
+                                                    <td>
+                                                        <a href ="javascript:mostrarTabla(205,3,3,829652)">
+                                                            Formato&nbsp;.pdf&nbsp;
+                                                        </a>
+                                                        <span>(553.62 KB)</span>
+                                                    </td>
+                                                </tr>
+                                                                                            
+                                         
+                                    
+                                    
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>       
+        
+        
+        
+             
+                                            
+    </div>
+</div>
+                                 
+                                
+                                    
+                                    
+                                 
+
+                                
+
+
+
+
+
+
+
+
+<div class="tab-pane fade" id="consulta-historico">
+    <div class="panel-group">
+        <div class="panel panel-pcpg">
+            <div class="panel-heading">
+                <div class="panel-title pcpg-fg-color">
+                    Histórico
+                </div>
+            </div>
+            <div class="panel-body">
+                <div class="table-responsive">
+                    <table class="table" id="tabHistorico" aria-describedby="titulo-modal">
+                        <thead>
+                            <tr>
+                                <th scope="col">Data</th>
+                                <th scope="col">Cambio</th>
+                                <th scope="col">Motivación</th>
+                                <th scope="col">Anexo</th>        
+                            </tr>
+                        </thead>
+                        <tbody>                    
+                            
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </main>             
+            
+
+
+
+
+
+
+<aside> 
+    <div id="menuFooter" class="bg-gray-light">
+        <div class="page-max-width padding-top-m padding-bottom-m5"> 
+            <div class="row"> 
+                <div id="menuFooterI" class="col-sm-9"> 
+                    <div class="row">
+                        <div class="col-sm-4 col-xs-12 mod-menu-grupo"> 
+                            <h3 class="titulo" >
+                                <div class="hidden-xs">
+                                    Atención aos licitadores
+                                </div>
+                                <div class="visible-xs" data-toggle="collapse" data-target="#mas-antencion">
+                                    Atención aos licitadores
+                                </div>
+                            </h3>
+                            <nav aria-label='Atención aos licitadores'>
+                                <ul id="mas-antencion" class="list-unstyled margin-left-0">                                                                             
+                                    <li> 
+                                        <a href="preguntas.jsp?lang=gl" rel="noopener">Preguntas frecuentes</a> 
+                                    </li>
+                                    <li> 
+                                        <a href="preguntas.jsp?lang=gl&wizard=5" rel="noopener">Dúbidas sobre un procedemento</a> 
+                                    </li>
+                                </ul> 
+                            </nav>
+                        </div> 
+                        <div class="col-sm-4 col-xs-12 mod-menu-grupo"> 
+                            <h3 class="titulo" >
+                                <div class="hidden-xs">
+                                    Trámites e servizos
+                                </div>
+                                <div class="visible-xs" data-toggle="collapse" data-target="#mas-tramites">
+                                    Trámites e servizos
+                                </div>
+                            </h3>
+                            <nav aria-label='Trámites e servizos'>
+                                <ul id="mas-tramites" class="list-unstyled margin-left-0">                                         
+                                    <li> 
+                                        <a href="https://sede.xunta.gal/portada">Sede electrónica</a> 
+                                    </li> 
+                                    <li> 
+                                        <a href="http://www.conselleriadefacenda.es/sicon/">Facturación e licitación electrónica</a> 
+                                    </li>
+                                    <li> 
+                                        <a href="http://www.conselleriadefacenda.es/areas-tematicas/patrimonio/rexistro-xeral-de-contratistas/servizos-telematicos">Rexistro Xeral de Contratistas de Galicia</a> 
+                                    </li>                                        
+                                </ul> 
+                            </nav>
+                        </div> 
+                        <div class="col-sm-4  col-xs-12  mod-menu-grupo"> 
+                            <h3 class="titulo" >
+                                <div class="hidden-xs">
+                                    Directo a
+                                </div>
+                                <div class="visible-xs" data-toggle="collapse" data-target="#mas-directo">
+                                    Directo a
+                                </div>
+                            </h3>
+                            <nav aria-label='Directo a'>
+                                <ul id="mas-directo" class="list-unstyled margin-left-0">                                                                                 
+                                    <li>
+                                        <a href="https://www.xunta.gal/diario-oficial-galicia/">Diario Oficial de Galicia</a>
+                                    </li> 
+                                    <li> 
+                                        <a href="http://contrataciondelestado.es/wps/portal/plataforma">Plataforma de contración do Estado</a> 
+                                    </li>  
+                                </ul>
+                            </nav>
+                        </div>    
+                    </div>       
+                </div> 
+
+                <div id="menuFooterD" class="col-sm-2"> 
+                    <ul class="list-unstyled row">                                                 
+                        <li class="col-xs-6 col-sm-12"> 
+                            <a href="subscricionRSS.jsp?lang=gl" class="media"> 
+                                <span class="media-left media-middle">
+                                    <img src="img/iconos/ico_rss.svg?v=20261027165040769" alt="" width="auto" height="auto">
+                                </span> 
+                                <span class="media-body media-middle">RSS</span> 
+                            </a>
+                        </li> 
+                        <li class="col-xs-6 col-sm-12"> 
+                          <a id="linkFeder" class="tooltip-cpg" data-toggle="tooltip" title="Ir a Fondo Europeo de desenvolvemento rexional" href="http://ec.europa.eu/dgs/regional_policy/index_es.htm" target="_blank" rel="noopener noreferrer"> 
+                            <img class="img-responsive" alt="FEDER" src="img/logos/feder.svg?v=20261027165040769" width="auto" height="auto"> 
+                          </a>    
+                        </li> 
+                    </ul> 
+                </div> 
+                <div id="menuFooterH" class="col-sm-1"> 
+                  <a id="linkENS" class="tooltip-cpg" data-toggle="tooltip" title="Certificados ENS" href="https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/8051/download/7014" target="_blank" rel="noopener noreferrer"> 
+                    <img class="img-responsive ens" alt="ENS" src="img/logos/logo_ENS.png" width="auto" height="auto"> 
+                  </a>   
+                </div> 
+            </div>                          
+        </div> 
+    </div> 
+</aside>
+
+                
+            
+
+
+
+
+
+
+
+<footer id="pe-paxina">
+    <div id="info-portal" class="page-max-width">	
+        <div class="row">
+            <div id="logo-xunta-pe" class="col-xs-12 col-sm-2 col-md-2">
+                <a href="http://www.xunta.gal/" data-toggle="tooltip" title="Ir a Xunta de Galicia" class="tooltip-cpg">
+                    <img src="img/logos/logo-xunta-pe.svg?v=20261027165040769" alt="Xunta de Galicia" width="auto" height="auto">
+                </a>
+            </div>
+
+            <div class="col-xs-6 col-sm-2 col-sm-push-8 col-md-2 col-md-push-8">	    	</div>                 
+
+            <div id="info-pe" class="col-xs-12 col-sm-7 col-sm-pull-1 col-md-6 col-md-pull-2" style="text-align: center;">
+                 <p><img class="logocc" src="img/iconos/logo_cc_.svg?v=20261027165040769" alt="CC" width="auto" height="auto"> Xunta de Galicia. Información mantida e publicada na internet pola Xunta de Galicia</p>
+
+                <div>
+                    <div>
+                        <p>
+                            <a href="https://012.xunta.gal/">Atención á cidadanía</a>
+                            <span> - </span>
+                            <a href="accesibilidad.jsp?lang=gl">Accesibilidade</a>
+                            <span> - </span>
+                            <a href="avisoLegal.jsp?lang=gl">Aviso legal</a>
+                            <span> - </span>
+                            <a href="https://www.contratosdegalicia.gal/mapa.jsp?lang=gl">Mapa do portal</a>
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+            <div id="info-pe" class="col-xs-12 col-sm-2 col-md-2">
+                <a href="https://www.caminodesantiago.gal/es/inicio" data-toggle="tooltip" title="Ir a Xunta de Galicia" class="tooltip-cpg">
+                    <img src="img/logos/xacobeo2027.png" alt="Xunta de Galicia" width="auto" height="auto"  class="xacobeo">
+                </a>
+            </div>             
+        </div>
+    </div>
+</footer>        
+            
+        </div>
+            
+            <div class="modal fade" tabindex="-1" id="mesa_virtual_correcta" role="dialog">
+            <div class="modal-dialog">
+
+                <!-- Modal content-->
+                <div class="modal-content"> 
+                    <div class="modal-header modal-header-primary">
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true" class="white-text">x</span>
+                        </button>
+                        <div class="titulo-modal">INSCRICIÓN Á MESA DO PROCEDEMENTO</div>
+                    </div>
+                    <div class="modal-body">                        
+                        <table class="table table-hover " role="presentation" aria-describedby="titulo-modal">
+                            <tbody>
+                                <tr style="text-align: center">
+                                    <td id="tdCorrecto"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-default" data-dismiss="modal">Pechar</button>
+                    </div>
+                </div>
+            </div>
+        </div>  
+                    
+        <div class="modal fade" tabindex="-1" id="mesa_virtual_incorrecta" role="dialog">
+            <div class="modal-dialog">
+
+                <!-- Modal content-->
+                <div class="modal-content"> 
+                    <div class="modal-header modal-header-primary">
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true" class="white-text">x</span>
+                        </button>
+                        <div class="titulo-modal">INSCRICIÓN Á MESA DO PROCEDEMENTO</div>
+                    </div>
+                    <div class="modal-body">                        
+                        <table class="table table-hover " role="presentation" aria-describedby="titulo-modal">
+                            
+                            <tbody>
+                                <tr>
+                                    <td><div class="alert alert-danger">Produciuse un erro durante a inscripción, por favor revise os datos e volva a intentalo.</div></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-default" data-dismiss="modal">Pechar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </body>
+</html>
+

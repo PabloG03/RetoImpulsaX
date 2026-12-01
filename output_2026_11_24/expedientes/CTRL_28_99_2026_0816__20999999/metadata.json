@@ -1,0 +1,40 @@
+{
+  "expediente": "CTRL/28/99/2026/0816",
+  "organo_contratacion": "Director Gerente de FREMAP",
+  "titulo": "Suministros de Material informático no inventariable o asistencia técnica del área de producción",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 39.9,
+  "importe_con_iva": 48.28,
+  "valor_estimado": 39.9,
+  "importe_filtrado": 39.9,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "15:07:28",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QRihG1XUg0n%2Fa9DgO%2BoYKQ%3D%3D",
+  "terminos_coincidentes": [
+    "informatico"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "30100000"
+  ],
+  "feed": "menores",
+  "id_interno": "20999999",
+  "carpeta": "expedientes\\CTRL_28_99_2026_0816__20999999",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "informatico": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: CTRL/28/99/2026/0816; Órgano de Contratación: Director Gerente de FREMAP; Importe: 39.9 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T15:07:28.379000+01:00",
+  "documentos": []
+}

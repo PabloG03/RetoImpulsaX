@@ -1,0 +1,49 @@
+{
+  "expediente": "P4102600F-2026/000199-PES",
+  "organo_contratacion": "Alcaldía del Ayuntamiento de Casariche",
+  "titulo": "contrato menor para servicio de Formación en Prevención de la Violencia de Género (Violencia Digital) dirigida al Alumnado de 3º de la ESO del IES Atalaya de Casariche.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 247.93,
+  "importe_con_iva": 300.0,
+  "valor_estimado": 247.93,
+  "importe_filtrado": 247.93,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "09:36:05",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ylI3YOsYzLk2wEhQbcAqug%3D%3D",
+  "terminos_coincidentes": [
+    "digital"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "80500000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001465",
+  "carpeta": "expedientes\\P4102600F-2026_000199-PES__21001465",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: P4102600F-2026/000199-PES; Órgano de Contratación: Alcaldía del Ayuntamiento de Casariche; Importe: 247.93 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T09:36:05.598000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=so/ew6sZqQk%2BAxpzSDx9/YLo/Ay9ILQ%2BCwZPmErjVBJmYveieiB55kJCUAwBdO0x1ORYGAd6hLU1sKH12HTt9AJWUwnvSOK14I/BolfTd5YZyAJWGsSt0OzTSTyw9JAs",
+      "origen": "feed",
+      "ruta_local": "expedientes\\P4102600F-2026_000199-PES__21001465\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

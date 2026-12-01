@@ -1,0 +1,40 @@
+{
+  "expediente": "CONTM/2026/0000114481",
+  "organo_contratacion": "Dirección General de Ordenación de las Enseñanzas, Inclusión e Innovación",
+  "titulo": "Curso Programacion del Dron Tello Edu con Python de las mentorias Programa Codigo Escuela 4.0",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 5380.0,
+  "importe_con_iva": 5756.6,
+  "valor_estimado": null,
+  "importe_filtrado": 5380.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:52:40",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BPAe5ggEp7oeIBJRHQiPkQ%3D%3D",
+  "terminos_coincidentes": [
+    "programacion"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "80000000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001126",
+  "carpeta": "expedientes\\CONTM_2026_0000114481__21001126",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "programacion": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: CONTM/2026/0000114481; Órgano de Contratación: Dirección General de Ordenación de las Enseñanzas, Inclusión e Innovación; Importe: 5380 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:52:40.041000+01:00",
+  "documentos": []
+}

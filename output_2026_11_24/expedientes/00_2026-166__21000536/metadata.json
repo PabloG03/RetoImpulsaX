@@ -1,0 +1,38 @@
+{
+  "expediente": "00/2026-166",
+  "organo_contratacion": "Concejal Delegado de Contratación del Ayuntamiento de Chiclana de la Frontera",
+  "titulo": "Actuación artística del grupo de flamenco y copla de Andrés el Lince, Elisabeth Prior y Grupo Peña Flamenca Chiclanera para la feria y\r\nfiestas de San Antonio 2026 incluidas en la programación oficial de actuaciones en la caseta municipal.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 2500.0,
+  "importe_con_iva": 2500.0,
+  "valor_estimado": 2500.0,
+  "importe_filtrado": 2500.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:09:57",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9G%2BeJY9m1NNVYjgxA4nMUw%3D%3D",
+  "terminos_coincidentes": [
+    "programacion"
+  ],
+  "confianza": "media",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21000536",
+  "carpeta": "expedientes\\00_2026-166__21000536",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "programacion": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 00/2026-166; Órgano de Contratación: Concejal Delegado de Contratación del Ayuntamiento de Chiclana de la Frontera; Importe: 2500 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T13:09:57.575000+01:00",
+  "documentos": []
+}

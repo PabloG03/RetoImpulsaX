@@ -1,0 +1,56 @@
+{
+  "expediente": "B2026/018419",
+  "organo_contratacion": "Servicio Territorial de Movilidad y Transformación Digital de Zamora",
+  "titulo": "Mejorar la seguridad en la carretera ZA-306 frente a la salida de vía realizando la protección del acceso existente en el PK 19+000 MD y MI",
+  "estado": "RES",
+  "tipo_contrato": "Obras",
+  "importe_sin_iva": 8450.0,
+  "importe_con_iva": 10224.5,
+  "valor_estimado": 8450.0,
+  "importe_filtrado": 8450.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "09:41:02",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0ti6GjMSSkR70UvEyYJSGw%3D%3D",
+  "terminos_coincidentes": [
+    "transformacion digital",
+    "digital"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "45233142"
+  ],
+  "feed": "menores",
+  "id_interno": "21001442",
+  "carpeta": "expedientes\\B2026_018419__21001442",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "transformacion digital": {
+      "peso": 3,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: B2026/018419; Órgano de Contratación: Servicio Territorial de Movilidad y Transformación Digital de Zamora; Importe: 8450 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T09:41:02.903000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=G4g76MwCpJRoOX/0VZ33VkVZjG5XaCq0m4rb7ML84LGVoUAGcXRcgSr9GDEu5/WMB%2B0IDbSBUC//z5byTaJ/aPVRp%2BRZtPwx2kJhMt%2BcPEGHAj0WEJrB5sP7amrh2jBD",
+      "origen": "feed",
+      "ruta_local": "expedientes\\B2026_018419__21001442\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

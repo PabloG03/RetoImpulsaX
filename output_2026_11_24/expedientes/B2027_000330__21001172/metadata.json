@@ -1,0 +1,58 @@
+{
+  "expediente": "B2027/000330",
+  "organo_contratacion": "Servicio Territorial de Movilidad y Transformación Digital de Burgos",
+  "titulo": "Servicio de fotocopias del Servicio Territorial de Movilidad y Transformación Digital en Burgos y para los 7 parques de maquinaria de la provincia.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 12000.0,
+  "importe_con_iva": 14520.0,
+  "valor_estimado": 12000.0,
+  "importe_filtrado": 12000.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:41:46",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0FZGNYohoSb9pbnDwlaUlg%3D%3D",
+  "terminos_coincidentes": [
+    "transformacion digital",
+    "digital"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "79521000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001172",
+  "carpeta": "expedientes\\B2027_000330__21001172",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "transformacion digital": {
+      "peso": 3,
+      "campos": [
+        "titulo",
+        "resumen"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo",
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: B2027/000330; Órgano de Contratación: Servicio Territorial de Movilidad y Transformación Digital de Burgos; Importe: 12000 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:41:46.151000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=G0v17ipeQWV1PlnuX/Kur76w0lJW5nmtMFqG0YUcmWa8mxKhGvCfzdrjyt9ehuP%2BpzRu1%2BS6aSks2npnBizTXKg44NiR8mdqsGtC9cUJCZiCx2e6p7hqtlp2aFupgHMr",
+      "origen": "feed",
+      "ruta_local": "expedientes\\B2027_000330__21001172\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "expediente": "2026IN000240",
+  "organo_contratacion": "Dirección General del Instituto Nacional de las Artes Escénicas y de la Música",
+  "titulo": "accesorios informáticos para regiduría",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 3351.14,
+  "importe_con_iva": 4054.88,
+  "valor_estimado": 3351.14,
+  "importe_filtrado": 3351.14,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:13:25",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QHdR3R4YOMOdkQsA7ROvsg%3D%3D",
+  "terminos_coincidentes": [
+    "informatico"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "30237200"
+  ],
+  "feed": "menores",
+  "id_interno": "21001309",
+  "carpeta": "expedientes\\2026IN000240__21001309",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "informatico": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026IN000240; Órgano de Contratación: Dirección General del Instituto Nacional de las Artes Escénicas y de la Música; Importe: 3351.14 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:13:25.668000+01:00",
+  "documentos": []
+}

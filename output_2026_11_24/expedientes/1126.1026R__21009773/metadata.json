@@ -1,0 +1,89 @@
+{
+  "expediente": "1126.1026R",
+  "organo_contratacion": "Presidencia de la Diputación Provincial de Cáceres",
+  "titulo": "Suministro e instalación del sistema de megafonía.",
+  "estado": "PUB",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 25938.99,
+  "importe_con_iva": 31386.18,
+  "valor_estimado": 25938.99,
+  "importe_filtrado": 25938.99,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:42:25",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1v7l5lkVrYeGCFcHcNGIlQ%3D%3D",
+  "terminos_coincidentes": [
+    "CPV:48952000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "48952000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009773",
+  "carpeta": "expedientes\\1126.1026R__21009773",
+  "num_documentos": 6,
+  "documentos_descargados": 6,
+  "coincidencias_detalle": {
+    "CPV:48952000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 1126.1026R; Órgano de Contratación: Presidencia de la Diputación Provincial de Cáceres; Importe: 25938.99 EUR; Estado: PUB",
+  "ultima_actualizacion_feed": "2026-11-24T10:42:25.464000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "4225520-PliegodeC-7CRCPCAP11261026R_SUBSANADOF.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=QeM03088B25TepjEjOGgaNsQ2L1BaVFGjKP2l7Yn5/uVevJvHBDfXp03kaiKjywfq8GfuD5KARG9KeRLEXmZwy63QImuF0KjR5tVrqwSKYAC1/zDIE0Kw/PWNnLS0Z0z",
+      "origen": "feed",
+      "ruta_local": "expedientes\\1126.1026R__21009773\\documentos\\01_PCAP_4225520-PliegodeC-7CRCPCAP11261026R_SUBSANADOF.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "4222935-Pliego-61PPTMegafoniaPintoressubsanado.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=TFunwTPjTgAewV4BwdIWjY/3CeO5Twrg80FL3WkKvPvnHQlEq5mdJILlYuTXQn1aB4kxA60Icj4TkF5rmLoPdFXfcvNuxQTF2GTKNRMI3euB0nvVKRzfe4rpHcnlPhSZ",
+      "origen": "feed",
+      "ruta_local": "expedientes\\1126.1026R__21009773\\documentos\\02_PPT_4222935-Pliego-61PPTMegafoniaPintoressubsanado.pdf",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-baf46280-8ac3-4f68-be6f-dfa291bf4437",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-baf46280-8ac3-4f68-be6f-dfa291bf4437",
+      "origen": "feed",
+      "ruta_local": "expedientes\\1126.1026R__21009773\\documentos\\03_GENERAL_2026-baf46280-8ac3-4f68-be6f-dfa291bf4437.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-464b7f70-b845-48d9-b978-2df701b69725",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-464b7f70-b845-48d9-b978-2df701b69725",
+      "origen": "feed",
+      "ruta_local": "expedientes\\1126.1026R__21009773\\documentos\\04_GENERAL_2026-464b7f70-b845-48d9-b978-2df701b69725.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-a9bf7dd2-4d91-4879-8d45-d627e28a75bf",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-a9bf7dd2-4d91-4879-8d45-d627e28a75bf",
+      "origen": "feed",
+      "ruta_local": "expedientes\\1126.1026R__21009773\\documentos\\05_GENERAL_2026-a9bf7dd2-4d91-4879-8d45-d627e28a75bf.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-a704529f-cb4d-4750-987c-767cab8e9b2c",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-a704529f-cb4d-4750-987c-767cab8e9b2c",
+      "origen": "feed",
+      "ruta_local": "expedientes\\1126.1026R__21009773\\documentos\\06_GENERAL_2026-a704529f-cb4d-4750-987c-767cab8e9b2c.html",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "expediente": "B2026/018411",
+  "organo_contratacion": "Servicio Territorial de Movilidad y Transformación Digital de Zamora",
+  "titulo": "El objeto de la actuación es mejorar las condiciones de seguridad vial en varias travesías de la red de titularidad de la Junta de Castilla y León en la provincia de Zamora.",
+  "estado": "RES",
+  "tipo_contrato": "Obras",
+  "importe_sin_iva": 32654.0,
+  "importe_con_iva": 39511.34,
+  "valor_estimado": 32654.0,
+  "importe_filtrado": 32654.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:47:30",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xrgM3HoH9Snua%2Fi14w%2FPLA%3D%3D",
+  "terminos_coincidentes": [
+    "transformacion digital",
+    "digital"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "45233141"
+  ],
+  "feed": "menores",
+  "id_interno": "21000053",
+  "carpeta": "expedientes\\B2026_018411__21000053",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "transformacion digital": {
+      "peso": 3,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: B2026/018411; Órgano de Contratación: Servicio Territorial de Movilidad y Transformación Digital de Zamora; Importe: 32654 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T14:47:30.778000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=bHB0udv4gAptkCCRIq5QKLeGNUeuE0oOEgc8VqhlysRzKb2bsNB%2BL3RoeYZP%2BhbhYOmPT/ULrjEskyWYX35Ejn0mrkdgEoiyJFBBGVxaxXJ45ClyWkoJ44mKM70IFcOu",
+      "origen": "feed",
+      "ruta_local": "expedientes\\B2026_018411__21000053\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

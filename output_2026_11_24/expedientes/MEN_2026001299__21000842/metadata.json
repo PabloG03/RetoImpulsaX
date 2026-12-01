@@ -1,0 +1,49 @@
+{
+  "expediente": "MEN/2026001299",
+  "organo_contratacion": "Alcaldía del Ayuntamiento de Dénia",
+  "titulo": "Disseny i il·lustració digital de 12 làmines per a kamishibai",
+  "estado": "RES",
+  "tipo_contrato": "Privado",
+  "importe_sin_iva": 600.0,
+  "importe_con_iva": 726.0,
+  "valor_estimado": 600.0,
+  "importe_filtrado": 600.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "12:03:51",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kl1hB1fBNHwIYE3ZiZ%2BxmQ%3D%3D",
+  "terminos_coincidentes": [
+    "digital"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "22314000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000842",
+  "carpeta": "expedientes\\MEN_2026001299__21000842",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: MEN/2026001299; Órgano de Contratación: Alcaldía del Ayuntamiento de Dénia; Importe: 600 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T12:03:51.160000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=EKMxxDVz%2BKqXgG%2BJc%2Bax4ezDPhUItrTAq8fDG9gZBoBiiMl8e6tqlw8i2ss%2B24qVyqRZQZyrpe%2BmMvbSsPnr2aqD5frFHyKt9lT9d40mh%2BjVTD3T98KC0nSgQFM0q%2B5s",
+      "origen": "feed",
+      "ruta_local": "expedientes\\MEN_2026001299__21000842\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

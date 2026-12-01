@@ -1,0 +1,40 @@
+{
+  "expediente": "2026kqy00032",
+  "organo_contratacion": "Gerencias de los Institutos de la Agencia Estatal Consejo Superior de Investigaciones Científicas",
+  "titulo": "Suministro de material informático para el proyecto DEMLEV, con destino al Centro Oceanográfico de Murcia, del Centro Nacional Instituto Español de Oceanografía",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 3220.0,
+  "importe_con_iva": 3896.2,
+  "valor_estimado": null,
+  "importe_filtrado": 3220.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:28:57",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kzeHSCz2tF5Whbmkna2nXQ%3D%3D",
+  "terminos_coincidentes": [
+    "informatico"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "30213100"
+  ],
+  "feed": "menores",
+  "id_interno": "21001240",
+  "carpeta": "expedientes\\2026kqy00032__21001240",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "informatico": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026kqy00032; Órgano de Contratación: Gerencias de los Institutos de la Agencia Estatal Consejo Superior de Investigaciones Científicas; Importe: 3220 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:28:57.616000+01:00",
+  "documentos": []
+}

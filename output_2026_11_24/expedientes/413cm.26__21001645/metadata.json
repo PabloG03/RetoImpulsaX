@@ -1,0 +1,49 @@
+{
+  "expediente": "413cm.26",
+  "organo_contratacion": "Alcaldia del Ayuntamiento de Mérida",
+  "titulo": "Servicio de asistencia técnica especializada para la activación de la Firma mediante Clave Fire, contratación de una jornada de asistencia en remoto para la activación.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 1000.0,
+  "importe_con_iva": 1210.0,
+  "valor_estimado": 1000.0,
+  "importe_filtrado": 1000.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "08:49:19",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rju8CZGQnloS7pcxhTeWOg%3D%3D",
+  "terminos_coincidentes": [
+    "CPV:72000000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72000000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001645",
+  "carpeta": "expedientes\\413cm.26__21001645",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "CPV:72000000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 413cm.26; Órgano de Contratación: Alcaldia del Ayuntamiento de Mérida; Importe: 1000 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T08:49:19.281000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=mPhxj%2Be55eG6bB822jfnwOvH7lwwtsebYt1R6Z4%2BungnG3hbPDdxGAKRD1fPGGNQTym2AqH2UICyFFCW5hUyKsg4UU%2B6kpho0Bh/ZKR8L7/DdQD9RyhUmzT4jZ2In4zL",
+      "origen": "feed",
+      "ruta_local": "expedientes\\413cm.26__21001645\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

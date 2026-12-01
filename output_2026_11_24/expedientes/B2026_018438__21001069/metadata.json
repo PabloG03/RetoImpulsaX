@@ -1,0 +1,64 @@
+{
+  "expediente": "B2026/018438",
+  "organo_contratacion": "Consejería de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León",
+  "titulo": "El suministro de dos estaciones de trabajo compactas de altas prestaciones específicamente orientadas al desarrollo y ejecución de cargas de trabajo de inteligencia artificial, dotadas de arquitectura con aceleración hardware específica.",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 14900.0,
+  "importe_con_iva": 18029.0,
+  "valor_estimado": 14900.0,
+  "importe_filtrado": 14900.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "11:08:49",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vsQZDFB3pd02wEhQbcAqug%3D%3D",
+  "terminos_coincidentes": [
+    "inteligencia artificial",
+    "transformacion digital",
+    "digital"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "30211300"
+  ],
+  "feed": "menores",
+  "id_interno": "21001069",
+  "carpeta": "expedientes\\B2026_018438__21001069",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "inteligencia artificial": {
+      "peso": 3,
+      "campos": [
+        "titulo",
+        "resumen"
+      ]
+    },
+    "transformacion digital": {
+      "peso": 3,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: B2026/018438; Órgano de Contratación: Consejería de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León; Importe: 14900 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T11:08:49.552000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=MRI665h%2B19PWp%2BnmRjh51asrv1KlsqI60Th2g/r6S20V/fIzlLax36DNvZ55XFFf5OA/m67pFXQDiDcbOUzoVDv%2BjrMuSrRfuZvoW8xnJQg//q7NB2iMZvNyf0xrJmjt",
+      "origen": "feed",
+      "ruta_local": "expedientes\\B2026_018438__21001069\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "expediente": "CMN06 2026 31978",
+  "organo_contratacion": "Consejería de Familias, Bienestar Social y Atención a la Dependencia de las Illes Balears",
+  "titulo": "Suministro de equipos para procesos de información destinados a las dependencias de la Conselleria de Famílies, Benestar Social i Atenció a la Dpendència, concretamente, dos commutadores CISCO C9200L-48P-4X-A y de dos licencias Cisco DNA Advantage para tres años.",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 10932.35,
+  "importe_con_iva": 13228.14,
+  "valor_estimado": null,
+  "importe_filtrado": 10932.35,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "12:10:30",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=A%2BSGJvkbhBG2gkLQ8TeYKA%3D%3D",
+  "terminos_coincidentes": [
+    "licencias"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "30210000",
+    "30211200"
+  ],
+  "feed": "menores",
+  "id_interno": "21000818",
+  "carpeta": "expedientes\\CMN06_2026_31978__21000818",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "licencias": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: CMN06 2026 31978; Órgano de Contratación: Consejería de Familias, Bienestar Social y Atención a la Dependencia de las Illes Balears; Importe: 10932.35 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T12:10:30.603000+01:00",
+  "documentos": []
+}

@@ -1,0 +1,90 @@
+{
+  "expediente": "E65/2026",
+  "organo_contratacion": "Consejo de Administración de Enclave Joven SLU",
+  "titulo": "Representaciones artísticas de MALA GESTIÓN y JUANCHO MARQUÉS recogidas en la programación del festival de invierno de MADRID -INVERFEST escenario Fuenlabrada- 2027",
+  "estado": "RES",
+  "tipo_contrato": "Privado",
+  "importe_sin_iva": 35000.0,
+  "importe_con_iva": 42350.0,
+  "valor_estimado": 35000.0,
+  "importe_filtrado": 35000.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JmIEBFcZGZvzAq95uGTrDQ%3D%3D",
+  "terminos_coincidentes": [
+    "programacion"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "92312240",
+    "92312000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009242",
+  "carpeta": "expedientes\\E65_2026__21009242",
+  "num_documentos": 6,
+  "documentos_descargados": 6,
+  "coincidencias_detalle": {
+    "programacion": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: E65/2026; Órgano de Contratación: Consejo de Administración de Enclave Joven SLU; Importe: 35000 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-25T08:48:26.216000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=DoUgR6SX4ym0rSFStrvKPREb2YNf//v/tbfpFJfM4aWBOhA2d1CHz3fQDdV9QtQ3G2LVMZ4zpcm66XKOgNxmIzQ4GKKi2ThozXZapgUFabmCx2e6p7hqtlp2aFupgHMr",
+      "origen": "feed",
+      "ruta_local": "expedientes\\E65_2026__21009242\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PCAP",
+      "nombre": "E65-2026 3-PLIEGO ADMIN_Censurado.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=rRZQt7jrPbhDJwzDbcDRuMxCkMQ41B26CbOACZfmfK1VA7P2TVD4bA5Ytt58g037JgE84nWDEUto2b44UhtiWYfGTip7f/ES7BbJdHaPIeV7QB3HKyQaFUExmUVQCerk",
+      "origen": "feed",
+      "ruta_local": "expedientes\\E65_2026__21009242\\documentos\\02_PCAP_E65-2026_3-PLIEGO_ADMIN_Censurado.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "E65-2026 1-PLIEGO TECNICO.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=JLGHDA40bl%2BVF2vWn8bvacskrwX6Mw5R762BTB1Z2KJUreqPJpnEvgnhxWwfwmGuaWC4HsbTR8CtZMchn8hBeDJkahhUNj3g5q2qD4KIAxyB0nvVKRzfe4rpHcnlPhSZ",
+      "origen": "feed",
+      "ruta_local": "expedientes\\E65_2026__21009242\\documentos\\03_PPT_E65-2026_1-PLIEGO_TECNICO.pdf",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-d75d61a8-9527-482c-9f39-afd5772843be",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-d75d61a8-9527-482c-9f39-afd5772843be",
+      "origen": "feed",
+      "ruta_local": "expedientes\\E65_2026__21009242\\documentos\\04_GENERAL_2026-d75d61a8-9527-482c-9f39-afd5772843be.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-2101e216-f5a4-4104-b795-ba6d38ba8b1c",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-2101e216-f5a4-4104-b795-ba6d38ba8b1c",
+      "origen": "feed",
+      "ruta_local": "expedientes\\E65_2026__21009242\\documentos\\05_GENERAL_2026-2101e216-f5a4-4104-b795-ba6d38ba8b1c.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-80107e6a-0c71-48da-8b08-b6a09d6db517",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-80107e6a-0c71-48da-8b08-b6a09d6db517",
+      "origen": "feed",
+      "ruta_local": "expedientes\\E65_2026__21009242\\documentos\\06_GENERAL_2026-80107e6a-0c71-48da-8b08-b6a09d6db517.html",
+      "error": null
+    }
+  ]
+}

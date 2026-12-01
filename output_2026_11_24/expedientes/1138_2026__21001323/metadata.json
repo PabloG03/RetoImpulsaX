@@ -1,0 +1,38 @@
+{
+  "expediente": "1138/2026",
+  "organo_contratacion": "Dirección del Consorcio para el Diseño, la Construcción, el Equipamiento y la Explotación de la Plataforma Oceánica de Canarias",
+  "titulo": "Servicio de embarcación tipo semirrígida con patrón y marinero dentro del ámbito del proyecto Atlas",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 8100.0,
+  "importe_con_iva": 8667.0,
+  "valor_estimado": 8100.0,
+  "importe_filtrado": 8100.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:09:06",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kj3CnNHJHB%2FCfVQHDepjGQ%3D%3D",
+  "terminos_coincidentes": [
+    "plataforma"
+  ],
+  "confianza": "baja",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21001323",
+  "carpeta": "expedientes\\1138_2026__21001323",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 1138/2026; Órgano de Contratación: Dirección del Consorcio para el Diseño, la Construcción, el Equipamiento y la Explotación de la Plataforma Oceánica de Canarias; Importe: 8100 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:09:06.561000+01:00",
+  "documentos": []
+}

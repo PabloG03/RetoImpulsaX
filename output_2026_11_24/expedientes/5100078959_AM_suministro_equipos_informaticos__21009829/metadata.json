@@ -1,0 +1,68 @@
+{
+  "expediente": "5100078959 AM suministro equipos informáticos",
+  "organo_contratacion": "Comité Central de Compras de Navantia S.A., S.M.E.",
+  "titulo": "El objeto de la presente contratación, mediante Acuerdo Marco, es el suministro de equipos informáticos portátiles, con el fin de cubrir la necesidades de los alumnos para el adecuado seguimiento de las actividades formativas de los programas de adiestramiento impartidos por Navantia.",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 0.0,
+  "importe_con_iva": 0.0,
+  "valor_estimado": 214300.0,
+  "importe_filtrado": 0.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "09:53:04",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pyAMbSg6oWCExvMJXBMHHQ%3D%3D",
+  "terminos_coincidentes": [
+    "informatico"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "30213100",
+    "30213000",
+    "30230000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009829",
+  "carpeta": "expedientes\\5100078959_AM_suministro_equipos_informaticos__21009829",
+  "num_documentos": 3,
+  "documentos_descargados": 3,
+  "coincidencias_detalle": {
+    "informatico": {
+      "peso": 2,
+      "campos": [
+        "titulo",
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 5100078959 AM suministro equipos informáticos; Órgano de Contratación: Comité Central de Compras de Navantia S.A., S.M.E.; Importe: 0 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-27T12:52:33.708000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "PCP AM Suministro de equipos informaticos.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kXJl7fu5lX5Gs14/k3ItFIoMXhwVss9GTmQzKgxbEESeBINJKUaECXUpi5fggpBPbV5TKR9lWZJ9qukclBCQ3/RkwGHgj64SOfgM8s7MvSffdyQgZAdTm3EfcUAC7CJ6",
+      "origen": "feed",
+      "ruta_local": "expedientes\\5100078959_AM_suministro_equipos_informaticos__21009829\\documentos\\01_PCAP_PCP_AM_Suministro_de_equipos_informaticos.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "ETC AM EQUIPOS INFORMATICOS Training AVT2200 KSA.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Pqb/X1x//oB/hhTHB7UVS6cTFfbMMLOLkyR6dm04iZ1oEB3ZhnjHST0dCNa6mhxOQAlBm%2B1anaBeguxlgWLuB4lZ12FzS1fzlAu7/KHQO0K1aXEvq3KHa/AEHgtDrQw0",
+      "origen": "feed",
+      "ruta_local": "expedientes\\5100078959_AM_suministro_equipos_informaticos__21009829\\documentos\\02_PPT_ETC_AM_EQUIPOS_INFORMATICOS_Training_AVT2200_KSA.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "ANEXOS.zip",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=MoWc5NvfZZ0NhSeRoO1N4KuFeEz7ysWgkHt1bmitmxyUP%2B/pOu20J7HzNP6YBvj0PRPtA0XFFvphbn4zsj/zn%2Bji44AjmdwETqFBZle3Ofxt/o8fNevwsujgRzaBbugn",
+      "origen": "feed",
+      "ruta_local": "expedientes\\5100078959_AM_suministro_equipos_informaticos__21009829\\documentos\\03_ANEXO_ANEXOS.zip",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "expediente": "PRM/2026/0000095146",
+  "organo_contratacion": "Servicio Extremeño Público de Empleo (SEXPE)",
+  "titulo": "Promoción y difusión del programa de formación y empleo Pasarela Empresa a través de la publicación de proyectos editoriales en medios de comunicación radiofónicos y digitales.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 2825.0,
+  "importe_con_iva": 3418.25,
+  "valor_estimado": null,
+  "importe_filtrado": 2825.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:56:11",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QuCMfpSSPeEl5NjlNci%2BtA%3D%3D",
+  "terminos_coincidentes": [
+    "digital"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "79341000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001115",
+  "carpeta": "expedientes\\PRM_2026_0000095146__21001115",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: PRM/2026/0000095146; Órgano de Contratación: Servicio Extremeño Público de Empleo (SEXPE); Importe: 2825 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:56:11.224000+01:00",
+  "documentos": []
+}

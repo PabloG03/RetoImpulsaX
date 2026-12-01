@@ -1,0 +1,56 @@
+{
+  "expediente": "306/2026",
+  "organo_contratacion": "Dirección del Organismo Autónomo Insular de Gestión Tributaria del Cabildo de Lanzarote",
+  "titulo": "Actualización de infraestructura web de la RTL por vulnerabilidad crítica de PHP.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 180.0,
+  "importe_con_iva": 192.6,
+  "valor_estimado": 180.0,
+  "importe_filtrado": 180.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "11:21:58",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=43WIOBzVaGoeC9GJQOEBkQ%3D%3D",
+  "terminos_coincidentes": [
+    "web",
+    "CPV:72540000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72540000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001019",
+  "carpeta": "expedientes\\306_2026__21001019",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "web": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:72540000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 306/2026; Órgano de Contratación: Dirección del Organismo Autónomo Insular de Gestión Tributaria del Cabildo de Lanzarote; Importe: 180 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T11:21:58.529000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kSHlL6NMfsFhGF42fAGIveVmPKZF01yXTO5hRbz9%2BIS96LFlVTf1WMnuUzuy9gyKEXPBiT1JFyeULzCezVnCjEYvjuvFC7mdAUxtfMt5nRsZyAJWGsSt0OzTSTyw9JAs",
+      "origen": "feed",
+      "ruta_local": "expedientes\\306_2026__21001019\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

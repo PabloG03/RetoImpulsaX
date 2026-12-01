@@ -1,0 +1,57 @@
+{
+  "expediente": "A/SER-035830/2026",
+  "organo_contratacion": "Hospital General Universitario Gregorio Marañón",
+  "titulo": "Servicios de integración del PACS del Hospital General Universitario Gregorio Marañón con el VNA corporativo",
+  "estado": "ADJ",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 25145.0,
+  "importe_con_iva": null,
+  "valor_estimado": 25145.0,
+  "importe_filtrado": 25145.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "08:25:57",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-integracion-pacs-hospital-general-universitario-gregorio-maranon-vna",
+  "terminos_coincidentes": [
+    "CPV:72000000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72000000"
+  ],
+  "feed": "agregadas",
+  "id_interno": "20997803",
+  "carpeta": "expedientes\\A_SER-035830_2026__20997803",
+  "num_documentos": 2,
+  "documentos_descargados": 2,
+  "coincidencias_detalle": {
+    "CPV:72000000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: A/SER-035830/2026;Órgano de Contratación: Hospital General Universitario Gregorio Marañón;Importe: 25145.00 EUR;",
+  "ultima_actualizacion_feed": "2026-11-24T08:25:57.314000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "pcap_integracion_pacs_con_vna_corporativo.pdf",
+      "url": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/pcap_integracion_pacs_con_vna_corporativo.pdf",
+      "origen": "feed",
+      "ruta_local": "expedientes\\A_SER-035830_2026__20997803\\documentos\\01_PCAP_pcap_integracion_pacs_con_vna_corporativo.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "pliego_integracion_pacs_vna_corporativo_v3_signed.pdf",
+      "url": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/pliego_integracion_pacs_vna_corporativo_v3_signed.pdf",
+      "origen": "feed",
+      "ruta_local": "expedientes\\A_SER-035830_2026__20997803\\documentos\\02_PPT_pliego_integracion_pacs_vna_corporativo_v3_signed.pdf",
+      "error": null
+    }
+  ]
+}

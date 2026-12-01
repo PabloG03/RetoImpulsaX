@@ -1,0 +1,39 @@
+{
+  "expediente": "1208/2026",
+  "organo_contratacion": "Dirección del Consorcio para el Diseño, la Construcción, el Equipamiento y la Explotación de la Plataforma Oceánica de Canarias",
+  "titulo": "Servicio de mantenimiento reglamentario, preventivo y correctivo de las instalaciones de climatización y ventilación de la sede de la Plataforma Oceánica de Canarias",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 12890.0,
+  "importe_con_iva": 13792.3,
+  "valor_estimado": 12890.0,
+  "importe_filtrado": 12890.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "09:38:07",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iIlhVffLBM28ebB%2FXTwy0A%3D%3D",
+  "terminos_coincidentes": [
+    "plataforma"
+  ],
+  "confianza": "baja",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21001457",
+  "carpeta": "expedientes\\1208_2026__21001457",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "titulo",
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 1208/2026; Órgano de Contratación: Dirección del Consorcio para el Diseño, la Construcción, el Equipamiento y la Explotación de la Plataforma Oceánica de Canarias; Importe: 12890 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T09:38:07.445000+01:00",
+  "documentos": []
+}

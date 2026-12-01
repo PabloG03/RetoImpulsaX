@@ -1,0 +1,65 @@
+{
+  "expediente": "GEST-PPT-SERCOM-11.26",
+  "organo_contratacion": "Dirección del Centro de Referencia de Investigación, Desarrollo e Innovación ATM, A.I.E. (CRIDA, AIE)",
+  "titulo": "Pliego de Prescripciones Técnicas de servicio de comunicaciones",
+  "estado": "PRE",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 36000.0,
+  "importe_con_iva": 43560.0,
+  "valor_estimado": 36000.0,
+  "importe_filtrado": 36000.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nj%2BDM7JdoqgIYE3ZiZ%2BxmQ%3D%3D",
+  "terminos_coincidentes": [
+    "CPV:72400000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72400000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21008432",
+  "carpeta": "expedientes\\GEST-PPT-SERCOM-11.26__21008432",
+  "num_documentos": 3,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "CPV:72400000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: GEST-PPT-SERCOM-11.26; Órgano de Contratación: Dirección del Centro de Referencia de Investigación, Desarrollo e Innovación ATM, A.I.E. (CRIDA, AIE); Importe: 36000 EUR; Estado: PRE",
+  "ultima_actualizacion_feed": "2026-11-26T10:14:07.981000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "GEST-PPT-SERVICIOS-COMUNICACIONES.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=C4OKus3r1yN%2BBd5HpBHGGXLx%2B8E22XzUjX1W838CP0VoN15oIn3uI7BHm5hs9YKlZGz2/N4RITz7%2BVb7uPiJnvSOFIUBKKvn0jTJA79CRsBJOVDbGCDM%2BMigrvuVS7Rv",
+      "origen": "feed",
+      "ruta_local": null,
+      "error": "descarga https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=C4OKus3r1yN%2BBd5HpBHGGXLx%2B8E22XzUjX1W838CP0VoN15oIn3uI7BHm5hs9YKlZGz2/N4RITz7%2BVb7uPiJnvSOFIUBKKvn0jTJA79CRsBJOVDbGCDM%2BMigrvuVS7Rv: agotados 5 intentos (HTTP 500)"
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "GEST-PPT-SERVICIOS-COMUNICACIONES.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=uFrSQ0/QVAC/IdiUeTZOPV3QZ2s3eQfuOEMGh0PO6E4wEA4IhHwN4hzBGld8545037Ade9P7uAPrcfhJr8TJgVuz6G40oCkXz4UHLGmYAjLfdyQgZAdTm3EfcUAC7CJ6",
+      "origen": "feed",
+      "ruta_local": null,
+      "error": "descarga https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=uFrSQ0/QVAC/IdiUeTZOPV3QZ2s3eQfuOEMGh0PO6E4wEA4IhHwN4hzBGld8545037Ade9P7uAPrcfhJr8TJgVuz6G40oCkXz4UHLGmYAjLfdyQgZAdTm3EfcUAC7CJ6: agotados 5 intentos (HTTP 500)"
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-c455a81e-37f7-4445-a479-b9c355867362",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-c455a81e-37f7-4445-a479-b9c355867362",
+      "origen": "feed",
+      "ruta_local": "expedientes\\GEST-PPT-SERCOM-11.26__21008432\\documentos\\03_GENERAL_2026-c455a81e-37f7-4445-a479-b9c355867362.html",
+      "error": null
+    }
+  ]
+}

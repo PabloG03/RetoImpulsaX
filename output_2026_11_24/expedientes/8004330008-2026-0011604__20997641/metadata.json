@@ -1,0 +1,85 @@
+{
+  "expediente": "8004330008-2026-0011604",
+  "organo_contratacion": "Diputació de Tarragona",
+  "titulo": "L’objecte d’aquest contracte és el subministrament de la plataforma GLPI en modalitat SaaS (Software as a Service), model de distribució on les aplicacions informàtiques s’allotgen al núvol i s’utilitzen a través d’internet, amb la subscripció de les llicències dels productes GLPI i de manteniment i suport per la Diputació de Tarragona i els Consells Comarcals del Camp de Tarragona, Terres de l’Ebre i Baix Penedès.",
+  "estado": "PUB",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 57600.0,
+  "importe_con_iva": null,
+  "valor_estimado": 59904.0,
+  "importe_filtrado": 57600.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:09:12",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contractaciopublica.cat/ca/detall-publicacio/eed8f7af-3fd6-4bdd-b7a7-de98a64f5c05/300948818",
+  "terminos_coincidentes": [
+    "software",
+    "saas",
+    "aplicacion",
+    "plataforma",
+    "CPV:48331000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "48331000"
+  ],
+  "feed": "agregadas",
+  "id_interno": "20997641",
+  "carpeta": "expedientes\\8004330008-2026-0011604__20997641",
+  "num_documentos": 2,
+  "documentos_descargados": 2,
+  "coincidencias_detalle": {
+    "software": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "saas": {
+      "peso": 3,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "aplicacion": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:48331000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 8004330008-2026-0011604; Órgano de Contratación: Diputació de Tarragona; Importe: 57600.00 EUR; Estado: EN PLAZO",
+  "ultima_actualizacion_feed": "2026-11-24T14:09:12.535000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "PCA_8004330008_2026_0011604.pdf",
+      "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833707/406E60BB62A68B7FB33DFBB90FC218CB",
+      "origen": "feed",
+      "ruta_local": "expedientes\\8004330008-2026-0011604__20997641\\documentos\\01_PCAP_PCA_8004330008_2026_0011604.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "PPT_8004330008_2026_0011604.pdf",
+      "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833708/F0D0A561A41B7722591273E3D01DBEE3",
+      "origen": "feed",
+      "ruta_local": "expedientes\\8004330008-2026-0011604__20997641\\documentos\\02_PPT_PPT_8004330008_2026_0011604.pdf",
+      "error": null
+    }
+  ]
+}

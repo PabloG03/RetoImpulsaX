@@ -1,0 +1,63 @@
+{
+  "expediente": "B2027/000599",
+  "organo_contratacion": "Instituto para la Competitividad Empresarial de la Junta de Castilla y León",
+  "titulo": "Adquisición de las Claves de Acceso a la base de datos Arancelaria Online \"TariffOne\" y servicio de noticias asociado.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 850.0,
+  "importe_con_iva": 1028.5,
+  "valor_estimado": 850.0,
+  "importe_filtrado": 850.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "11:41:06",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Cdec8zNJIXZrSd8H4b2soA%3D%3D",
+  "terminos_coincidentes": [
+    "base de datos",
+    "datos",
+    "CPV:72321000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72321000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000946",
+  "carpeta": "expedientes\\B2027_000599__21000946",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "base de datos": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "datos": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:72321000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: B2027/000599; Órgano de Contratación: Instituto para la Competitividad Empresarial de la Junta de Castilla y León; Importe: 850 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T11:41:06.276000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=3qVkzdBT525e7xPvDARq3MFkzEPMhPzwNVALosUOb7Qy1XlXjg4l23gWBONxfMp1kb7OABIwK3hFc8W8dyeJfebJXUIBaujHROFU0LzP7i/fdyQgZAdTm3EfcUAC7CJ6",
+      "origen": "feed",
+      "ruta_local": "expedientes\\B2027_000599__21000946\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

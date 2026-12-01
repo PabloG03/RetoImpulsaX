@@ -1,0 +1,40 @@
+{
+  "expediente": "202505250028 P",
+  "organo_contratacion": "Presidencia del Consejo de Estado",
+  "titulo": "Prórroga del expte 202505250028 Servicio Mantenimiento y soporte de Microinformática y Ciberseguridad del Consejo de Estado",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 53530.76,
+  "importe_con_iva": 64772.22,
+  "valor_estimado": 107061.52,
+  "importe_filtrado": 53530.76,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "12:33:59",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mH01khg8J3aIzo3LHNPGcQ%3D%3D",
+  "terminos_coincidentes": [
+    "CPV:72611000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72611000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009599",
+  "carpeta": "expedientes\\202505250028_P__21009599",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "CPV:72611000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 202505250028 P; Órgano de Contratación: Presidencia del Consejo de Estado; Importe: 53530.76 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T12:33:59.393000+01:00",
+  "documentos": []
+}

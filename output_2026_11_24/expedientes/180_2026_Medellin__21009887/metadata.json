@@ -1,0 +1,64 @@
+{
+  "expediente": "180/2026 Medellín",
+  "organo_contratacion": "Alcaldía del Ayuntamiento de Medellín",
+  "titulo": "Servicios de plataforma de administración electrónica",
+  "estado": "ADJ",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 58200.0,
+  "importe_con_iva": 70422.0,
+  "valor_estimado": 58200.0,
+  "importe_filtrado": 58200.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "08:55:30",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BqSO6NVZstowYTJJ03sHog%3D%3D",
+  "terminos_coincidentes": [
+    "plataforma",
+    "CPV:72000000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72000000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009887",
+  "carpeta": "expedientes\\180_2026_Medellin__21009887",
+  "num_documentos": 2,
+  "documentos_descargados": 2,
+  "coincidencias_detalle": {
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:72000000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 180/2026 Medellín; Órgano de Contratación: Alcaldía del Ayuntamiento de Medellín; Importe: 58200 EUR; Estado: ADJ",
+  "ultima_actualizacion_feed": "2026-11-24T08:55:30.425000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=AOoph1R9IlLqjeHh7s48ItIDMo%2BwHQfyCUasABNKp%2B99AT5S28j/Gi/a6lD7UsJmcKl5NQ7pasR9E09pSmFevl1wmGHFv07vNQhPOeQCuhnfdyQgZAdTm3EfcUAC7CJ6",
+      "origen": "feed",
+      "ruta_local": "expedientes\\180_2026_Medellin__21009887\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-f726297e-b22b-4d29-818f-2410b9d5f427",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-f726297e-b22b-4d29-818f-2410b9d5f427",
+      "origen": "feed",
+      "ruta_local": "expedientes\\180_2026_Medellin__21009887\\documentos\\02_GENERAL_2026-f726297e-b22b-4d29-818f-2410b9d5f427.html",
+      "error": null
+    }
+  ]
+}

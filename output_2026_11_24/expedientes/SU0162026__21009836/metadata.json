@@ -1,0 +1,89 @@
+{
+  "expediente": "SU0162026",
+  "organo_contratacion": "Rectorado de la Universidad de Alicante",
+  "titulo": "Suministro de una licencia MATLAB CAMPUS WIDE SUITE (CWSSMS) para la Universidad de Alicante",
+  "estado": "ADJ",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 49575.0,
+  "importe_con_iva": 59985.75,
+  "valor_estimado": 49575.0,
+  "importe_filtrado": 49575.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "09:46:50",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=weM1C1bZp2Z70UvEyYJSGw%3D%3D",
+  "terminos_coincidentes": [
+    "CPV:48000000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "48000000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009836",
+  "carpeta": "expedientes\\SU0162026__21009836",
+  "num_documentos": 6,
+  "documentos_descargados": 6,
+  "coincidencias_detalle": {
+    "CPV:48000000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: SU0162026; Órgano de Contratación: Rectorado de la Universidad de Alicante; Importe: 49575 EUR; Estado: ADJ",
+  "ultima_actualizacion_feed": "2026-11-24T09:46:50.533000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=v/H9887eUaLw7JOa47G0SutVnVsvLYd%2BmK4IaDjIcGm0nwKEwtjUhi/kUSv6tL8sj/OJa0M9peU5nIXgMMPLLFnaLKoEhXgryQpb8JQKDFN45ClyWkoJ44mKM70IFcOu",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SU0162026__21009836\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PCAP",
+      "nombre": "PCAP MATLAB 2027_v3_fdo.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=tzZxXws4rE8RCOFDlH1B9vvBGnNJwGS3pHczFVpSmn2isHxAPUo6%2Bx0XoCUykr6ThCwH4HFd559x99YYU0kCW5CsnbKHA6MoMelQF118fb0//q7NB2iMZvNyf0xrJmjt",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SU0162026__21009836\\documentos\\02_PCAP_PCAP_MATLAB_2027_v3_fdo.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "MATLAB_PPT_FIRMADO.PDF",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=JLizzkajVeHtZUgLljKu1R20yFGAKt3BIDS%2BrZE%2BjsgFnvY4B/NhxP4TKQkswwrTTck9onQgj%2B/aipJoPj/yYUXVxVKUJmFy29UFu6zhjvN7QB3HKyQaFUExmUVQCerk",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SU0162026__21009836\\documentos\\03_PPT_MATLAB_PPT_FIRMADO.pdf",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-4e7da2a0-cffd-4466-9a3a-dc2edcd63f9c",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-4e7da2a0-cffd-4466-9a3a-dc2edcd63f9c",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SU0162026__21009836\\documentos\\04_GENERAL_2026-4e7da2a0-cffd-4466-9a3a-dc2edcd63f9c.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-86868566-daa5-42fd-8129-f7a3fbf97f77",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-86868566-daa5-42fd-8129-f7a3fbf97f77",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SU0162026__21009836\\documentos\\05_GENERAL_2026-86868566-daa5-42fd-8129-f7a3fbf97f77.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-65edbb8b-bd43-48ec-8687-cc41bf479a66",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-65edbb8b-bd43-48ec-8687-cc41bf479a66",
+      "origen": "feed",
+      "ruta_local": "expedientes\\SU0162026__21009836\\documentos\\06_GENERAL_2026-65edbb8b-bd43-48ec-8687-cc41bf479a66.html",
+      "error": null
+    }
+  ]
+}

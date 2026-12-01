@@ -1,0 +1,49 @@
+{
+  "expediente": "PRM/2026/0000115689",
+  "organo_contratacion": "Vicepresidencia y Consejería de Presidencia, Coordinación de la Acción de Gobierno, Interior y Emergencias",
+  "titulo": "Difusión de la Campaña de Publicidad Institucional para la sensibilización en materia de corresponsabilidad mediante la planificación e inserción de anuncio y reportaje en el Periódico Nativo Digital Extremadura 7 Días.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 3500.0,
+  "importe_con_iva": 4235.0,
+  "valor_estimado": null,
+  "importe_filtrado": 3500.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:18:30",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YdocRcsCOIkmMOlAXxDEjw%3D%3D",
+  "terminos_coincidentes": [
+    "digital"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "79340000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000168",
+  "carpeta": "expedientes\\PRM_2026_0000115689__21000168",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: PRM/2026/0000115689; Órgano de Contratación: Vicepresidencia y Consejería de Presidencia, Coordinación de la Acción de Gobierno, Interior y Emergencias; Importe: 3500 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T14:18:30.763000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Lwlju%2BVXeuNFV9XEst7zrbq3E0k1Alvca7Ad2KaBMtKt/DFLTkp0VlZHw%2B5X/fU3SdBTddZIlhbKWG0bxVq9/sj3pcDMJqPdwnAqGNJ%2BVkOB0nvVKRzfe4rpHcnlPhSZ",
+      "origen": "feed",
+      "ruta_local": "expedientes\\PRM_2026_0000115689__21000168\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

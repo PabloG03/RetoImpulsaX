@@ -1,0 +1,49 @@
+{
+  "expediente": "B2026/016126",
+  "organo_contratacion": "Instituto Tecnológico Agrario de Castilla y León",
+  "titulo": "Suministro de una balanza analítica para el laboratorio físico químico de la Finca Zamadueñas.",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 2775.0,
+  "importe_con_iva": 3357.75,
+  "valor_estimado": 2775.0,
+  "importe_filtrado": 2775.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "12:14:45",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=bcp5DMNjms5t5r0ngvMetA%3D%3D",
+  "terminos_coincidentes": [
+    "tecnologico"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "42923000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000804",
+  "carpeta": "expedientes\\B2026_016126__21000804",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "tecnologico": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: B2026/016126; Órgano de Contratación: Instituto Tecnológico Agrario de Castilla y León; Importe: 2775 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T12:14:45.408000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=LgzZ%2BHBcchlWDVFugf9ikDnpoS8B%2BnsEC1H%2Bxx2BptHSKaKYKwxtQ/AUd36gXn5DfEklDkH7lc0ASSFXHE/6IiUmeSjqrUML2igB98LfR1N45ClyWkoJ44mKM70IFcOu",
+      "origen": "feed",
+      "ruta_local": "expedientes\\B2026_016126__21000804\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

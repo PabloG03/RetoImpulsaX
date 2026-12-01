@@ -1,0 +1,80 @@
+{
+  "expediente": "T-SU 20.03/042024 10.7",
+  "organo_contratacion": "Gerencia de Transportes Interurbanos de Tenerife S.A.U.",
+  "titulo": "Suscripción de licencias Microsoft",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 3520.0,
+  "importe_con_iva": 3766.4,
+  "valor_estimado": 3520.0,
+  "importe_filtrado": 3520.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "11:44:11",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=adnwru5DhW5%2FP7lJ7Fu0SA%3D%3D",
+  "terminos_coincidentes": [
+    "licencias",
+    "CPV:48000000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "48000000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009674",
+  "carpeta": "expedientes\\T-SU_20.03_042024_10.7__21009674",
+  "num_documentos": 4,
+  "documentos_descargados": 4,
+  "coincidencias_detalle": {
+    "licencias": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:48000000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: T-SU 20.03/042024 10.7; Órgano de Contratación: Gerencia de Transportes Interurbanos de Tenerife S.A.U.; Importe: 3520 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T11:44:11.621000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=qkOn1y6pA4HSs2Em5PYgKsjCC0A8616Bh63YL24%2B2A1juNJ/eqNZO/cPRprjHWN1qJA6TR4q0aPY33VAfdF9Pqy0LR94eRVzKrPLm441u7JJOVDbGCDM%2BMigrvuVS7Rv",
+      "origen": "feed",
+      "ruta_local": "expedientes\\T-SU_20.03_042024_10.7__21009674\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PCAP",
+      "nombre": "Solicitud Oferta Lote 10 7.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=SsqNdjeyMz%2ByNfnRr8KDGitSNzsjN5%2BAXa5yZExFm7gWhRSt%2BbqIJDZbC/WIp743hZ4VFrDZUcAVd4OztqrblbH%2BEtEeNvW5Z5/g2z19kKcC1/zDIE0Kw/PWNnLS0Z0z",
+      "origen": "feed",
+      "ruta_local": "expedientes\\T-SU_20.03_042024_10.7__21009674\\documentos\\02_PCAP_Solicitud_Oferta_Lote_10_7.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "Oferta Lote 10 7.xlsx",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4B0Iv609IsRfwMj%2BZADYWw7yV/XZ7LVpuVYcBtHsJ6Bl9YNLddMC0XVkV6ifvDm/qYFJBUVH/V6QWO6Nb/WiZfiwJH8RDIPuF%2Boclf4jjbM//q7NB2iMZvNyf0xrJmjt",
+      "origen": "feed",
+      "ruta_local": "expedientes\\T-SU_20.03_042024_10.7__21009674\\documentos\\03_ANEXO_Oferta_Lote_10_7.xlsx",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-47ac75bb-fdc7-4907-a91d-bf04e59e60b3",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-47ac75bb-fdc7-4907-a91d-bf04e59e60b3",
+      "origen": "feed",
+      "ruta_local": "expedientes\\T-SU_20.03_042024_10.7__21009674\\documentos\\04_GENERAL_2026-47ac75bb-fdc7-4907-a91d-bf04e59e60b3.html",
+      "error": null
+    }
+  ]
+}

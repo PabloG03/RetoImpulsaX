@@ -1,0 +1,61 @@
+{
+  "expediente": "2026/043208",
+  "organo_contratacion": "Dirección Gerencia de la Agencia de Transformación Digital de Castilla-La Mancha",
+  "titulo": "2026/043208 Consultoría Protección de datos",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 14980.0,
+  "importe_con_iva": 18125.8,
+  "valor_estimado": 14980.0,
+  "importe_filtrado": 14980.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "14:52:32",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qhFOM6UXZ%2Fx%2FR5QFTlaM4A%3D%3D",
+  "terminos_coincidentes": [
+    "transformacion digital",
+    "datos",
+    "digital",
+    "CPV:72000000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72000000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000040",
+  "carpeta": "expedientes\\2026_043208__21000040",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "transformacion digital": {
+      "peso": 3,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "datos": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "CPV:72000000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026/043208; Órgano de Contratación: Dirección Gerencia de la Agencia de Transformación Digital de Castilla-La Mancha; Importe: 14980 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T14:52:32.777000+01:00",
+  "documentos": []
+}

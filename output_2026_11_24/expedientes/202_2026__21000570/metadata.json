@@ -1,0 +1,38 @@
+{
+  "expediente": "202/2026",
+  "organo_contratacion": "Alcaldia del Ayuntamiento de Mozárbez",
+  "titulo": "Suministro de material de oficina y consumibles informáticos  para el desarrollo de las actividades formativas y docentes del Programa de Empleo y Formación 2025-2026",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 372.26,
+  "importe_con_iva": 450.43,
+  "valor_estimado": 500.0,
+  "importe_filtrado": 372.26,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:01:37",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qvlPuJRy24jECtSnloz%2BZQ%3D%3D",
+  "terminos_coincidentes": [
+    "informatico"
+  ],
+  "confianza": "media",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21000570",
+  "carpeta": "expedientes\\202_2026__21000570",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "informatico": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 202/2026; Órgano de Contratación: Alcaldia del Ayuntamiento de Mozárbez; Importe: 372.26 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T13:01:37.060000+01:00",
+  "documentos": []
+}

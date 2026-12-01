@@ -1,0 +1,121 @@
+{
+  "expediente": "26/ANT/59252",
+  "organo_contratacion": "Rectorado de la Universidad de Sevilla",
+  "titulo": "Suministro final de la licencia Signals ChemDraw University Edition Medium 151 a 300 usuarios con cobertura de servicios de mantenimiento y soporte, siendo necesaria para la docencia en la Universidad de Sevilla.",
+  "estado": "PUB",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 21098.0,
+  "importe_con_iva": 25528.58,
+  "valor_estimado": 21098.0,
+  "importe_filtrado": 21098.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:29:50",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QbMA4HVOSVV9PLkba5eRog%3D%3D",
+  "terminos_coincidentes": [
+    "CPV:48000000"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "48000000"
+  ],
+  "feed": "perfiles",
+  "id_interno": "21009788",
+  "carpeta": "expedientes\\26_ANT_59252__21009788",
+  "num_documentos": 10,
+  "documentos_descargados": 10,
+  "coincidencias_detalle": {
+    "CPV:48000000": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 26/ANT/59252; Órgano de Contratación: Rectorado de la Universidad de Sevilla; Importe: 21098 EUR; Estado: PUB",
+  "ultima_actualizacion_feed": "2026-11-24T10:29:50.010000+01:00",
+  "documentos": [
+    {
+      "tipo": "PCAP",
+      "nombre": "03 PCAP.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=K7DqUoR/vq4ernjbruHTPxbcvHKzaAAQ0tYb5IFLBgeKptu9u27XzCS4OTzeFuG/z/0tnRACEhSPpNE4N2zBfw2LqpuA5xqnEew6YdJjdb4C1/zDIE0Kw/PWNnLS0Z0z",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_59252__21009788\\documentos\\01_PCAP_03_PCAP.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "06 PPT.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=n2%2B1gp/CtdxkgKMD1hXRNrVwolo7Fa3Ig4V3EwQ4A%2B6gE94Xd0m/Ahc59l3wVdUrdIIagG3HKDz%2BGg3Ajb60QzJfQb3LqR3GB9XgQcJiyXj6CYyL7SIrUOBFfNf52ZqA",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_59252__21009788\\documentos\\02_PPT_06_PPT.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "05 Modelos PCAP.docx",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4%2BajQpcbYjjY6o13Mi2XgbICr9sKK%2BPwyDe7eFWBeNgwg57yKW0ZEZ/3MPMT2QowG4716Uof7TzrUQWj2asQYD/gMExttxhI//8c93iRXJe1aXEvq3KHa/AEHgtDrQw0",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_59252__21009788\\documentos\\03_ANEXO_05_Modelos_PCAP.docx",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "0 Autorizacion Admon Reajuste Anualidades.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1cdkRIcijSHgvYlNa1dFM%2BONFzN5m/m4Ww4wkkzZ4ITSDRQcbiUALSl9v6dQ90tICQcS9j3E3q6hC5zrhvf%2Bo3M/LqaG5du4kFe%2BmgMmENV45ClyWkoJ44mKM70IFcOu",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_59252__21009788\\documentos\\04_ANEXO_0_Autorizacion_Admon_Reajuste_Anualidades.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "04 ANEXOS PCAP.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=brX3wV%2B897xRCeVWAd4dZV39oulPO93yWZIZuwsgeQHKwDqxjuxPomrkZaWzzAzXfn%2BxCCPwsTd0Qjm/drL8h1QTO1immNJJK/6AmYaqcuDVTD3T98KC0nSgQFM0q%2B5s",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_59252__21009788\\documentos\\05_ANEXO_04_ANEXOS_PCAP.pdf",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-1e50a4ca-e7f6-4016-8efa-b038a999cfc9",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-1e50a4ca-e7f6-4016-8efa-b038a999cfc9",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_59252__21009788\\documentos\\06_GENERAL_2026-1e50a4ca-e7f6-4016-8efa-b038a999cfc9.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-b82c5f13-01fc-49d5-a0e6-151088967b13",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-b82c5f13-01fc-49d5-a0e6-151088967b13",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_59252__21009788\\documentos\\07_GENERAL_2026-b82c5f13-01fc-49d5-a0e6-151088967b13.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-cd7b75e7-7974-4af7-97e9-73111466b0cb",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-cd7b75e7-7974-4af7-97e9-73111466b0cb",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_59252__21009788\\documentos\\08_GENERAL_2026-cd7b75e7-7974-4af7-97e9-73111466b0cb.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-34d90bef-1403-4b7f-9552-d584fb0c65a5",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-34d90bef-1403-4b7f-9552-d584fb0c65a5",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_59252__21009788\\documentos\\09_GENERAL_2026-34d90bef-1403-4b7f-9552-d584fb0c65a5.html",
+      "error": null
+    },
+    {
+      "tipo": "GENERAL",
+      "nombre": "2026-dd7fee53-ac66-4d25-92e4-dcbc3fc3ea24",
+      "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=2026-dd7fee53-ac66-4d25-92e4-dcbc3fc3ea24",
+      "origen": "feed",
+      "ruta_local": "expedientes\\26_ANT_59252__21009788\\documentos\\10_GENERAL_2026-dd7fee53-ac66-4d25-92e4-dcbc3fc3ea24.html",
+      "error": null
+    }
+  ]
+}

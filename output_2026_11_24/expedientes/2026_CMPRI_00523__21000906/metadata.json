@@ -1,0 +1,40 @@
+{
+  "expediente": "2026_CMPRI_00523",
+  "organo_contratacion": "Diputación Provincial de Cádiz",
+  "titulo": "Servicio de suscripción a la plataforma vlex con vincent ai 2026-2027",
+  "estado": "RES",
+  "tipo_contrato": "Privado",
+  "importe_sin_iva": 3971.27,
+  "importe_con_iva": 4805.24,
+  "valor_estimado": 3971.27,
+  "importe_filtrado": 3971.27,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "11:49:20",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KIWemGZ4%2BeTECtSnloz%2BZQ%3D%3D",
+  "terminos_coincidentes": [
+    "plataforma"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "79980000"
+  ],
+  "feed": "menores",
+  "id_interno": "21000906",
+  "carpeta": "expedientes\\2026_CMPRI_00523__21000906",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026_CMPRI_00523; Órgano de Contratación: Diputación Provincial de Cádiz; Importe: 3971.27 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T11:49:20.411000+01:00",
+  "documentos": []
+}

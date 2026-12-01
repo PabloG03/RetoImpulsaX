@@ -1,0 +1,45 @@
+{
+  "expediente": "P-2026-979",
+  "organo_contratacion": "Presidencia de la Autoridad Portuaria de Bilbao",
+  "titulo": "Suministro de 25 licencias de usuario adicionales de RedTrust (Gestor de certificados digitales)",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 2892.8,
+  "importe_con_iva": 3500.28,
+  "valor_estimado": null,
+  "importe_filtrado": 2892.8,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "11:52:27",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PodoRz9UbwkZDGvgaZEVxQ%3D%3D",
+  "terminos_coincidentes": [
+    "digital",
+    "licencias"
+  ],
+  "confianza": "baja",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "21000891",
+  "carpeta": "expedientes\\P-2026-979__21000891",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "licencias": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: P-2026-979; Órgano de Contratación: Presidencia de la Autoridad Portuaria de Bilbao; Importe: 2892.8 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T11:52:27.698000+01:00",
+  "documentos": []
+}

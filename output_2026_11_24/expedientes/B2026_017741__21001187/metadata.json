@@ -1,0 +1,66 @@
+{
+  "expediente": "B2026/017741",
+  "organo_contratacion": "Consejería de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León",
+  "titulo": "Difundir y dar a conocer las ayudas al transporte , a través de la Consejería de Movilidad, Transformación Digital e Inteligencia Artificial",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 4958.68,
+  "importe_con_iva": 6000.0,
+  "valor_estimado": 4958.68,
+  "importe_filtrado": 4958.68,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:40:42",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oNMY7BrKFx8UqXM96WStVA%3D%3D",
+  "terminos_coincidentes": [
+    "inteligencia artificial",
+    "transformacion digital",
+    "digital"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "79341000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001187",
+  "carpeta": "expedientes\\B2026_017741__21001187",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "inteligencia artificial": {
+      "peso": 3,
+      "campos": [
+        "titulo",
+        "resumen"
+      ]
+    },
+    "transformacion digital": {
+      "peso": 3,
+      "campos": [
+        "titulo",
+        "resumen"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo",
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: B2026/017741; Órgano de Contratación: Consejería de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León; Importe: 4958.68 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:40:42.780000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=j0SZtsIHxK3ezKv82fpaz9s6uArdYsy2reH2Ak3EYz0Qzgd5DuiQwXXMQLEXadwDHiw%2B3qsXqROvz8JqlD2OjqZTILVS2qrFC0CvpslSQAn6CYyL7SIrUOBFfNf52ZqA",
+      "origen": "feed",
+      "ruta_local": "expedientes\\B2026_017741__21001187\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

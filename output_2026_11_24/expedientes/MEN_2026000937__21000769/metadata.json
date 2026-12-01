@@ -1,0 +1,49 @@
+{
+  "expediente": "MEN/2026000937",
+  "organo_contratacion": "Alcaldía del Ayuntamiento de Dénia",
+  "titulo": "Contrato de servicios revisión de mantenimiento y seguridad de plataforma elevadora 5091BXP",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 569.02,
+  "importe_con_iva": 688.51,
+  "valor_estimado": 569.02,
+  "importe_filtrado": 569.02,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "12:21:55",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KClHcCOQWR0kJPJS%2BPS9vg%3D%3D",
+  "terminos_coincidentes": [
+    "plataforma"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "50112200"
+  ],
+  "feed": "menores",
+  "id_interno": "21000769",
+  "carpeta": "expedientes\\MEN_2026000937__21000769",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: MEN/2026000937; Órgano de Contratación: Alcaldía del Ayuntamiento de Dénia; Importe: 569.02 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T12:21:55.136000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=2MJkkDkzJ9pIawAxJd36tSNBfWkVrogvx56gtKXZacyQuv6YDkBVHlfjWGFKJcsvw66CMBOAdG7yCiwUPYjhRvJqYYBSzK//GsJS3H1zDySB0nvVKRzfe4rpHcnlPhSZ",
+      "origen": "feed",
+      "ruta_local": "expedientes\\MEN_2026000937__21000769\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

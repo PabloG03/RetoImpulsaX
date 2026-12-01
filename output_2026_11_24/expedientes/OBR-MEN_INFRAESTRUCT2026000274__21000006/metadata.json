@@ -1,0 +1,49 @@
+{
+  "expediente": "OBR-MEN/INFRAESTRUCT2026000274",
+  "organo_contratacion": "Miembros Corporativos titulares de Áreas del Cabildo Insular de la Palma",
+  "titulo": "Obra menor acondicionamiento de la plataforma de acceso enlace del Camino de Cabrejas con la Carretera LP-213 \"Puerto Naos\". Tramo: La Laguna – Las Norias (Los Llanos de Aridane)",
+  "estado": "RES",
+  "tipo_contrato": "Obras",
+  "importe_sin_iva": 37369.68,
+  "importe_con_iva": 39985.56,
+  "valor_estimado": 37369.68,
+  "importe_filtrado": 37369.68,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "15:03:22",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WE70hLFxUdEadbH3CysQuQ%3D%3D",
+  "terminos_coincidentes": [
+    "plataforma"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "45233160"
+  ],
+  "feed": "menores",
+  "id_interno": "21000006",
+  "carpeta": "expedientes\\OBR-MEN_INFRAESTRUCT2026000274__21000006",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: OBR-MEN/INFRAESTRUCT2026000274; Órgano de Contratación: Miembros Corporativos titulares de Áreas del Cabildo Insular de la Palma; Importe: 37369.68 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T15:03:22.417000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=9G0q/GYmbs33BF4H5kR5zNlkQDRmaEJ0x69vnz4BZovWjdkKTaMXUov173NN6uYQtfHOXQq7dQnL4AixWtR6CgYLxpTzLc2Uak9nHftie8cC1/zDIE0Kw/PWNnLS0Z0z",
+      "origen": "feed",
+      "ruta_local": "expedientes\\OBR-MEN_INFRAESTRUCT2026000274__21000006\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "expediente": "CM 431-2026",
+  "organo_contratacion": "Comisión Delegada del Patronato de la Fundación para la Investigación Biomédica del Hospital Gregorio Marañón",
+  "titulo": "Equipo informático para el grupo de Oncología de la FIBHGM",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 1340.0,
+  "importe_con_iva": 1621.4,
+  "valor_estimado": 1340.0,
+  "importe_filtrado": 1340.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "",
+  "fuente_fecha": "anuncio_licitacion_perfil",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DDZ18lDd1Gp4zIRvjBVCSw%3D%3D",
+  "terminos_coincidentes": [
+    "informatico"
+  ],
+  "confianza": "media",
+  "cpv": [
+    "30230000"
+  ],
+  "feed": "menores",
+  "id_interno": "21022257",
+  "carpeta": "expedientes\\CM_431-2026__21022257",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "informatico": {
+      "peso": 2,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: CM 431-2026; Órgano de Contratación: Comisión Delegada del Patronato de la Fundación para la Investigación Biomédica del Hospital Gregorio Marañón; Importe: 1340 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-27T12:30:26.504000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=30iscyo934jvCcyPdUjlNVZ/MIEHD51G%2BuEq38BitefxfWDChXbH9DLQ6lc1iDf3Gq95hg5eofITbkm2oFNML54Fuy2bxwFYg1tDAwbZr2H3GVhXrFFqN7yFncy7YfRK",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CM_431-2026__21022257\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "expediente": "CM-EASP26 026",
+  "organo_contratacion": "Consejería Delegada de Extremadura Avante Servicios Avanzados a Pymes, S.L.U.",
+  "titulo": "Contrato de un servicio especializado de planificación, gestión, ejecución, seguimiento y optimización de campañas de publicidad digital en redes sociales para los perfiles de Comercio de Extremadura",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 14999.99,
+  "importe_con_iva": 18149.99,
+  "valor_estimado": 14999.99,
+  "importe_filtrado": 14999.99,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "10:47:17",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gUOv8%2BFDXInE6P%2FuLemXRw%3D%3D",
+  "terminos_coincidentes": [
+    "digital"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "79341400",
+    "79340000"
+  ],
+  "feed": "menores",
+  "id_interno": "21001152",
+  "carpeta": "expedientes\\CM-EASP26_026__21001152",
+  "num_documentos": 4,
+  "documentos_descargados": 4,
+  "coincidencias_detalle": {
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: CM-EASP26 026; Órgano de Contratación: Consejería Delegada de Extremadura Avante Servicios Avanzados a Pymes, S.L.U.; Importe: 14999.99 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T10:47:17.689000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=XuEhU%2B06k2a1fR/2nhhVF4tjT6/UdREX7JQkFafNNJ1VucJPZ4HTyC2aDO60R89qFxdplLqUU3eZXV9lg81hO//Dri4IAu5bNzf5DlgZIDXVTD3T98KC0nSgQFM0q%2B5s",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CM-EASP26_026__21001152\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PCAP",
+      "nombre": "CM-EASP26 026 Anexo II DR.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=UDxdIHtkcAbTBJ79eXQRHt97HrbvQfgVrg8U/wmJP4w%2BC9zkqcSbbd3leG%2BaoDQlgUR4NVfef%2BRc5kHenZ32lhGMp6X6Nf0L%2BlsgHiEc97EZyAJWGsSt0OzTSTyw9JAs",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CM-EASP26_026__21001152\\documentos\\02_PCAP_CM-EASP26_026_Anexo_II_DR.pdf",
+      "error": null
+    },
+    {
+      "tipo": "PPT",
+      "nombre": "CM-EASP26 026 Anexo I.pdf",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/i8EJMkUlwtj05M/Q16z7eyGPiXYGsQTbc%2BL9XoxSH3obbkmwwSihtQy0XCBQHxw32xVitojrXLsKVuZgsZ1x5Ca4nfGyUdJViRKDtQscaKHAj0WEJrB5sP7amrh2jBD",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CM-EASP26_026__21001152\\documentos\\03_PPT_CM-EASP26_026_Anexo_I.pdf",
+      "error": null
+    },
+    {
+      "tipo": "ANEXO",
+      "nombre": "CM-EASP26 026 Anexo II DR.docx",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=eioE5np71Yn2LhBwYDsUR1P%2BNjzofjbyXTMRIt1FPgccWXx%2BUzbiUSZXiNqVyMbGfG%2BQucqtA5dpa%2B5heWBmdXFp2iLifIzn5ibm9pmhQuR45ClyWkoJ44mKM70IFcOu",
+      "origen": "feed",
+      "ruta_local": "expedientes\\CM-EASP26_026__21001152\\documentos\\04_ANEXO_CM-EASP26_026_Anexo_II_DR.docx",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "expediente": "2026/D22200/006-305/00007",
+  "organo_contratacion": "Presidencia de la Diputación Provincial de Almería",
+  "titulo": "Contrato menor del servicio de mantenimiento de la aplicación Appolo",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 14999.17,
+  "importe_con_iva": 18149.0,
+  "valor_estimado": 14999.17,
+  "importe_filtrado": 14999.17,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "09:04:41",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WKpKBWWifX42wEhQbcAqug%3D%3D",
+  "terminos_coincidentes": [
+    "aplicacion",
+    "CPV:72212900"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "72212900"
+  ],
+  "feed": "menores",
+  "id_interno": "21001588",
+  "carpeta": "expedientes\\2026_D22200_006-305_00007__21001588",
+  "num_documentos": 0,
+  "documentos_descargados": 0,
+  "coincidencias_detalle": {
+    "aplicacion": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    },
+    "CPV:72212900": {
+      "peso": 3,
+      "campos": [
+        "cpv"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 2026/D22200/006-305/00007; Órgano de Contratación: Presidencia de la Diputación Provincial de Almería; Importe: 14999.17 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T09:04:41.853000+01:00",
+  "documentos": []
+}

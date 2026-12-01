@@ -1,0 +1,56 @@
+{
+  "expediente": "B2026/019259",
+  "organo_contratacion": "Servicio Territorial de Movilidad y Transformación Digital de Palencia",
+  "titulo": "Obras colocación puerta de entrada. C/ Inés Moro, 39 - 3º C en Palencia.",
+  "estado": "RES",
+  "tipo_contrato": "Obras",
+  "importe_sin_iva": 1688.0,
+  "importe_con_iva": 2042.48,
+  "valor_estimado": 1688.0,
+  "importe_filtrado": 1688.0,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "13:40:59",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FvYoQEPxAAQmMOlAXxDEjw%3D%3D",
+  "terminos_coincidentes": [
+    "transformacion digital",
+    "digital"
+  ],
+  "confianza": "alta",
+  "cpv": [
+    "45421131"
+  ],
+  "feed": "menores",
+  "id_interno": "21000368",
+  "carpeta": "expedientes\\B2026_019259__21000368",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "transformacion digital": {
+      "peso": 3,
+      "campos": [
+        "resumen"
+      ]
+    },
+    "digital": {
+      "peso": 1,
+      "campos": [
+        "resumen"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: B2026/019259; Órgano de Contratación: Servicio Territorial de Movilidad y Transformación Digital de Palencia; Importe: 1688 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T13:40:59.645000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=NlAqAwaDmIwZPdjJBnhKkwyvfrvbGuiHCLFeDcgqKpBsKwDugAqQyO2SvyPU0rIqMonSMTSqLzgmSfk9VYmzUP7HWBvEppSgpMXlA3s4rwZt/o8fNevwsujgRzaBbugn",
+      "origen": "feed",
+      "ruta_local": "expedientes\\B2026_019259__21000368\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

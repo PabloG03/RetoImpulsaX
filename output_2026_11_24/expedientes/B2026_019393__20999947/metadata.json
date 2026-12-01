@@ -1,0 +1,49 @@
+{
+  "expediente": "B2026/019393",
+  "organo_contratacion": "Consejería de la Presidencia de la Junta de Castilla y León",
+  "titulo": "Campaña de publicidad institucional de comunicación de suelo industrial y tecnológico, que se publicará entre los días 30 de noviembre y el 13 de diciembre de 2026.",
+  "estado": "RES",
+  "tipo_contrato": "Servicios",
+  "importe_sin_iva": 2680.99,
+  "importe_con_iva": 3244.0,
+  "valor_estimado": 2680.99,
+  "importe_filtrado": 2680.99,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "16:14:41",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=b6ynT7qpNSTLIx6q1oPaMg%3D%3D",
+  "terminos_coincidentes": [
+    "tecnologico"
+  ],
+  "confianza": "baja",
+  "cpv": [
+    "79341000"
+  ],
+  "feed": "menores",
+  "id_interno": "20999947",
+  "carpeta": "expedientes\\B2026_019393__20999947",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "tecnologico": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: B2026/019393; Órgano de Contratación: Consejería de la Presidencia de la Junta de Castilla y León; Importe: 2680.99 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T16:14:41.214000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=KiBC93F31C1olyI5llrsqUyHEfVi%2BeCJLqVp97dMHRmGf7LTxb5Fzci3mQxMnogpcBEBq59xWKUNbXs3VqhnIRAj%2BnYbN/xqBv2RavyvYxcZyAJWGsSt0OzTSTyw9JAs",
+      "origen": "feed",
+      "ruta_local": "expedientes\\B2026_019393__20999947\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}

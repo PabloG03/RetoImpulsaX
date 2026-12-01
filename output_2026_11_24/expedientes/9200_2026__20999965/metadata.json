@@ -1,0 +1,47 @@
+{
+  "expediente": "9200/2026",
+  "organo_contratacion": "Alcaldía del Ayuntamiento de Guía de Isora",
+  "titulo": "Adquisición de  8  plataformas industriales  de  aluminio,  modelo  EP  de  la  marca PERSUM, correspondientes a 2 unidades de 3 peldaños más plataforma (3+1) y 6 unidades de 4 peldaños más plataforma (4+1)",
+  "estado": "RES",
+  "tipo_contrato": "Suministros",
+  "importe_sin_iva": 10343.48,
+  "importe_con_iva": 11067.52,
+  "valor_estimado": null,
+  "importe_filtrado": 10343.48,
+  "campo_importe_filtrado": "importe_sin_iva",
+  "fecha_publicacion": "2026-11-24",
+  "hora_publicacion_aprox": "15:50:06",
+  "fuente_fecha": "primer_anuncio",
+  "url_ficha": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jdr4bduyQibua%2Fi14w%2FPLA%3D%3D",
+  "terminos_coincidentes": [
+    "plataforma"
+  ],
+  "confianza": "baja",
+  "cpv": [],
+  "feed": "menores",
+  "id_interno": "20999965",
+  "carpeta": "expedientes\\9200_2026__20999965",
+  "num_documentos": 1,
+  "documentos_descargados": 1,
+  "coincidencias_detalle": {
+    "plataforma": {
+      "peso": 1,
+      "campos": [
+        "titulo"
+      ]
+    }
+  },
+  "descripcion": "",
+  "resumen_feed": "Id licitación: 9200/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Guía de Isora; Importe: 10343.48 EUR; Estado: RES",
+  "ultima_actualizacion_feed": "2026-11-24T15:50:06.871000+01:00",
+  "documentos": [
+    {
+      "tipo": "ANUNCIO",
+      "nombre": "DOC_CAN_ADJ_Perfil del contratante",
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=0m/hW9TL4UkBLbn9D%2BEFiBvKLNVHr2WIBIxhUd8ZDQgH5a0FZtvexlwpJ2NotTkUj0gWcAFjqdw5G5ggNrgoh6VOT4YEE/iQIHB4MmSSmy/VTD3T98KC0nSgQFM0q%2B5s",
+      "origen": "feed",
+      "ruta_local": "expedientes\\9200_2026__20999965\\documentos\\01_ANUNCIO_DOC_CAN_ADJ_Perfil_del_contratante.pdf",
+      "error": null
+    }
+  ]
+}
